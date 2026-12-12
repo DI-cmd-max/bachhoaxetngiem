@@ -1,6 +1,6 @@
 'use client';
 import {useCallback, useEffect, useRef, useState} from 'react';
-import {Activity, Beaker, ClipboardCheck, FlaskConical, Heart, Microscope, PhoneCall, RotateCw, Sun, TestTubes, Volume2, VolumeX, Waves} from 'lucide-react';
+import {Activity, Beaker, ClipboardCheck, FlaskConical, Heart, Mic, MicOff, Microscope, PhoneCall, RotateCw, Sun, TestTubes, Volume2, VolumeX, Waves} from 'lucide-react';
 import {LIVE_CHANNEL, cleanName, isLiveEvent, labWishes, stations, type LiveEvent, type StationId} from '@/lib/live-lab';
 
 const icons: Record<StationId, typeof Activity> = {'nhan-ca': Sun, calib: Beaker, qc: Activity, 'nhan-mau': TestTubes, 'ly-tam': RotateCw, 'chay-may': FlaskConical, 'soi-kinh': Microscope, 'khoa-hoi': PhoneCall, 'tra-kq': ClipboardCheck, 'het-ca': Waves};
@@ -36,6 +36,15 @@ function tone(ctx: AudioContext | null, kind: 'bell' | 'phone' | 'ok' | 'bad') {
   }
 }
 
+/** Đổi chữ viết tắt sang cách đọc tự nhiên cho giọng tiếng Việt. */
+function speakable(text: string) {
+  return text.replace(/1-3s/g, 'một ba ét').replace(/1-2s/g, 'một hai ét').replace(/\bQC\b/g, 'Q C').replace(/mmol\/L/g, 'mi li mol trên lít').replace(/°C/g, ' độ C').replace(/!/g, '.');
+}
+function vietnameseVoice() {
+  const voices = window.speechSynthesis?.getVoices() || [], vi = voices.filter(voice => voice.lang.toLowerCase().startsWith('vi'));
+  return vi.find(voice => /online|natural|neural/i.test(voice.name)) || vi[0] || null;
+}
+
 function LeveyJennings({points, out}: {points: number[]; out: boolean}) {
   const y = (z: number) => 70 - Math.max(-3.6, Math.min(3.6, z)) * 18, step = 260 / 6;
   return <svg className="lv-lj" viewBox="0 0 300 140" role="img" aria-label="Biểu đồ Levey-Jennings">
@@ -51,8 +60,20 @@ export default function LiveLab() {
   const render = useCallback(() => { const e = engine.current; setView({...e, qc: [...e.qc], rejects: {...e.rejects}, stats: {...e.stats}, sticks: [...e.sticks], now: Date.now()}); }, []);
   const [toasts, setToasts] = useState<Toast[]>([]), [hearts, setHearts] = useState<{id: number; x: number}[]>([]);
   const [panel, setPanel] = useState(false), [sound, setSound] = useState(false), [roomToday, setRoomToday] = useState<number | null>(null);
-  const audio = useRef<AudioContext | null>(null), soundOn = useRef(false), lastBell = useRef(0), pendingSync = useRef(0), nextId = useRef(1);
+  const audio = useRef<AudioContext | null>(null), soundOn = useRef(false), voiceOn = useRef(false), speaking = useRef(0), lastBell = useRef(0), pendingSync = useRef(0), nextId = useRef(1);
 
+  const [voice, setVoice] = useState(false), [voiceNote, setVoiceNote] = useState('');
+  /** Đọc to bằng giọng tiếng Việt của trình duyệt. Lời cầu bị bỏ qua khi đang xếp hàng dài; kết quả trong ngày luôn được đọc. */
+  const say = useCallback((text: string, important = false) => {
+    const synth = typeof window !== 'undefined' ? window.speechSynthesis : undefined;
+    if (!voiceOn.current || !synth) return;
+    if (!important && speaking.current >= 2) return;
+    const utterance = new SpeechSynthesisUtterance(speakable(text)), picked = vietnameseVoice();
+    utterance.lang = 'vi-VN'; if (picked) try { utterance.voice = picked; } catch { /* giữ giọng mặc định */ } utterance.rate = 1.05;
+    speaking.current++;
+    utterance.onend = utterance.onerror = () => { speaking.current = Math.max(0, speaking.current - 1); };
+    synth.speak(utterance);
+  }, []);
   const play = useCallback((kind: 'bell' | 'phone' | 'ok' | 'bad') => { if (soundOn.current) tone(audio.current, kind); }, []);
   const toast = useCallback((item: Omit<Toast, 'id'>) => {
     const id = nextId.current++;
@@ -71,20 +92,21 @@ export default function LiveLab() {
     if (event.type === 'like') {
       const count = Math.max(1, Math.min(500, Math.floor(event.count || 1)));
       boost(2 + Math.min(count, 20) * 0.3); lightSticks(1); e.stats.hearts += count; pendingSync.current++;
-      toast({who, text: 'thắp 1 nén nhang: ' + labWishes[Math.floor(Math.random() * labWishes.length)]});
+      const wish = labWishes[Math.floor(Math.random() * labWishes.length)];
+      toast({who, text: 'thắp 1 nén nhang: ' + wish}); say(`${who} thắp nhang. ${wish}`);
       setHearts(list => [...list.slice(-14), {id: nextId.current++, x: 10 + Math.random() * 80}]);
       if (Date.now() - lastBell.current > 1500) { lastBell.current = Date.now(); play('bell'); }
     } else if (event.type === 'gift') {
       const count = Math.max(1, Math.min(100, Math.floor(event.count || 1)));
       boost(15 + count * 3); lightSticks(STICKS); e.stats.gifts += count; pendingSync.current += 3;
-      toast({who, text: `tặng ${event.gift ? cleanName(event.gift) : 'quà'}${count > 1 ? ' x' + count : ''}: cả lab được tổ nghề phù hộ!`, big: true}); play('ok');
+      toast({who, text: `tặng ${event.gift ? cleanName(event.gift) : 'quà'}${count > 1 ? ' x' + count : ''}: cả lab được tổ nghề phù hộ!`, big: true}); play('ok'); say(`Cảm ơn ${who} đã tặng quà. Cả lab được tổ nghề phù hộ!`, true);
     } else if (event.type === 'follow' || event.type === 'share') {
-      boost(5); toast({who, text: event.type === 'follow' ? 'vừa theo dõi kênh, cảm ơn bạn!' : 'vừa chia sẻ live, cảm ơn bạn!'});
+      boost(5); toast({who, text: event.type === 'follow' ? 'vừa theo dõi kênh, cảm ơn bạn!' : 'vừa chia sẻ live, cảm ơn bạn!'}); say(`Cảm ơn ${who} đã ${event.type === 'follow' ? 'theo dõi kênh' : 'chia sẻ live'}.`);
     } else if (/calib|qc|nhang|nam m[oô]|amen|ph[uù] h[oộ]/i.test(event.text)) {
       boost(3); lightSticks(1); pendingSync.current++; toast({who, text: 'gửi lời cầu cho lab'});
     }
     render();
-  }, [lightSticks, play, render, toast]);
+  }, [lightSticks, play, render, say, toast]);
 
   // Vòng chạy mô phỏng: mỗi giây một nhịp.
   useEffect(() => {
@@ -106,7 +128,7 @@ export default function LiveLab() {
       }
       if (resolveNow) {
         const ok = lucky();
-        const result = (tone: Tone, text: string) => { e.result = {tone, text}; play(tone === 'bad' ? 'bad' : 'ok'); };
+        const result = (tone: Tone, text: string) => { e.result = {tone, text}; play(tone === 'bad' ? 'bad' : 'ok'); say(text, true); };
         switch (station.id) {
           case 'nhan-ca': result('good', 'Tủ lạnh 4°C, máy chạy bảo trì xong. Sẵn sàng!'); break;
           case 'calib': e.stats.calib++;
@@ -153,7 +175,7 @@ export default function LiveLab() {
       render();
     }, 1000);
     return () => clearInterval(timer);
-  }, [play, render]);
+  }, [play, render, say]);
 
   // Nhận sự kiện: bảng thử, kênh trình duyệt, postMessage, WebSocket của bộ kết nối, và window.bhxnLive.
   useEffect(() => {
@@ -193,6 +215,16 @@ export default function LiveLab() {
     return () => clearInterval(timer);
   }, []);
 
+  const toggleVoice = () => {
+    const synth = window.speechSynthesis;
+    if (!synth) { setVoiceNote('Trình duyệt này không đọc được. Hãy dùng Microsoft Edge.'); return; }
+    voiceOn.current = !voiceOn.current; setVoice(voiceOn.current);
+    if (!voiceOn.current) { synth.cancel(); speaking.current = 0; setVoiceNote(''); return; }
+    const picked = vietnameseVoice();
+    setVoiceNote(picked ? 'Giọng: ' + picked.name : 'Máy chưa có giọng tiếng Việt. Dùng Microsoft Edge sẽ có sẵn.');
+    say('Xin chào, tổ nghề xét nghiệm đã sẵn sàng nghe lời cầu.', true);
+  };
+  useEffect(() => { const synth = window.speechSynthesis; if (!synth) return; const update = () => { if (voiceOn.current) { const picked = vietnameseVoice(); setVoiceNote(picked ? 'Giọng: ' + picked.name : 'Máy chưa có giọng tiếng Việt. Dùng Microsoft Edge sẽ có sẵn.'); } }; synth.addEventListener('voiceschanged', update); return () => synth.removeEventListener('voiceschanged', update); }, []);
   const enableSound = () => {
     if (!audio.current) { const Context = window.AudioContext || (window as unknown as {webkitAudioContext?: typeof AudioContext}).webkitAudioContext; if (Context) audio.current = new Context(); }
     void audio.current?.resume(); soundOn.current = !soundOn.current; setSound(soundOn.current);
@@ -255,6 +287,8 @@ export default function LiveLab() {
       <button type="button" onClick={() => handle({type: 'like', user: 'Bạn thử', count: 15})}>Thả 15 tim</button>
       <button type="button" onClick={() => handle({type: 'gift', user: 'Bạn thử', gift: 'Hoa hồng', count: 1})}>Tặng quà</button>
       <button type="button" onClick={() => handle({type: 'follow', user: 'Bạn thử'})}>Theo dõi</button>
+      <button type="button" onClick={toggleVoice}>{voice ? <><Mic/> Tắt đọc to</> : <><MicOff/> Bật đọc to</>}</button>
+      {voiceNote && <small>{voiceNote}</small>}
       <button type="button" onClick={enableSound}>{sound ? <><Volume2/> Tắt âm thanh</> : <><VolumeX/> Bật âm thanh</>}</button>
     </aside>}
   </main>;
