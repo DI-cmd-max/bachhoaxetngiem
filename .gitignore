@@ -17,3 +17,4 @@ Thumbs.db
 
 # Local runtime files created by install
 .sites-runtime/
+*.tsbuildinfo
