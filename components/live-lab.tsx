@@ -40,10 +40,15 @@ function tone(ctx: AudioContext | null, kind: 'bell' | 'phone' | 'ok' | 'bad') {
 function speakable(text: string) {
   return text.replace(/1-3s/g, 'một ba ét').replace(/1-2s/g, 'một hai ét').replace(/\bQC\b/g, 'Q C').replace(/mmol\/L/g, 'mi li mol trên lít').replace(/°C/g, ' độ C').replace(/!/g, '.');
 }
-function vietnameseVoice() {
-  const voices = window.speechSynthesis?.getVoices() || [], vi = voices.filter(voice => voice.lang.toLowerCase().startsWith('vi'));
-  return vi.find(voice => /online|natural|neural/i.test(voice.name)) || vi[0] || null;
+function vietnameseVoices() {
+  return (window.speechSynthesis?.getVoices() || []).filter(voice => voice.lang.toLowerCase().replace('_', '-').startsWith('vi'));
 }
+/** Chỉ dùng giọng tiếng Việt. Không có thì không đọc, để khỏi đọc tiếng Việt bằng giọng tiếng Anh. */
+function vietnameseVoice() {
+  const vi = vietnameseVoices(), saved = localStorage.getItem('lv-voice');
+  return vi.find(voice => voice.name === saved) || vi.find(voice => /online|natural|neural/i.test(voice.name)) || vi[0] || null;
+}
+const NO_VI = 'Máy chưa có giọng tiếng Việt nên trang chưa đọc. Hãy mở trang bằng Microsoft Edge, hoặc cài giọng Tiếng Việt trong Cài đặt Windows → Thời gian và ngôn ngữ → Giọng nói.';
 
 function LeveyJennings({points, out}: {points: number[]; out: boolean}) {
   const y = (z: number) => 70 - Math.max(-3.6, Math.min(3.6, z)) * 18, step = 260 / 6;
@@ -62,14 +67,16 @@ export default function LiveLab() {
   const [panel, setPanel] = useState(false), [sound, setSound] = useState(false), [roomToday, setRoomToday] = useState<number | null>(null);
   const audio = useRef<AudioContext | null>(null), soundOn = useRef(false), voiceOn = useRef(false), speaking = useRef(0), lastBell = useRef(0), pendingSync = useRef(0), nextId = useRef(1);
 
-  const [voice, setVoice] = useState(false), [voiceNote, setVoiceNote] = useState('');
+  const [voice, setVoice] = useState(false), [voiceNote, setVoiceNote] = useState(''), [voiceList, setVoiceList] = useState<string[]>([]), [voiceName, setVoiceName] = useState('');
   /** Đọc to bằng giọng tiếng Việt của trình duyệt. Lời cầu bị bỏ qua khi đang xếp hàng dài; kết quả trong ngày luôn được đọc. */
   const say = useCallback((text: string, important = false) => {
     const synth = typeof window !== 'undefined' ? window.speechSynthesis : undefined;
     if (!voiceOn.current || !synth) return;
     if (!important && speaking.current >= 2) return;
-    const utterance = new SpeechSynthesisUtterance(speakable(text)), picked = vietnameseVoice();
-    utterance.lang = 'vi-VN'; if (picked) try { utterance.voice = picked; } catch { /* giữ giọng mặc định */ } utterance.rate = 1.05;
+    const picked = vietnameseVoice();
+    if (!picked) { setVoiceNote(NO_VI); return; }
+    const utterance = new SpeechSynthesisUtterance(speakable(text));
+    utterance.voice = picked; utterance.lang = picked.lang; utterance.rate = 1.05;
     speaking.current++;
     utterance.onend = utterance.onerror = () => { speaking.current = Math.max(0, speaking.current - 1); };
     synth.speak(utterance);
@@ -215,16 +222,21 @@ export default function LiveLab() {
     return () => clearInterval(timer);
   }, []);
 
+  const refreshVoices = useCallback(() => {
+    const picked = vietnameseVoice();
+    setVoiceList(vietnameseVoices().map(item => item.name)); setVoiceName(picked?.name || '');
+    if (voiceOn.current) setVoiceNote(picked ? '' : NO_VI);
+  }, []);
   const toggleVoice = () => {
     const synth = window.speechSynthesis;
     if (!synth) { setVoiceNote('Trình duyệt này không đọc được. Hãy dùng Microsoft Edge.'); return; }
     voiceOn.current = !voiceOn.current; setVoice(voiceOn.current);
     if (!voiceOn.current) { synth.cancel(); speaking.current = 0; setVoiceNote(''); return; }
-    const picked = vietnameseVoice();
-    setVoiceNote(picked ? 'Giọng: ' + picked.name : 'Máy chưa có giọng tiếng Việt. Dùng Microsoft Edge sẽ có sẵn.');
+    refreshVoices();
     say('Xin chào, tổ nghề xét nghiệm đã sẵn sàng nghe lời cầu.', true);
   };
-  useEffect(() => { const synth = window.speechSynthesis; if (!synth) return; const update = () => { if (voiceOn.current) { const picked = vietnameseVoice(); setVoiceNote(picked ? 'Giọng: ' + picked.name : 'Máy chưa có giọng tiếng Việt. Dùng Microsoft Edge sẽ có sẵn.'); } }; synth.addEventListener('voiceschanged', update); return () => synth.removeEventListener('voiceschanged', update); }, []);
+  const chooseVoice = (name: string) => { localStorage.setItem('lv-voice', name); setVoiceName(name); window.speechSynthesis?.cancel(); speaking.current = 0; say('Calib vào hết. Q C không bị out.', true); };
+  useEffect(() => { const synth = window.speechSynthesis; if (!synth) return; synth.addEventListener('voiceschanged', refreshVoices); queueMicrotask(refreshVoices); return () => synth.removeEventListener('voiceschanged', refreshVoices); }, [refreshVoices]);
   const enableSound = () => {
     if (!audio.current) { const Context = window.AudioContext || (window as unknown as {webkitAudioContext?: typeof AudioContext}).webkitAudioContext; if (Context) audio.current = new Context(); }
     void audio.current?.resume(); soundOn.current = !soundOn.current; setSound(soundOn.current);
@@ -288,6 +300,7 @@ export default function LiveLab() {
       <button type="button" onClick={() => handle({type: 'gift', user: 'Bạn thử', gift: 'Hoa hồng', count: 1})}>Tặng quà</button>
       <button type="button" onClick={() => handle({type: 'follow', user: 'Bạn thử'})}>Theo dõi</button>
       <button type="button" onClick={toggleVoice}>{voice ? <><Mic/> Tắt đọc to</> : <><MicOff/> Bật đọc to</>}</button>
+      {voice && voiceList.length > 0 && <select aria-label="Chọn giọng đọc" value={voiceName} onChange={event => chooseVoice(event.target.value)}>{voiceList.map(name => <option key={name} value={name}>{name}</option>)}</select>}
       {voiceNote && <small>{voiceNote}</small>}
       <button type="button" onClick={enableSound}>{sound ? <><Volume2/> Tắt âm thanh</> : <><VolumeX/> Bật âm thanh</>}</button>
     </aside>}
