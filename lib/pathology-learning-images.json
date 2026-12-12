@@ -1,0 +1,58 @@
+[
+  {
+    "id": "epithelium",
+    "src": "/images/pathology/epithelium.jpg",
+    "width": 1209,
+    "height": 970,
+    "title": "Hình dạng và số lớp biểu mô",
+    "description": "Sơ đồ OpenStax: hàng ngang phân biệt lát, vuông, trụ; cột phân biệt một tầng, nhiều tầng và giả tầng. Đây là sơ đồ, không phải ảnh vi thể.",
+    "kind": "Sơ đồ",
+    "author": "OpenStax College",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:403_Epithelial_Tissue.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "Giữ nguyên ảnh và chú thích gốc; hiển thị co giãn."
+  },
+  {
+    "id": "connective",
+    "src": "/images/pathology/connective.jpg",
+    "width": 1212,
+    "height": 375,
+    "title": "Tế bào trong mô liên kết",
+    "description": "Hình ghép sơ đồ bên trái và ảnh mô bên phải: nhận diện tế bào sợi, tế bào mỡ và chất nền. Không diễn giải mọi cấu trúc trong sơ đồ như đã thấy trên ảnh.",
+    "kind": "Sơ đồ + ảnh mô",
+    "author": "OpenStax College",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:408_Connective_Tissue.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "Giữ nguyên ảnh và chú thích gốc; hiển thị co giãn."
+  },
+  {
+    "id": "adipose",
+    "src": "/images/pathology/adipose.jpg",
+    "width": 2180,
+    "height": 875,
+    "title": "Mô mỡ trắng",
+    "description": "Sơ đồ bên trái và ảnh mô bên phải: tế bào mỡ có khoang sáng lớn, viền bào tương mỏng và nhân lệch.",
+    "kind": "Sơ đồ + ảnh mô",
+    "author": "OpenStax College",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:409_Adipose_Tissue.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "Giữ nguyên ảnh và chú thích gốc; hiển thị co giãn."
+  },
+  {
+    "id": "plasma",
+    "src": "/images/pathology/plasma-gastritis.jpg",
+    "width": 2080,
+    "height": 1536,
+    "title": "Tương bào trong niêm mạc dạ dày viêm mạn",
+    "description": "Ảnh H&E từ nguồn ghi nhận thâm nhiễm tương bào trong viêm dạ dày mạn. Chú ý nhân lệch và bào tương; đây là ảnh có tổn thương viêm, không phải mô bình thường.",
+    "kind": "Ảnh mô · H&E",
+    "author": "Mikael Häggström, M.D.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Histopathology_of_mucosal_plasma_cell_infiltrate_in_chronic_gastritis.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Giữ nguyên ảnh và dấu chỉ dẫn gốc; hiển thị co giãn."
+  }
+]

@@ -1,0 +1,1568 @@
+{
+  "sources": [
+    {
+      "id": "S01",
+      "title": "How to handle lipemic CBC samples on Sysmex hematology analyzers?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40438559/",
+      "organization": "Radišić Biljak và cộng sự, Advances in Laboratory Medicine, 2025"
+    },
+    {
+      "id": "S02",
+      "title": "Howell-Jolly body",
+      "url": "https://imagebank.hematology.org/image/63694/howelljolly-body",
+      "organization": "American Society of Hematology, ASH Image Bank"
+    },
+    {
+      "id": "S03",
+      "title": "Anemia in Chronic Kidney Disease",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/anemia",
+      "organization": "NIDDK, National Institutes of Health"
+    },
+    {
+      "id": "S04",
+      "title": "Hemolytic Anemias",
+      "url": "https://arupconsult.com/content/hemolytic-anemias",
+      "organization": "ARUP Laboratories"
+    },
+    {
+      "id": "S05",
+      "title": "Guideline for Complete Blood Count in Medical Laboratories",
+      "url": "https://www.eflm.eu/upload/docs/Turkey-2021-Blood-Count.pdf",
+      "organization": "Turkish Biochemical Society; tài liệu được EFLM lưu trữ"
+    },
+    {
+      "id": "S06",
+      "title": "Myeloblast in Peripheral Blood Smear",
+      "url": "https://imagebank.hematology.org/image/65266/myeloblast-in-peripheral-blood-smear",
+      "organization": "American Society of Hematology, ASH Image Bank"
+    },
+    {
+      "id": "S07",
+      "title": "Promyelocyte",
+      "url": "https://imagebank.hematology.org/image/60399/promyelocyte",
+      "organization": "American Society of Hematology, ASH Image Bank"
+    },
+    {
+      "id": "S08",
+      "title": "Myelocyte",
+      "url": "https://imagebank.hematology.org/image/60506/myelocyte",
+      "organization": "American Society of Hematology, ASH Image Bank"
+    },
+    {
+      "id": "S09",
+      "title": "Metamyelocyte",
+      "url": "https://imagebank.hematology.org/image/60398/metamyelocyte?type=upload",
+      "organization": "American Society of Hematology, ASH Image Bank"
+    },
+    {
+      "id": "S10",
+      "title": "Hematopoiesis poster",
+      "url": "https://static.horiba.com/fileadmin/Horiba/Products/Medical/Academy/Poster/Hematology/Hematopoiesis_poster/Hematopoiesis_Hematology_Poster_HORIBA_Medical.pdf",
+      "organization": "HORIBA Medical"
+    },
+    {
+      "id": "S11",
+      "title": "Proerythroblast",
+      "url": "https://imagebank.hematology.org/image/60296/proerythroblast?type=upload",
+      "organization": "American Society of Hematology, ASH Image Bank"
+    },
+    {
+      "id": "S12",
+      "title": "Megakaryocyte producing platelets",
+      "url": "https://imagebank.hematology.org/image/64360/megakaryocyte-producing-platelets",
+      "organization": "American Society of Hematology, ASH Image Bank"
+    },
+    {
+      "id": "S13",
+      "title": "Megakaryocyte",
+      "url": "https://imagebank.hematology.org/image/1734/megakaryocyte--1",
+      "organization": "American Society of Hematology, ASH Image Bank"
+    },
+    {
+      "id": "S14",
+      "title": "Hypersegmented neutrophil",
+      "url": "https://imagebank.hematology.org/image/60400/hypersegmented-neutrophil?type=atlas",
+      "organization": "American Society of Hematology, ASH Image Bank"
+    },
+    {
+      "id": "S15",
+      "title": "Pelger-Huet anomaly",
+      "url": "https://imagebank.hematology.org/image/60045/pelgerhuet-anomaly",
+      "organization": "American Society of Hematology, ASH Image Bank"
+    },
+    {
+      "id": "S16",
+      "title": "Dysgranulopoiesis 2",
+      "url": "https://imagebank.hematology.org/image/65255/dysgranulopoiesis-2",
+      "organization": "American Society of Hematology, ASH Image Bank"
+    },
+    {
+      "id": "S17",
+      "title": "Toxic granulation",
+      "url": "https://imagebank.hematology.org/image/64404/toxic-granulation",
+      "organization": "American Society of Hematology, ASH Image Bank"
+    },
+    {
+      "id": "S18",
+      "title": "Acute Myeloid Leukemia - AML",
+      "url": "https://arupconsult.com/content/acute-myeloid-leukemia",
+      "organization": "ARUP Laboratories"
+    },
+    {
+      "id": "S19",
+      "title": "Auer rod in AML",
+      "url": "https://imagebank.hematology.org/image/65626/auer-rod-in-aml",
+      "organization": "American Society of Hematology, ASH Image Bank"
+    },
+    {
+      "id": "S20",
+      "title": "Acute Lymphoblastic Leukemia - ALL",
+      "url": "https://arupconsult.com/content/acute-lymphoblastic-leukemia",
+      "organization": "ARUP Laboratories"
+    },
+    {
+      "id": "S21",
+      "title": "Chronic Myeloid Leukemia - CML",
+      "url": "https://arupconsult.com/content/chronic-myelogenous-leukemia",
+      "organization": "ARUP Laboratories"
+    },
+    {
+      "id": "S22",
+      "title": "Chronic Lymphocytic Leukemia - CLL",
+      "url": "https://arupconsult.com/content/chronic-lymphocytic-leukemia",
+      "organization": "ARUP Laboratories"
+    },
+    {
+      "id": "S23",
+      "title": "Lymphocytosis with Smudge Cells Is Not Equivalent to Chronic Lymphocytic Leukemia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34248563/",
+      "organization": "Susman và cộng sự, Case Reports in Oncology, 2021"
+    },
+    {
+      "id": "S24",
+      "title": "Thalassemias",
+      "url": "https://arupconsult.com/content/thalassemias",
+      "organization": "ARUP Laboratories"
+    },
+    {
+      "id": "S25",
+      "title": "Target Cells",
+      "url": "https://imagebank.hematology.org/image/60310/target-cells",
+      "organization": "American Society of Hematology, ASH Image Bank"
+    },
+    {
+      "id": "S26",
+      "title": "Complete blood count application CBC",
+      "url": "https://www.sysmex-europe.com/academy/knowledge-centre/technologies/complete-blood-count-application-cbc/",
+      "organization": "Sysmex Europe"
+    },
+    {
+      "id": "S27",
+      "title": "Schistocytes",
+      "url": "https://imagebank.hematology.org/image/60306/schistocytes",
+      "organization": "American Society of Hematology, ASH Image Bank"
+    },
+    {
+      "id": "S28",
+      "title": "Thrombocytopenic Disorders",
+      "url": "https://arupconsult.com/content/thrombocytopenic-disorders",
+      "organization": "ARUP Laboratories"
+    },
+    {
+      "id": "S29",
+      "title": "Giant platelets",
+      "url": "https://imagebank.hematology.org/image/60931/giant-platelets",
+      "organization": "American Society of Hematology, ASH Image Bank"
+    },
+    {
+      "id": "S30",
+      "title": "Myeloproliferative Neoplasms - MPNs",
+      "url": "https://arupconsult.com/content/myeloproliferative-neoplasms",
+      "organization": "ARUP Laboratories"
+    },
+    {
+      "id": "S31",
+      "title": "Iron Deficiency Anemia",
+      "url": "https://arupconsult.com/content/iron-deficiency-anemia",
+      "organization": "ARUP Laboratories"
+    },
+    {
+      "id": "S32",
+      "title": "Anemia",
+      "url": "https://arupconsult.com/content/anemia",
+      "organization": "ARUP Laboratories"
+    },
+    {
+      "id": "S33",
+      "title": "Definition of absolute neutrophil count",
+      "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/absolute-neutrophil-count",
+      "organization": "National Cancer Institute"
+    },
+    {
+      "id": "S34",
+      "title": "CBC-O",
+      "url": "https://www.sysmex-europe.com/products/products-detail/cbc-o/",
+      "organization": "Sysmex Europe"
+    },
+    {
+      "id": "S35",
+      "title": "Effects of hemolysis interference on routine biochemistry parameters",
+      "url": "https://biochemia-medica.com/en/journal/21/1/10.11613/BM.2011.015/fullArticle/1000",
+      "organization": "Koseoglu và cộng sự, Biochemia Medica, 2011"
+    },
+    {
+      "id": "S36",
+      "title": "Impact of Individualized Hemolysis Management Based on Biological Variation Cut-offs in a Clinical Laboratory",
+      "url": "https://www.annlabmed.org/journal/view.html?number=2&spage=169&volume=42",
+      "organization": "Marques-Garcia và cộng sự, Annals of Laboratory Medicine, 2022"
+    },
+    {
+      "id": "S37",
+      "title": "Investigating the effects of endogenous lipaemia on the measurement of sodium by indirect ion specific electrode potentiometry",
+      "url": "https://journals.sagepub.com/doi/10.1177/00045632221098628",
+      "organization": "McCarron và cộng sự, Annals of Clinical Biochemistry, 2022"
+    },
+    {
+      "id": "S38",
+      "title": "Lipaemic samples: Effective process for lipid reduction using high speed centrifugation compared with ultracentrifugation",
+      "url": "https://www.biochemia-medica.com/en/journal/21/1/10.11613/BM.2011.016/fullArticle",
+      "organization": "Dimeski và Jones, Biochemia Medica, 2011"
+    },
+    {
+      "id": "S39",
+      "title": "Hemolysis, Icterus, and Lipemia: Evaluation of Interference",
+      "url": "https://labmedonline.org/journal/view.html?doi=10.47429/lmo.2026.16.1.19",
+      "organization": "Laboratory Medicine Online, nghiên cứu thực nghiệm, 2026"
+    },
+    {
+      "id": "S40",
+      "title": "Pseudohypertriglyceridemia: A Novel Case with Important Clinical Implications",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7428955/",
+      "organization": "Rughani và cộng sự, báo cáo ca, 2020"
+    },
+    {
+      "id": "S41",
+      "title": "Analytical Considerations in the Evaluation of Thyroid Function",
+      "url": "https://arupconsult.com/content/analytical-considerations-evaluation-thyroid-function",
+      "organization": "ARUP Laboratories"
+    },
+    {
+      "id": "S42",
+      "title": "Lipemia interferences in routine clinical biochemical tests",
+      "url": "https://www.biochemia-medica.com/en/journal/21/2/10.11613/BM.2011.025/fullArticle",
+      "organization": "Calmarza và Cordero, Biochemia Medica, 2011"
+    },
+    {
+      "id": "S43",
+      "title": "Reducing hemolysis in blood samples",
+      "url": "https://www.radiometer.com/en/knowledge-center/minimizing-preanalytical-errors-in-blood-gas-testing/preanalytical-errors-hemolysis",
+      "organization": "Radiometer"
+    },
+    {
+      "id": "S44",
+      "title": "Contamination of lithium heparin blood by K2-ethylenediaminetetraacetic acid: an experimental evaluation",
+      "url": "https://www.biochemia-medica.com/en/journal/24/3/10.11613/BM.2014.038/fullArticle",
+      "organization": "Lima-Oliveira và cộng sự, Biochemia Medica, 2014"
+    },
+    {
+      "id": "S45",
+      "title": "Prolonged PT and aPTT due to underfilled specimen tubes with 3.2% citrate anticoagulant",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9620035/",
+      "organization": "Reneke và cộng sự, American Journal of Clinical Pathology, 1998"
+    },
+    {
+      "id": "S46",
+      "title": "Stabilizing Glucose, Honoring the Order, and Saluting a Pioneer",
+      "url": "https://www.gbo.com/en-int/podcast-blog/blog/article/ice-it-spin-it-or-stabilize-it-best-practices-for-glucose-sample-integrity",
+      "organization": "Greiner Bio-One"
+    },
+    {
+      "id": "S47",
+      "title": "Venous blood sampling guidelines",
+      "url": "https://www.eflm.eu/upload/docs/WG-PRE%20Venous%20blood%20sampling_for%20EFLM%20NSs.pdf",
+      "organization": "EFLM Working Group for the Preanalytical Phase"
+    },
+    {
+      "id": "S48",
+      "title": "Mix-up of samples in blood gas testing",
+      "url": "https://www.radiometer.com/en/knowledge-center/minimizing-preanalytical-errors-in-blood-gas-testing/mix-up-of-samples-in-blood-gas-testing",
+      "organization": "Radiometer"
+    },
+    {
+      "id": "S49",
+      "title": "Spurious life-threatening hypermagnesemia caused by a preanalytical error",
+      "url": "https://biochemia-medica.com/en/journal/36/3/10.11613/BM.2026.031001/fullArticle",
+      "organization": "Biochemia Medica, báo cáo ca, 2026"
+    },
+    {
+      "id": "S50",
+      "title": "Westgard Rules and Multirules",
+      "url": "https://www.westgard.com/westgard-rules.html",
+      "organization": "Westgard QC"
+    },
+    {
+      "id": "S51",
+      "title": "An approach to optimize delta checks in test panels – The effect of the number of rules included",
+      "url": "https://journals.sagepub.com/doi/10.1177/0004563220904749",
+      "organization": "Tan, Markus và Loh, Annals of Clinical Biochemistry, 2020"
+    },
+    {
+      "id": "N01",
+      "title": "Glucose in Urine Test",
+      "url": "https://medlineplus.gov/lab-tests/glucose-in-urine-test/",
+      "organization": "MedlinePlus · National Library of Medicine"
+    },
+    {
+      "id": "N02",
+      "title": "JARDIANCE: prescribing information · Positive urine glucose test",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5777b8a8-ada6-4950-8548-43a1de11f075",
+      "organization": "DailyMed · National Library of Medicine"
+    },
+    {
+      "id": "N03",
+      "title": "Guidelines and Recommendations for Laboratory Analysis in the Diagnosis and Management of Diabetes Mellitus",
+      "url": "https://doi.org/10.2337/dci23-0036",
+      "organization": "ADA / AACC · Diabetes Care, 2023"
+    },
+    {
+      "id": "N04",
+      "title": "Prolonged Clotting Time Evaluation",
+      "url": "https://arupconsult.com/content/prolonged-clotting-time-evaluation",
+      "organization": "ARUP Laboratories"
+    },
+    {
+      "id": "N05",
+      "title": "Factor VIII Inhibitor Evaluation, Plasma",
+      "url": "https://www.mayocliniclabs.com/test-catalog/overview/607424",
+      "organization": "Mayo Clinic Laboratories"
+    },
+    {
+      "id": "N06",
+      "title": "Disseminated Intravascular Coagulation – DIC",
+      "url": "https://arupconsult.com/content/disseminated-intravascular-coagulation",
+      "organization": "ARUP Laboratories"
+    },
+    {
+      "id": "N07",
+      "title": "Impacts of Common Anticoagulants on Coagulation Testing",
+      "url": "https://arupconsult.com/content/impacts-common-anticoagulants",
+      "organization": "ARUP Laboratories"
+    },
+    {
+      "id": "N08",
+      "title": "Thyroid Function Tests",
+      "url": "https://www.thyroid.org/thyroid-function-tests/",
+      "organization": "American Thyroid Association"
+    },
+    {
+      "id": "N09",
+      "title": "Hypothyroidism",
+      "url": "https://arupconsult.com/content/hypothyroidism",
+      "organization": "ARUP Laboratories"
+    },
+    {
+      "id": "N10",
+      "title": "Thyrotoxicosis – Hyperthyroidism",
+      "url": "https://arupconsult.com/content/thyrotoxicosis-hyperthyroidism",
+      "organization": "ARUP Laboratories"
+    },
+    {
+      "id": "N11",
+      "title": "Thyroid Autoantibodies Profile, Serum",
+      "url": "https://www.mayocliniclabs.com/test-catalog/overview/82041",
+      "organization": "Mayo Clinic Laboratories"
+    },
+    {
+      "id": "N12",
+      "title": "Thyrotropin Receptor Antibody, Serum",
+      "url": "https://www.mayocliniclabs.com/test-catalog/Overview/81797",
+      "organization": "Mayo Clinic Laboratories"
+    },
+    {
+      "id": "N13",
+      "title": "Thyroid-Stimulating Immunoglobulin, Serum",
+      "url": "https://www.mayocliniclabs.com/test-catalog/overview/8634",
+      "organization": "Mayo Clinic Laboratories"
+    },
+    {
+      "id": "N14",
+      "title": "Thyroid Stimulating Hormone and Thyroid Hormones: An ATA-Commissioned Review",
+      "url": "https://doi.org/10.1089/thy.2023.0169",
+      "organization": "American Thyroid Association · Thyroid, 2023"
+    },
+    {
+      "id": "N15",
+      "title": "Troponin T, 5th Generation, Plasma",
+      "url": "https://www.mayocliniclabs.com/test-catalog/overview/65832",
+      "organization": "Mayo Clinic Laboratories"
+    },
+    {
+      "id": "N16",
+      "title": "Troponin I, High Sensitivity, Plasma",
+      "url": "https://www.mayocliniclabs.com/test-catalog/Overview/614422",
+      "organization": "Mayo Clinic Laboratories"
+    },
+    {
+      "id": "N17",
+      "title": "Fifth Universal Definition of Myocardial Infarction (2026)",
+      "url": "https://doi.org/10.1093/eurheartj/ehag101",
+      "organization": "ESC / ACC / AHA / WHF · European Heart Journal, 2026"
+    },
+    {
+      "id": "N18",
+      "title": "Recommendations for Institutions Transitioning to High-Sensitivity Troponin Testing",
+      "url": "https://www.acc.org/~/media/Non-Clinical/Files-PDFs-Excel-MS-Word-etc/Tools%20and%20Practice%20Support/Quality%20Programs/Emergency-Department-2020/Session-1/Recommendations%20for%20Institutions%20Transitioning%20to%20High-Sensitivity%20Troponin%20Testing.pdf",
+      "organization": "American College of Cardiology"
+    },
+    {
+      "id": "N19",
+      "title": "Prothrombin Time Mix 1:1, Plasma",
+      "url": "https://www.mayocliniclabs.com/test-catalog/overview/602183",
+      "organization": "Mayo Clinic Laboratories"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q001",
+      "category": "Huyết học",
+      "topic": "Nhiễu công thức máu",
+      "question": "Triglyceride tăng cao làm huyết tương đục có thể ảnh hưởng chỉ số nào trên công thức máu?",
+      "answer": "Lipemia có thể làm Hb đo quang tăng giả do độ đục. Vì MCH và MCHC được tính từ Hb, chúng cũng có thể tăng giả; RBC và Hct không nhất thiết tăng tương ứng. Mức nhiễu tùy máy. Cần đối chiếu cờ báo, tính nhất quán và quy trình xử lý đã xác nhận.",
+      "sourceIds": [
+        "S01"
+      ],
+      "aliases": [
+        "trig",
+        "triglycerid",
+        "TG",
+        "lipid",
+        "lipemia"
+      ]
+    },
+    {
+      "id": "Q002",
+      "category": "Huyết học",
+      "topic": "Sau cắt lách",
+      "question": "Sau cắt lách, phết máu có thể có đặc điểm gì và vì sao?",
+      "answer": "Có thể thấy thể Howell–Jolly và hồng cầu bia; tiểu cầu cũng có thể tăng. Lách vốn loại bỏ thể vùi và tham gia giữ, thanh thải tế bào nên các dấu hiệu này dễ xuất hiện khi mất chức năng lách. Hồng cầu nhân còn phụ thuộc bệnh nền và mức kích thích tạo máu.",
+      "sourceIds": [
+        "S02",
+        "S25",
+        "S30"
+      ],
+      "aliases": [
+        "splenectomy"
+      ]
+    },
+    {
+      "id": "Q003",
+      "category": "Huyết học",
+      "topic": "Thiếu máu do thận",
+      "question": "Vì sao bệnh thận mạn có thể gây thiếu máu?",
+      "answer": "Thận tổn thương tạo không đủ erythropoietin so với nhu cầu, khiến tủy giảm sinh hồng cầu. Viêm, thiếu hoặc hạn chế sử dụng sắt, mất máu và đời sống hồng cầu ngắn cũng góp phần. Không nên quy mọi thiếu máu ở người bệnh thận cho thiếu EPO; cần đánh giá thêm nguyên nhân phối hợp.",
+      "sourceIds": [
+        "S03"
+      ],
+      "aliases": [
+        "suy thận",
+        "CKD",
+        "EPO",
+        "erythropoietin"
+      ]
+    },
+    {
+      "id": "Q004",
+      "category": "Huyết học",
+      "topic": "Tán huyết trong cơ thể",
+      "question": "Tán huyết trong cơ thể thường làm công thức máu thay đổi như thế nào?",
+      "answer": "Hb có thể giảm nếu mức phá hủy vượt khả năng bù của tủy. Hồng cầu lưới thường tăng sau khi tủy đáp ứng; MCV có thể tăng vì hồng cầu lưới lớn. Đáp ứng này có thể kém khi thiếu sắt hoặc suy tủy. Phết máu định hướng nguyên nhân, cần phối hợp các dấu ấn tán huyết.",
+      "sourceIds": [
+        "S04"
+      ],
+      "aliases": [
+        "tan máu",
+        "hemolysis"
+      ]
+    },
+    {
+      "id": "Q005",
+      "category": "Huyết học",
+      "topic": "Tán huyết trong ống",
+      "question": "Tán huyết xảy ra trong ống EDTA có thể làm Hb và Hct không tương xứng ra sao?",
+      "answer": "Hồng cầu bị vỡ khiến RBC và Hct có thể giảm, trong khi phép đo Hb toàn phần vẫn đo cả Hb đã thoát ra. Vì vậy MCH/MCHC có thể tăng giả. Ảnh hưởng cụ thể tùy nguyên lý máy; không dùng những chỉ số này để kết luận bệnh lý hồng cầu khi mẫu chưa đạt chất lượng.",
+      "sourceIds": [
+        "S05"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q006",
+      "category": "Huyết học",
+      "topic": "Nguyên tủy bào",
+      "question": "Những dấu hiệu nào gợi ý nguyên tủy bào trên tiêu bản?",
+      "answer": "Nguyên tủy bào thường có tỷ lệ nhân/bào tương cao, chất nhiễm sắc mịn và hạch nhân rõ; bào tương ít, đôi khi có ít hạt azurophil. Hình thái thay đổi giữa các trường hợp. Nhận diện blast là bước định hướng; xác định dòng cần phối hợp miễn dịch, di truyền và bối cảnh bệnh.",
+      "sourceIds": [
+        "S06",
+        "S18"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q007",
+      "category": "Huyết học",
+      "topic": "Tiền tủy bào",
+      "question": "Tiền tủy bào khác nguyên tủy bào ở điểm nào dễ nhận thấy?",
+      "answer": "Tiền tủy bào thường có bào tương nhiều hơn, ái kiềm và chứa nhiều hạt nguyên phát azurophil; có thể thấy vùng sáng cạnh nhân. Nhân vẫn tương đối non và có thể còn hạch nhân. Không đồng nhất tiền tủy bào bình thường trong tủy với tiền tủy bào bất thường của bệnh bạch cầu.",
+      "sourceIds": [
+        "S07"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q008",
+      "category": "Huyết học",
+      "topic": "Tủy bào",
+      "question": "Đặc điểm nào giúp nhận diện tủy bào dòng hạt?",
+      "answer": "Tủy bào bắt đầu có hạt đặc hiệu cùng hạt nguyên phát. Nhân thường tròn hoặc bầu dục, chất nhiễm sắc cô đặc hơn tiền tủy bào và hạch nhân không nổi bật. Tủy bào không thường gặp trong máu ngoại vi bình thường; có thể xuất hiện trong đáp ứng phản ứng hoặc bệnh tăng sinh dòng tủy.",
+      "sourceIds": [
+        "S08"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q009",
+      "category": "Huyết học",
+      "topic": "Hậu tủy bào và đũa",
+      "question": "Phân biệt hậu tủy bào và bạch cầu trung tính đũa bằng hình dạng nhân thế nào?",
+      "answer": "Hậu tủy bào có nhân lõm nhẹ, điển hình độ lõm chưa vượt một nửa bề rộng nhân. Ở dạng đũa, nhân kéo dài và lõm sâu hơn, thường hình móng ngựa nhưng chưa tạo các múi nối bằng sợi mảnh. Cần áp dụng thống nhất tiêu chí hình thái của phòng xét nghiệm khi đếm.",
+      "sourceIds": [
+        "S09",
+        "S10"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q010",
+      "category": "Huyết học",
+      "topic": "Chuyển trái",
+      "question": "Thấy tủy bào và hậu tủy bào trong máu có đồng nghĩa bạch cầu mạn dòng tủy không?",
+      "answer": "Không. Đây là biểu hiện chuyển trái, có thể gặp trong nhiễm trùng, viêm, tác động yếu tố tăng trưởng hoặc bệnh tủy. Cần xem mức tăng bạch cầu, phân bố các giai đoạn, bạch cầu ái kiềm và diễn tiến. Nếu nghi CML, phải làm xét nghiệm xác định BCR::ABL1 theo chỉ định.",
+      "sourceIds": [
+        "S08",
+        "S09",
+        "S21"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q011",
+      "category": "Huyết học",
+      "topic": "Trưởng thành hồng cầu",
+      "question": "Dòng hồng cầu trưởng thành theo trình tự nào?",
+      "answer": "Trình tự hình thái gồm nguyên tiền hồng cầu, nguyên hồng cầu ưa kiềm, đa sắc, ưa acid, hồng cầu lưới rồi hồng cầu trưởng thành. Dần dần nhân cô đặc và bị đẩy ra; bào tương chuyển từ xanh sang hồng khi tổng hợp Hb. Tên gọi có thể khác giữa giáo trình, nên đối chiếu thuật ngữ tương đương.",
+      "sourceIds": [
+        "S10",
+        "S11"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q012",
+      "category": "Huyết học",
+      "topic": "Hồng cầu lưới",
+      "question": "Vì sao hồng cầu lưới hữu ích khi đánh giá thiếu máu?",
+      "answer": "Hồng cầu lưới phản ánh mức đáp ứng tạo hồng cầu của tủy. Tăng phù hợp có thể gặp khi bù sau mất máu hoặc tán huyết; đáp ứng thấp gợi ý giảm sản xuất. Nên xem số lượng tuyệt đối hoặc chỉ số đã hiệu chỉnh, vì tỷ lệ phần trăm đơn thuần có thể gây hiểu nhầm khi RBC giảm.",
+      "sourceIds": [
+        "S32"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q013",
+      "category": "Huyết học",
+      "topic": "Dòng mẫu tiểu cầu",
+      "question": "Tiểu cầu được tạo ra từ tế bào nào, có phải mỗi tiểu cầu là một tế bào có nhân không?",
+      "answer": "Tiểu cầu là các mảnh bào tương không nhân được tạo từ mẫu tiểu cầu trong tủy. Mẫu tiểu cầu trưởng thành rất lớn, nhân nhiều thùy và bào tương có hạt. Vì vậy không tìm “nhân tiểu cầu” trên phết máu; đánh giá tiểu cầu tập trung vào số lượng, kích thước, hạt và hiện tượng kết cụm.",
+      "sourceIds": [
+        "S12",
+        "S13"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q014",
+      "category": "Huyết học",
+      "topic": "Tăng phân thùy",
+      "question": "Bạch cầu trung tính tăng phân thùy có luôn là thiếu vitamin B12 không?",
+      "answer": "Không. Một tế bào có từ sáu múi nhân là dấu hiệu tăng phân thùy rõ, thường gợi ý thiếu B12 hoặc folate nhưng cũng gặp trong rối loạn sinh tủy và hoàn cảnh khác. Cần phối hợp Hb, MCV, hình thái hồng cầu, tiền sử và xét nghiệm phù hợp; không chẩn đoán từ một tế bào.",
+      "sourceIds": [
+        "S14"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q015",
+      "category": "Huyết học",
+      "topic": "Giảm phân thùy",
+      "question": "Bạch cầu hai múi kiểu Pelger–Huët có luôn là chuyển trái không?",
+      "answer": "Không. Tế bào Pelger–Huët có thể là bạch cầu trưởng thành giảm phân thùy, với chất nhiễm sắc cô đặc. Có dạng di truyền và dạng mắc phải giả Pelger–Huët. Cần xem hạt bào tương, tỷ lệ tế bào bất thường, bệnh sử và các dòng khác, tránh đếm tất cả thành bạch cầu đũa.",
+      "sourceIds": [
+        "S15",
+        "S16"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q016",
+      "category": "Huyết học",
+      "topic": "Hạt độc",
+      "question": "“Hạt độc” của bạch cầu trung tính có nghĩa là nhìn thấy vi khuẩn trong tế bào không?",
+      "answer": "Không. Hạt độc là các hạt bào tương nổi rõ, to và bắt màu đậm hơn bình thường, thường trong đáp ứng viêm mạnh. Đây không phải cách gọi vi khuẩn nội bào. Nên đánh giá cùng thể Döhle, không bào, chuyển trái và bối cảnh lâm sàng; màu nhuộm cũng ảnh hưởng mức nhìn thấy hạt.",
+      "sourceIds": [
+        "S17"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q017",
+      "category": "Huyết học",
+      "topic": "Giảm hạt",
+      "question": "Bạch cầu trung tính giảm hạt gợi ý điều gì và cần kiểm tra gì trước?",
+      "answer": "Giảm hạt có thể là dấu hiệu loạn sản, nhất là khi kèm nhân bất thường và giảm một hay nhiều dòng tế bào. Tuy nhiên chất lượng nhuộm ảnh hưởng nhận xét. Cần kiểm tra vùng tiêu bản thích hợp, so với tế bào khác và tiêu bản đạt chuẩn trước khi quy kết bệnh lý tủy.",
+      "sourceIds": [
+        "S16"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q018",
+      "category": "Huyết học",
+      "topic": "Thể Auer",
+      "question": "Thể Auer giúp ích gì khi nghi bạch cầu cấp?",
+      "answer": "Thể Auer là cấu trúc dạng que trong bào tương, chứa các thành phần hạt giàu myeloperoxidase, gợi ý biệt hóa dòng tủy. Có thể gặp trong một số bệnh lý dòng tủy; không thấy thể Auer không loại trừ AML. Phân loại bạch cầu cấp vẫn cần phối hợp hình thái, miễn dịch và di truyền.",
+      "sourceIds": [
+        "S19",
+        "S18"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q019",
+      "category": "Huyết học",
+      "topic": "Bạch cầu cấp",
+      "question": "Số lượng bạch cầu không tăng có loại trừ bạch cầu cấp không?",
+      "answer": "Không. Bạch cầu cấp có thể biểu hiện giảm tế bào máu do suy tủy; số lượng bạch cầu ngoại vi không bắt buộc tăng. Thiếu máu, giảm tiểu cầu hoặc tế bào non bất thường cần được đánh giá theo quy trình. CBC và phết máu chỉ là bước đầu, không thay thế khảo sát tủy và định dòng.",
+      "sourceIds": [
+        "S20",
+        "S18"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q020",
+      "category": "Huyết học",
+      "topic": "Định dòng blast",
+      "question": "Có thể phân biệt chắc chắn AML và ALL chỉ bằng hình blast trên lam không?",
+      "answer": "Hình thái có thể gợi ý nhưng nhiều blast chồng lấp đặc điểm giữa các dòng. Miễn dịch dòng chảy giúp xác định kiểu hình B, T hoặc tủy; xét nghiệm di truyền bổ sung phân nhóm. Kết luận cần tích hợp các dữ kiện, đặc biệt khi blast ít hạt hoặc không có thể Auer.",
+      "sourceIds": [
+        "S20"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q021",
+      "category": "Huyết học",
+      "topic": "Bạch cầu mạn dòng tủy",
+      "question": "Một lam nhiều giai đoạn trưởng thành dòng hạt kèm tăng ái kiềm gợi ý gì?",
+      "answer": "Tổ hợp này có thể gợi ý CML, nhất là khi tăng bạch cầu kéo dài. Tuy nhiên cần phân biệt phản ứng tăng bạch cầu và các bệnh tăng sinh khác. Dấu hiệu xác định quan trọng là BCR::ABL1; hình lam hoặc số lượng bạch cầu đơn độc không đủ để gắn nhãn CML.",
+      "sourceIds": [
+        "S21"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q022",
+      "category": "Huyết học",
+      "topic": "Bóng nhân và CLL",
+      "question": "Thấy nhiều bóng nhân Gumprecht có đủ kết luận bạch cầu mạn dòng lympho không?",
+      "answer": "Không. Bóng nhân là tế bào bị vỡ trong quá trình làm lam, thường nổi bật ở CLL nhưng không đặc hiệu. Cần xem lymphocyte tuyệt đối, tính kéo dài và kiểu hình miễn dịch của quần thể lympho. Các bệnh tăng sinh lympho khác hoặc hoàn cảnh không ác tính cũng có thể tạo bóng nhân.",
+      "sourceIds": [
+        "S22",
+        "S23"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q023",
+      "category": "Huyết học",
+      "topic": "Thalassemia và thiếu sắt",
+      "question": "MCV thấp nhưng RBC tương đối cao gợi ý thalassemia hay thiếu sắt?",
+      "answer": "Mẫu hình này nghiêng về thể mang gen thalassemia hơn, nhưng chỉ có giá trị sàng lọc. Thiếu sắt và thalassemia có thể cùng tồn tại. Cần phối hợp ferritin trong bối cảnh viêm, xét nghiệm thành phần Hb và khi cần xét nghiệm gen. Không dùng riêng Mentzer hoặc MCV để chẩn đoán.",
+      "sourceIds": [
+        "S24",
+        "S31"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q024",
+      "category": "Huyết học",
+      "topic": "Hồng cầu bia",
+      "question": "Hồng cầu bia có phải chỉ xuất hiện trong thalassemia không?",
+      "answer": "Không. Hồng cầu bia phản ánh tỷ lệ diện tích màng so với thể tích tế bào tăng. Ngoài thalassemia, có thể gặp ở bệnh gan, một số biến thể Hb và sau cắt lách; đôi khi do kỹ thuật làm lam. Cần xem kích thước hồng cầu, phân bố trên lam và xét nghiệm đi kèm.",
+      "sourceIds": [
+        "S25"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q025",
+      "category": "Huyết học",
+      "topic": "Hồng cầu nhân",
+      "question": "Có hồng cầu nhân thì có luôn phải tự hiệu chỉnh số lượng WBC không?",
+      "answer": "Không. Một số máy tách và đếm riêng NRBC nên đã báo WBC hiệu chỉnh. Hiệu chỉnh thêm lần nữa sẽ làm thấp WBC sai. Chỉ áp dụng công thức thủ công khi phương pháp thực sự gộp NRBC vào tổng tế bào có nhân, theo hướng dẫn máy và quy trình phòng xét nghiệm.",
+      "sourceIds": [
+        "S26"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q026",
+      "category": "Huyết học",
+      "topic": "Mảnh vỡ hồng cầu",
+      "question": "Schistocyte gợi ý cơ chế gì, có tự nó xác định TTP không?",
+      "answer": "Schistocyte là mảnh hồng cầu có góc cạnh, thường hình thành do tổn thương cơ học hoặc vi mạch. Dấu hiệu này không riêng cho TTP. Cần phối hợp tiểu cầu, dấu ấn tán huyết và bối cảnh lâm sàng; các trường hợp nghi bệnh vi mạch huyết khối cần được chuyển đánh giá khẩn theo quy trình.",
+      "sourceIds": [
+        "S27",
+        "S04"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q027",
+      "category": "Huyết học",
+      "topic": "Hồng cầu hình cầu",
+      "question": "Có hồng cầu hình cầu là đã xác định bệnh hồng cầu hình cầu di truyền chưa?",
+      "answer": "Chưa. Hồng cầu hình cầu có thể gặp trong bệnh màng hồng cầu di truyền và tán huyết miễn dịch. Cần xem bằng chứng tán huyết, tiền sử gia đình và DAT; các xét nghiệm màng hồng cầu được lựa chọn tiếp theo. Hình thái giúp định hướng nhưng không phân biệt nguyên nhân một cách chắc chắn.",
+      "sourceIds": [
+        "S04"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q028",
+      "category": "Huyết học",
+      "topic": "Giảm tiểu cầu giả",
+      "question": "Máy báo tiểu cầu thấp và có cờ kết cụm: nên nghĩ gì?",
+      "answer": "Cần loại trừ giảm tiểu cầu giả do kết cụm, thường liên quan EDTA, trước khi diễn giải là giảm thật. Kiểm tra phết máu, kể cả đuôi và rìa lam. Mẫu với chất chống đông khác có thể hữu ích theo quy trình đã xác nhận; phải xét đến pha loãng và khả năng vẫn kết cụm.",
+      "sourceIds": [
+        "S28"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q029",
+      "category": "Huyết học",
+      "topic": "Tiểu cầu khổng lồ",
+      "question": "Vì sao có nhiều tiểu cầu khổng lồ mà máy lại báo PLT thấp?",
+      "answer": "Tiểu cầu quá lớn có thể nằm ngoài ngưỡng kích thước mà một số kênh máy nhận là tiểu cầu, dẫn tới đếm thiếu. Chúng có thể gặp trong tăng luân chuyển, bệnh tủy hoặc rối loạn di truyền. Cần đối chiếu lam và phương pháp đếm phù hợp; không suy ra nguyên nhân chỉ từ MPV.",
+      "sourceIds": [
+        "S29"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q030",
+      "category": "Huyết học",
+      "topic": "Tăng tiểu cầu",
+      "question": "Một kết quả tiểu cầu tăng đã đủ chẩn đoán tăng tiểu cầu tiên phát chưa?",
+      "answer": "Chưa. Tăng tiểu cầu có thể do phản ứng hoặc bệnh tăng sinh tủy. Cần xác nhận kết quả, xem diễn tiến, phết máu, tình trạng viêm và sắt trước khi lựa chọn xét nghiệm chuyên sâu. Chẩn đoán bệnh tăng sinh tủy phối hợp tiêu chí lâm sàng, hình thái tủy và dấu ấn phân tử.",
+      "sourceIds": [
+        "S30",
+        "S31"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q031",
+      "category": "Huyết học",
+      "topic": "Giảm tiểu cầu",
+      "question": "Khi PLT thấp thật, nên đọc thêm gì trên công thức máu và lam?",
+      "answer": "Xem giảm tiểu cầu đơn độc hay kèm thiếu máu, giảm bạch cầu; đồng thời tìm mảnh vỡ hồng cầu, blast và bất thường kích thước tiểu cầu. Các tổ hợp này định hướng những cơ chế khác nhau. Mức PLT cần được đặt trong diễn tiến và triệu chứng, không tự xác định nguyên nhân từ một con số.",
+      "sourceIds": [
+        "S28"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q032",
+      "category": "Huyết học",
+      "topic": "MCV bình thường",
+      "question": "MCV bình thường có loại trừ thiếu máu thiếu sắt không?",
+      "answer": "Không. Thiếu sắt giai đoạn sớm hoặc nhiều nguyên nhân phối hợp có thể cho MCV trong khoảng tham chiếu. MCV là giá trị trung bình, có thể che khuất quần thể hồng cầu nhỏ và lớn cùng hiện diện. Cần đọc Hb, RDW, lam máu và đánh giá sắt trong bối cảnh phù hợp.",
+      "sourceIds": [
+        "S31",
+        "S32"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q033",
+      "category": "Huyết học",
+      "topic": "RDW",
+      "question": "RDW tăng có cho biết chắc chắn nguyên nhân thiếu máu không?",
+      "answer": "Không. RDW mô tả mức không đồng đều kích thước hồng cầu, không phải tên bệnh. Có thể tăng khi thiếu sắt, quần thể hồng cầu hỗn hợp hoặc đáp ứng tạo máu thay đổi. Cần đọc cùng MCV, Hb, hình thái và tiền sử; RDW bình thường cũng không loại trừ mọi bệnh hồng cầu.",
+      "sourceIds": [
+        "S32"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q034",
+      "category": "Huyết học",
+      "topic": "Bạch cầu tuyệt đối",
+      "question": "Tỷ lệ trung tính 80% có luôn là tăng số lượng trung tính không?",
+      "answer": "Không. Phần trăm phụ thuộc tương quan với các loại bạch cầu khác. Ví dụ WBC 2,0 × 10⁹/L và trung tính 80% cho số lượng trung tính 1,6 × 10⁹/L. Cần dùng số lượng tuyệt đối, khoảng tham chiếu phù hợp và bối cảnh, thay vì đánh giá tăng giảm từ phần trăm đơn thuần.",
+      "sourceIds": [
+        "S33"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q035",
+      "category": "Huyết học",
+      "topic": "Ngưng kết lạnh",
+      "question": "RBC thấp, MCV và MCHC rất cao có thể do ngưng kết lạnh không?",
+      "answer": "Có thể. Cụm hồng cầu có thể bị máy đếm như ít tế bào lớn, làm sai RBC và các chỉ số dẫn xuất. Cần kiểm tra lam, cờ máy và xử lý theo quy trình ngưng kết lạnh đã xác nhận. Chỉ chấp nhận kết quả khi đã chứng minh nhiễu được khắc phục.",
+      "sourceIds": [
+        "S34"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q036",
+      "category": "Sinh hóa và nhiễu",
+      "topic": "Tán huyết sinh hóa",
+      "question": "Vì sao mẫu tán huyết trong ống có thể tăng K, LDH và AST?",
+      "answer": "Hồng cầu bị vỡ giải phóng các thành phần nội bào vào huyết tương hoặc huyết thanh; K, LDH và AST là những xét nghiệm nhạy với hiện tượng này. Hb tự do còn gây nhiễu phản ứng đo. Mức ảnh hưởng tùy xét nghiệm và máy, nên đối chiếu chỉ số H cùng giới hạn của phương pháp.",
+      "sourceIds": [
+        "S35"
+      ],
+      "aliases": [
+        "tan máu",
+        "hemolysis"
+      ]
+    },
+    {
+      "id": "Q037",
+      "category": "Sinh hóa và nhiễu",
+      "topic": "Trong cơ thể hay trong ống",
+      "question": "Phân biệt tán huyết trong cơ thể với tán huyết trong ống bằng cách nào?",
+      "answer": "Không thể dựa riêng màu đỏ của mẫu. Tán huyết trong cơ thể thường có tổ hợp thiếu máu, hồng cầu lưới tăng phù hợp, bilirubin gián tiếp tăng và haptoglobin giảm. Tán huyết trong ống liên quan chất lượng lấy, vận chuyển mẫu. Cần đối chiếu nhiều dữ kiện và mẫu lấy lại đúng kỹ thuật nếu phù hợp.",
+      "sourceIds": [
+        "S04",
+        "S35"
+      ],
+      "aliases": [
+        "tan máu",
+        "hemolysis"
+      ]
+    },
+    {
+      "id": "Q038",
+      "category": "Sinh hóa và nhiễu",
+      "topic": "Chỉ số H",
+      "question": "Cùng một chỉ số H, có phải phải hủy tất cả xét nghiệm trên mẫu không?",
+      "answer": "Không nhất thiết. Mỗi xét nghiệm có mức nhạy nhiễu và giới hạn chấp nhận khác nhau. Một mẫu có thể không phù hợp để trả K hoặc LDH nhưng vẫn dùng được cho chỉ tiêu khác đã được thẩm định. Quyết định cần dựa giới hạn phương pháp, quy trình địa phương và trao đổi khi kết quả quan trọng.",
+      "sourceIds": [
+        "S36"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q039",
+      "category": "Sinh hóa và nhiễu",
+      "topic": "Natri và lipemia",
+      "question": "Mẫu rất đục có Na thấp trên ISE gián tiếp nhưng bình thường trên ISE trực tiếp: vì sao?",
+      "answer": "Lipid tăng nhiều làm giảm tỷ lệ nước trong một thể tích huyết tương. ISE gián tiếp có bước pha loãng và giả định tỷ lệ nước thông thường nên có thể báo Na thấp giả. ISE trực tiếp ít bị cơ chế này. Cần đối chiếu phương pháp và độ thẩm thấu, không tự kết luận hạ natri thật.",
+      "sourceIds": [
+        "S37"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q040",
+      "category": "Sinh hóa và nhiễu",
+      "topic": "Triglyceride và độ đục",
+      "question": "Có thể đổi mọi giá trị triglyceride thành một mức lipemia tương đương không?",
+      "answer": "Không có phép quy đổi chung đáng tin cho mọi mẫu. Độ đục còn phụ thuộc loại và kích thước lipoprotein, còn triglyceride là nồng độ chất được đo. Chỉ số L và triglyceride không tương quan cố định. Vì vậy không dùng một ngưỡng triglyceride duy nhất để suy ra mức nhiễu của mọi xét nghiệm.",
+      "sourceIds": [
+        "S37"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q041",
+      "category": "Sinh hóa và nhiễu",
+      "topic": "Xử lý lipemia",
+      "question": "Ly tâm thường có chắc loại hết lipemia để trả kết quả không?",
+      "answer": "Không. Khả năng tách phụ thuộc thành phần lipid và điều kiện ly tâm. Siêu ly tâm hoặc quy trình ly tâm tốc độ cao đã được xác nhận có thể giảm nhiễu cho một số xét nghiệm. Phải đánh giá kết quả sau xử lý và giới hạn áp dụng; không xem mẫu trong hơn là bằng chứng hết mọi nhiễu.",
+      "sourceIds": [
+        "S38"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q042",
+      "category": "Sinh hóa và nhiễu",
+      "topic": "Icterus",
+      "question": "Mẫu vàng đậm do bilirubin có làm mọi xét nghiệm sinh hóa cùng tăng không?",
+      "answer": "Không. Bilirubin có thể gây nhiễu quang học hoặc tương tác trong phản ứng, nên chiều và mức sai lệch phụ thuộc xét nghiệm, thuốc thử và máy. Cần xem chỉ số I và thông tin nhiễu của phương pháp cụ thể. Không thể suy kết quả của một hệ máy sang toàn bộ hệ khác.",
+      "sourceIds": [
+        "S39"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q043",
+      "category": "Sinh hóa và nhiễu",
+      "topic": "Bilirubin và tán huyết",
+      "question": "Tán huyết trong cơ thể làm bilirubin tăng, vậy mẫu vỡ hồng cầu trong ống cũng tăng bilirubin sao?",
+      "answer": "Không tương đương. Trong cơ thể, chuyển hóa heme có thể làm tăng bilirubin gián tiếp. Vỡ hồng cầu trong ống không tái tạo quá trình chuyển hóa đó; Hb tự do còn có thể gây bilirubin đo được thấp giả ở một số phương pháp. Cần phân biệt thay đổi sinh học với nhiễu phân tích.",
+      "sourceIds": [
+        "S04",
+        "S35"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q044",
+      "category": "Sinh hóa và nhiễu",
+      "topic": "Triglyceride tăng giả",
+      "question": "Triglyceride rất cao nhưng mẫu không đục có thể do glycerol tự do không?",
+      "answer": "Có thể, vì một số phép đo triglyceride định lượng glycerol sau thủy phân nhưng không trừ glycerol tự do sẵn có. Tuy nhiên mẫu trong không đủ để khẳng định tăng giả. Khi kết quả không phù hợp, trao đổi với phòng xét nghiệm về nguyên lý đo và phép đo có hiệu chỉnh glycerol nếu cần.",
+      "sourceIds": [
+        "S40"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q045",
+      "category": "Sinh hóa và nhiễu",
+      "topic": "Biotin",
+      "question": "Uống biotin có thể tạo mẫu kết quả TSH thấp và FT4 cao giả không?",
+      "answer": "Có thể xảy ra với một số miễn dịch xét nghiệm dùng hệ biotin–streptavidin. Chiều nhiễu phụ thuộc thiết kế xét nghiệm; không phải mọi nền tảng đều bị như nhau. Cần khai thác việc dùng thực phẩm bổ sung và đối chiếu phương pháp khi kết quả không phù hợp, thay vì kết luận ngay cường giáp.",
+      "sourceIds": [
+        "S41"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q046",
+      "category": "Sinh hóa và nhiễu",
+      "topic": "Kháng thể gây nhiễu",
+      "question": "Vì sao một xét nghiệm miễn dịch có thể bất thường trên máy này nhưng không trên máy khác?",
+      "answer": "Kháng thể dị loại có thể tương tác khác nhau với thuốc thử của từng nền tảng, tạo kết quả tăng hoặc giảm giả. Khi số liệu không phù hợp bệnh cảnh, có thể khảo sát bằng phương pháp khác, chất chặn hoặc cách xử lý đã xác nhận. Một kết quả bất nhất là tín hiệu điều tra, chưa chứng minh nhiễu.",
+      "sourceIds": [
+        "S41"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q047",
+      "category": "Sinh hóa và nhiễu",
+      "topic": "Macro-TSH",
+      "question": "TSH tăng kéo dài nhưng FT4 và bệnh cảnh không phù hợp có thể liên quan macro-TSH không?",
+      "answer": "Macro-TSH là phức hợp TSH với protein, thường là immunoglobulin, được một số phép đo nhận diện nhưng hoạt tính sinh học thấp. Nó có thể gây tăng TSH không phản ánh thiếu hormon tuyến giáp tương ứng. Cần trao đổi để khảo sát nhiễu phù hợp; không thể kết luận macro-TSH chỉ từ mẫu kết quả này.",
+      "sourceIds": [
+        "S41"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q048",
+      "category": "Sinh hóa và nhiễu",
+      "topic": "Mẫu sau loại lipid",
+      "question": "Có nên dùng phần mẫu đã loại lipid để báo lại triglyceride và cholesterol ban đầu không?",
+      "answer": "Không mặc nhiên. Xử lý loại lipid chủ động thay đổi chính thành phần cần định lượng, nên kết quả sau xử lý không còn đại diện nồng độ lipid ban đầu. Quy trình này chủ yếu nhằm giảm nhiễu cho chỉ tiêu phù hợp khác. Mỗi xét nghiệm cần quy định rõ phần mẫu, cách xử lý và phạm vi xác nhận.",
+      "sourceIds": [
+        "S42"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q049",
+      "category": "Sinh hóa và nhiễu",
+      "topic": "Kali trên khí máu",
+      "question": "Kali đo trên máy khí máu có miễn nhiễm với tán huyết không?",
+      "answer": "Không. Kali từ hồng cầu vỡ vẫn làm tăng kết quả trong máu toàn phần. Nếu hệ thống không có khả năng phát hiện tán huyết trong máu toàn phần, người dùng có thể không nhận được cảnh báo. Cần xem khả năng của máy và chất lượng lấy mẫu, không coi kết quả khí máu luôn là giá trị đối chứng.",
+      "sourceIds": [
+        "S43"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q050",
+      "category": "Sinh hóa và nhiễu",
+      "topic": "Hiệu chỉnh nhiễu",
+      "question": "Có nên tự trừ một lượng K cố định dựa trên mức tán huyết để trả kết quả không?",
+      "answer": "Không dùng hệ số chung cho mọi bệnh nhân và hệ máy. Quan hệ giữa tán huyết và sai lệch phụ thuộc đặc tính mẫu, xét nghiệm, nồng độ nền và cách xây dựng mô hình. Nên áp dụng giới hạn nhiễu cùng quy trình đã xác nhận; mẫu lấy lại phù hợp thường cần thiết khi kết quả bị ảnh hưởng.",
+      "sourceIds": [
+        "S36"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q051",
+      "category": "Tiền phân tích và chất lượng",
+      "topic": "Nhiễm EDTA",
+      "question": "K cao bất thường kèm Ca rất thấp có gợi ý mẫu bị nhiễm K-EDTA không?",
+      "answer": "Có thể. Muối K-EDTA đưa thêm kali vào mẫu, còn EDTA gắn ion kim loại làm giảm calci đo được và ảnh hưởng nhiều xét nghiệm khác. Đây chỉ là dấu hiệu cảnh báo. Cần xem quá trình lấy, chuyển mẫu và lấy lại đúng quy trình khi nghi nhiễm; không quy mọi cặp K cao–Ca thấp cho EDTA.",
+      "sourceIds": [
+        "S44"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q052",
+      "category": "Tiền phân tích và chất lượng",
+      "topic": "Ống citrate thiếu thể tích",
+      "question": "Vì sao ống citrate lấy thiếu máu có thể làm PT hoặc aPTT kéo dài giả?",
+      "answer": "Lượng citrate tương đối dư so với huyết tương sẽ giữ nhiều calci hơn trong phép thử đông máu, làm thời gian có thể kéo dài. Mức ảnh hưởng tùy phép thử, thuốc thử và thể tích thiếu. Cần tuân thủ vạch lấy mẫu và tiêu chí tiếp nhận đã xác nhận, không gộp máu từ nhiều ống thiếu.",
+      "sourceIds": [
+        "S45"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q053",
+      "category": "Tiền phân tích và chất lượng",
+      "topic": "Glucose giảm sau lấy mẫu",
+      "question": "Tại sao glucose có thể giảm khi chậm tách tế bào, kể cả trong ống có fluoride?",
+      "answer": "Tế bào tiếp tục tiêu thụ glucose sau lấy máu. Fluoride không ức chế ngay toàn bộ đường phân nên giai đoạn đầu vẫn có giảm glucose. Thời gian, nhiệt độ và số tế bào đều ảnh hưởng. Cần dùng loại ống và cách xử lý đã được xác nhận để bảo toàn nồng độ ban đầu.",
+      "sourceIds": [
+        "S46"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q054",
+      "category": "Tiền phân tích và chất lượng",
+      "topic": "Garô kéo dài",
+      "question": "Garô quá lâu có thể làm protein và một số thành phần máu tăng giả như thế nào?",
+      "answer": "Ứ trệ tĩnh mạch kéo dài làm nước và phân tử nhỏ thoát ra ngoài lòng mạch tương đối nhiều hơn các thành phần lớn. Vì vậy tế bào, protein và chất gắn protein có thể bị cô đặc. Nên hạn chế thời gian garô và tháo khi máu bắt đầu chảy theo quy trình lấy mẫu.",
+      "sourceIds": [
+        "S47"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q055",
+      "category": "Tiền phân tích và chất lượng",
+      "topic": "Mẫu CBC có cục đông",
+      "question": "Có thể gắp cục đông ra rồi chạy lại công thức máu không?",
+      "answer": "Không nên. Cục đông đã giữ một phần tế bào, khiến mẫu còn lại không đại diện máu ban đầu; mảnh đông nhỏ còn có thể gây tắc hoặc nhiễu máy. Gắp cục đông không phục hồi mẫu hợp lệ. Cần ghi nhận không phù hợp và xử lý lấy lại mẫu theo quy trình.",
+      "sourceIds": [
+        "S05"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q056",
+      "category": "Tiền phân tích và chất lượng",
+      "topic": "Lam máu và thời gian",
+      "question": "Vì sao nên làm lam sớm thay vì để mẫu EDTA quá lâu rồi mới đọc hình thái?",
+      "answer": "Tế bào thay đổi theo thời gian bảo quản, có thể xuất hiện biến dạng, không bào hoặc thoái hóa gây nhầm với bất thường bệnh lý. Thời gian chấp nhận phụ thuộc mục đích xét nghiệm và điều kiện đã xác nhận. Cần ghi nhận giờ lấy, giờ làm lam và xem chất lượng trước khi diễn giải.",
+      "sourceIds": [
+        "S05"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q057",
+      "category": "Tiền phân tích và chất lượng",
+      "topic": "Nhận diện mẫu",
+      "question": "QC đạt có bảo đảm kết quả đã thuộc đúng người bệnh không?",
+      "answer": "Không. QC giúp giám sát hiệu năng phân tích nhưng không xác nhận danh tính người đã được lấy máu. Nhầm người, nhầm nhãn hoặc gán sai kết quả vẫn có thể xảy ra. Cần đối chiếu định danh tại thời điểm lấy mẫu và duy trì liên kết người bệnh–mẫu–kết quả trong toàn bộ quy trình.",
+      "sourceIds": [
+        "S48"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q058",
+      "category": "Tiền phân tích và chất lượng",
+      "topic": "Nhiễm dịch truyền",
+      "question": "Glucose hoặc điện giải tăng bất thường trên mẫu lấy gần đường truyền có thể do gì?",
+      "answer": "Mẫu có thể lẫn dịch truyền, gây tăng chất có trong dịch và pha loãng những thành phần khác. Điều này đôi khi tạo tổ hợp kết quả rất không phù hợp bệnh cảnh. Cần kiểm tra vị trí, thời điểm lấy và loại dịch; lấy lại mẫu bằng quy trình phù hợp trước khi diễn giải bất thường nghi ngờ.",
+      "sourceIds": [
+        "S49"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q059",
+      "category": "Tiền phân tích và chất lượng",
+      "topic": "Quy tắc QC",
+      "question": "Một điểm QC vượt 2 SD có luôn buộc loại lượt chạy theo Westgard không?",
+      "answer": "Trong sơ đồ đa quy tắc Westgard cổ điển, 1:2s là cảnh báo để xem các quy tắc loại bỏ tiếp theo. Không tự động xem một điểm này là bằng chứng lượt chạy hỏng. Cách xử trí phải theo kế hoạch QC đã lựa chọn; nhiều sơ đồ hiện đại đánh giá trực tiếp các quy tắc loại bỏ.",
+      "sourceIds": [
+        "S50"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q060",
+      "category": "Tiền phân tích và chất lượng",
+      "topic": "Delta check",
+      "question": "Delta check vượt ngưỡng có nghĩa chắc chắn mẫu bị nhầm không?",
+      "answer": "Không. Chênh lệch lớn với kết quả trước có thể do thay đổi bệnh lý thật, can thiệp, sai mẫu hoặc lỗi phân tích. Delta check là công cụ phát hiện để điều tra. Cần xem khoảng thời gian, diễn tiến, chất lượng mẫu và kết quả liên quan trước khi quyết định xác nhận hay yêu cầu kiểm tra lại.",
+      "sourceIds": [
+        "S51"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "Q061",
+      "category": "Đường huyết và đường niệu",
+      "topic": "Đường niệu không tương ứng đường máu",
+      "question": "Vì sao người đái tháo đường có đường huyết bình thường hoặc giảm nhưng nước tiểu vẫn có đường?",
+      "answer": "Có ba điểm cần đối chiếu: thuốc ức chế SGLT2 làm tăng thải glucose qua thận; nước tiểu trong bàng quang có thể phản ánh giai đoạn đường máu tăng trước lúc lấy máu; và ngưỡng tái hấp thu glucose ở thận khác nhau giữa các người bệnh. Vì vậy, glucose niệu dương tính không chứng minh đường huyết hiện tại đang cao. Nếu đường máu thấp, cần đánh giá riêng kết quả đó và kiểm tra thời điểm lấy mẫu, xử lý mẫu cùng thuốc đang dùng.",
+      "sourceIds": [
+        "N01",
+        "N02",
+        "N03"
+      ],
+      "aliases": [
+        "tiểu đường",
+        "đái tháo đường",
+        "glucose niệu",
+        "SGLT2",
+        "empagliflozin",
+        "dapagliflozin",
+        "hạ đường huyết"
+      ]
+    },
+    {
+      "id": "Q062",
+      "category": "Đường huyết và đường niệu",
+      "topic": "Glucose niệu ngoài đái tháo đường",
+      "question": "Có glucose trong nước tiểu là chắc chắn mắc đái tháo đường không?",
+      "answer": "Không. Glucose niệu còn có thể gặp trong thai kỳ, rối loạn tái hấp thu glucose ở thận hoặc khi dùng thuốc tăng thải glucose. Cần đối chiếu đường huyết và xét nghiệm chẩn đoán phù hợp; que thử nước tiểu riêng lẻ không đủ xác định đái tháo đường. Đồng thời kiểm tra chất lượng mẫu, que thử và thuốc có thể ảnh hưởng kết quả.",
+      "sourceIds": [
+        "N01",
+        "N02"
+      ],
+      "aliases": [
+        "đường niệu do thận",
+        "renal glucosuria",
+        "thai kỳ",
+        "glucose niệu"
+      ]
+    },
+    {
+      "id": "Q063",
+      "category": "Đường huyết và đường niệu",
+      "topic": "Giới hạn của que thử glucose niệu",
+      "question": "Vì sao không dùng glucose niệu để đánh giá ngay đường huyết hoặc phát hiện hạ đường huyết?",
+      "answer": "Glucose niệu phụ thuộc ngưỡng thận, độ cô đặc nước tiểu và thời gian tích luỹ giữa hai lần đi tiểu. Nó không cho biết chính xác đường huyết lúc xét nghiệm và không phân biệt được đường máu bình thường với thấp khi chưa vượt ngưỡng thận. Đánh giá tức thời cần phép đo glucose phù hợp; theo dõi dài hạn sử dụng các chỉ số được chỉ định, như HbA1c.",
+      "sourceIds": [
+        "N03"
+      ],
+      "aliases": [
+        "que thử nước tiểu",
+        "hạ đường",
+        "ngưỡng thận",
+        "HbA1c"
+      ]
+    },
+    {
+      "id": "Q064",
+      "category": "Đông máu",
+      "topic": "PT kéo dài đơn độc",
+      "question": "PT kéo dài đơn độc, aPTT bình thường: thường nghĩ đến những trường hợp nào?",
+      "answer": "Gợi ý thiếu hoặc chất ức chế yếu tố VII. Cũng có thể gặp khi dùng warfarin, thiếu vitamin K, bệnh gan hoặc thuốc ức chế Xa, tuỳ mức độ và thuốc thử. Đọc cùng tiền sử thuốc, bệnh cảnh và chất lượng mẫu trước khi định lượng yếu tố.",
+      "sourceIds": [
+        "N04",
+        "N07"
+      ],
+      "aliases": [
+        "PT",
+        "INR",
+        "prothrombin",
+        "yếu tố VII",
+        "warfarin",
+        "vitamin K"
+      ]
+    },
+    {
+      "id": "Q065",
+      "category": "Đông máu",
+      "topic": "aPTT kéo dài đơn độc",
+      "question": "aPTT kéo dài đơn độc, PT bình thường: có phải luôn có nguy cơ chảy máu?",
+      "answer": "Không. Thiếu VIII, IX, XI có thể gây chảy máu; thiếu XII hoặc yếu tố tiếp xúc thường không gây chảy máu. Heparin, chất ức chế đặc hiệu và lupus anticoagulant cũng có thể kéo dài aPTT. Lupus anticoagulant có thể liên quan huyết khối, nên thời gian kéo dài không tự phản ánh nguy cơ xuất huyết.",
+      "sourceIds": [
+        "N04"
+      ],
+      "aliases": [
+        "APTT",
+        "aPTT",
+        "hemophilia",
+        "VIII IX XI XII",
+        "lupus anticoagulant",
+        "LA",
+        "heparin"
+      ]
+    },
+    {
+      "id": "Q066",
+      "category": "Đông máu",
+      "topic": "PT và aPTT cùng kéo dài",
+      "question": "Khi nào PT và aPTT cùng kéo dài?",
+      "answer": "Nghĩ đến thiếu nhiều yếu tố hoặc bất thường đường chung: II, V, X, fibrinogen; có thể do thiếu vitamin K, bệnh gan nặng, DIC hoặc thuốc chống đông. Cần đối chiếu tiểu cầu, fibrinogen, D-dimer, thuốc đang dùng và bệnh cảnh để định hướng xét nghiệm tiếp.",
+      "sourceIds": [
+        "N04",
+        "N06",
+        "N07"
+      ],
+      "aliases": [
+        "PT APTT kéo dài",
+        "đường chung",
+        "yếu tố II V X",
+        "DIC",
+        "fibrinogen",
+        "bệnh gan"
+      ]
+    },
+    {
+      "id": "Q067",
+      "category": "Đông máu",
+      "topic": "Giới hạn của PT và aPTT",
+      "question": "PT và aPTT bình thường có loại trừ mọi rối loạn chảy máu không?",
+      "answer": "Không. Bệnh von Willebrand, rối loạn chức năng tiểu cầu, thiếu yếu tố XIII hoặc thiếu yếu tố mức nhẹ vẫn có thể có PT/aPTT bình thường. Tiền sử chảy máu giúp định hướng khảo sát bổ sung.",
+      "sourceIds": [
+        "N04"
+      ],
+      "aliases": [
+        "PT APTT bình thường",
+        "von Willebrand",
+        "VWD",
+        "XIII",
+        "chức năng tiểu cầu"
+      ]
+    },
+    {
+      "id": "Q068",
+      "category": "Đông máu",
+      "topic": "Nghiệm pháp trộn huyết tương",
+      "question": "Nghiệm pháp trộn (mixing test) giúp phân biệt thiếu yếu tố và chất ức chế như thế nào?",
+      "answer": "Trộn huyết tương người bệnh với huyết tương bình thường theo quy trình. Thời gian đông được hiệu chỉnh gợi ý thiếu yếu tố; không hiệu chỉnh gợi ý chất ức chế hoặc tác động thuốc. Một số chất ức chế VIII biểu hiện rõ hơn sau ủ. Đây là bước định hướng: cần tiêu chí hiệu chỉnh đã thẩm định và xét nghiệm xác nhận, đồng thời loại trừ ảnh hưởng heparin/DOAC.",
+      "sourceIds": [
+        "N19",
+        "N05",
+        "N07"
+      ],
+      "aliases": [
+        "mixing test",
+        "mixing study",
+        "trộn 1:1",
+        "chất ức chế VIII",
+        "Bethesda"
+      ]
+    },
+    {
+      "id": "Q069",
+      "category": "Đông máu",
+      "topic": "Mẫu hình xét nghiệm DIC",
+      "question": "Trong đông máu nội mạch lan toả (DIC), PT/aPTT, tiểu cầu, fibrinogen và D-dimer thường thay đổi ra sao?",
+      "answer": "Thường gặp tiểu cầu giảm, D-dimer tăng, PT kéo dài; aPTT có thể kéo dài và fibrinogen có thể giảm. Tuy nhiên, fibrinogen là protein pha cấp nên vẫn có thể bình thường; PT/aPTT cũng có thể chưa kéo dài ở giai đoạn sớm. Cần bệnh cảnh phù hợp, phối hợp các chỉ số và theo dõi diễn biến; không kết luận DIC chỉ từ D-dimer tăng.",
+      "sourceIds": [
+        "N06"
+      ],
+      "aliases": [
+        "DIC",
+        "đông máu rải rác",
+        "D dimer",
+        "fibrinogen",
+        "tiêu thụ yếu tố"
+      ]
+    },
+    {
+      "id": "Q070",
+      "category": "Đông máu",
+      "topic": "Thuốc và chất lượng mẫu",
+      "question": "Heparin, DOAC hoặc lấy máu không đúng có thể làm sai cách diễn giải PT/aPTT thế nào?",
+      "answer": "Thuốc chống đông có thể làm thay đổi thời gian đông và gây nhiễu nghiệm pháp trộn, định lượng yếu tố hoặc khảo sát lupus anticoagulant. Mức ảnh hưởng phụ thuộc thuốc, nồng độ và thuốc thử; PT/aPTT bình thường không loại trừ còn DOAC. Trước khi diễn giải, rà soát thuốc, thời điểm lấy máu, nguy cơ lẫn heparin từ đường truyền và lượng máu trong ống citrate.",
+      "sourceIds": [
+        "N07",
+        "S45"
+      ],
+      "aliases": [
+        "DOAC",
+        "rivaroxaban",
+        "apixaban",
+        "dabigatran",
+        "heparin",
+        "ống citrate",
+        "nhiễu đông máu"
+      ]
+    },
+    {
+      "id": "Q071",
+      "category": "Tuyến giáp",
+      "topic": "Đọc TSH cùng FT4",
+      "question": "Vì sao cần đọc FT4 cùng TSH khi đánh giá chức năng tuyến giáp?",
+      "answer": "TSH là tín hiệu từ tuyến yên; FT4 là phần thyroxine tự do trong máu. Đọc cùng nhau giúp phân biệt rối loạn tại tuyến giáp, rối loạn trung ương và mức độ biểu hiện sinh hoá. TSH thường là xét nghiệm ban đầu, bổ sung FT4 theo kết quả hoặc bệnh cảnh; nghi bệnh tuyến yên thì TSH bình thường vẫn chưa đủ loại trừ suy giáp.",
+      "sourceIds": [
+        "N08",
+        "N09"
+      ],
+      "aliases": [
+        "FT4 TSH",
+        "T4 tự do",
+        "phản hồi âm",
+        "tuyến yên",
+        "sàng lọc tuyến giáp"
+      ]
+    },
+    {
+      "id": "Q072",
+      "category": "Tuyến giáp",
+      "topic": "TSH tăng · FT4 giảm",
+      "question": "TSH tăng và FT4 giảm thường có ý nghĩa gì?",
+      "answer": "Mẫu hình điển hình của suy giáp nguyên phát biểu hiện rõ về sinh hoá: tuyến giáp không cung cấp đủ hormone nên tuyến yên tăng TSH. Cần tìm nguyên nhân và đối chiếu thuốc, tình trạng điều trị, khoảng tham chiếu. Anti-TPO có thể hỗ trợ nhận diện cơ chế tự miễn, nhưng không thay thế TSH/FT4.",
+      "sourceIds": [
+        "N08",
+        "N09"
+      ],
+      "aliases": [
+        "TSH cao",
+        "FT4 thấp",
+        "suy giáp nguyên phát",
+        "overt hypothyroidism"
+      ]
+    },
+    {
+      "id": "Q073",
+      "category": "Tuyến giáp",
+      "topic": "TSH tăng · FT4 bình thường",
+      "question": "TSH tăng nhưng FT4 bình thường có phải suy giáp rõ không?",
+      "answer": "Đây là mẫu hình suy giáp dưới lâm sàng khi bất thường được xác nhận và phù hợp bệnh cảnh. Chưa phải suy giáp rõ về sinh hoá. Cần xem kết quả lặp lại, tuổi, thai kỳ, thuốc và khoảng tham chiếu của phương pháp; một lần TSH tăng nhẹ chưa cho biết diễn biến lâu dài hoặc tự quyết định điều trị.",
+      "sourceIds": [
+        "N09"
+      ],
+      "aliases": [
+        "TSH tăng FT4 bình thường",
+        "suy giáp dưới lâm sàng",
+        "subclinical hypothyroidism"
+      ]
+    },
+    {
+      "id": "Q074",
+      "category": "Tuyến giáp",
+      "topic": "TSH giảm · FT4 tăng",
+      "question": "TSH giảm và FT4 tăng có đồng nghĩa bệnh Basedow không?",
+      "answer": "Mẫu hình phù hợp nhiễm độc giáp, nhưng chưa xác định nguyên nhân. Basedow/Graves là một khả năng; viêm tuyến giáp, dùng hormone giáp hoặc nguyên nhân khác cũng cần xem xét. TRAb/TSI hỗ trợ xác định cơ chế tự miễn. Nếu kết quả không khớp lâm sàng, kiểm tra thuốc và nhiễu xét nghiệm, trong đó có biotin.",
+      "sourceIds": [
+        "N10",
+        "N12",
+        "S41"
+      ],
+      "aliases": [
+        "TSH thấp",
+        "FT4 cao",
+        "Basedow",
+        "Graves",
+        "nhiễm độc giáp"
+      ]
+    },
+    {
+      "id": "Q075",
+      "category": "Tuyến giáp",
+      "topic": "TSH giảm · FT4 bình thường",
+      "question": "TSH giảm nhưng FT4 bình thường thì cần đọc thêm gì?",
+      "answer": "Cần xem T3: T3 tăng có thể là nhiễm độc giáp ưu thế T3; T3 và FT4 đều bình thường mới phù hợp mẫu hình cường giáp dưới lâm sàng. Cũng phải xét bệnh cấp tính, thuốc, thai kỳ hoặc TSH còn bị ức chế trong giai đoạn đầu điều trị. Không kết luận chỉ từ TSH thấp đơn độc.",
+      "sourceIds": [
+        "N10",
+        "N14"
+      ],
+      "aliases": [
+        "TSH thấp FT4 bình thường",
+        "T3 toxicosis",
+        "cường giáp dưới lâm sàng",
+        "FT3"
+      ]
+    },
+    {
+      "id": "Q076",
+      "category": "Tuyến giáp",
+      "topic": "FT4 giảm · TSH không tăng",
+      "question": "FT4 giảm nhưng TSH thấp hoặc bình thường có thể là suy giáp không?",
+      "answer": "Có thể là suy giáp trung ương do vùng dưới đồi/tuyến yên: TSH không tăng tương xứng với FT4 thấp. Tuy nhiên, bệnh ngoài tuyến giáp nặng, thuốc và sai lệch phép đo cũng có thể tạo kết quả tương tự. Cần đánh giá bối cảnh và xác minh; không coi TSH nằm trong khoảng tham chiếu là bảo đảm chức năng giáp bình thường.",
+      "sourceIds": [
+        "N09",
+        "N14"
+      ],
+      "aliases": [
+        "suy giáp trung ương",
+        "secondary hypothyroidism",
+        "FT4 thấp TSH bình thường",
+        "nonthyroidal illness"
+      ]
+    },
+    {
+      "id": "Q077",
+      "category": "Tuyến giáp",
+      "topic": "FT4 tăng · TSH không giảm",
+      "question": "FT4 tăng mà TSH vẫn bình thường hoặc tăng: nên nghĩ gì trước?",
+      "answer": "Trước hết kiểm tra kết quả có phù hợp lâm sàng, thuốc và thời điểm lấy máu so với dùng hormone giáp; trao đổi với phòng xét nghiệm để khảo sát nhiễu hoặc đo bằng phương pháp khác khi phù hợp. Chỉ sau khi xác nhận kết quả mới khảo sát các nguyên nhân hiếm như kháng hormone giáp hoặc u tuyến yên tiết TSH. Không chẩn đoán bệnh hiếm từ một cặp số.",
+      "sourceIds": [
+        "S41",
+        "N14"
+      ],
+      "aliases": [
+        "FT4 TSH cùng tăng",
+        "TSH không bị ức chế",
+        "kháng hormone giáp",
+        "TSHoma",
+        "nhiễu miễn dịch"
+      ]
+    },
+    {
+      "id": "Q078",
+      "category": "Tuyến giáp",
+      "topic": "TPO và anti-TPO",
+      "question": "TPO là gì? Xét nghiệm anti-TPO dương tính nói lên điều gì?",
+      "answer": "TPO (thyroid peroxidase) là enzyme tham gia tổng hợp hormone tuyến giáp. Xét nghiệm thường gọi “TPO” thực chất thường là anti-TPO/TPOAb, tức kháng thể chống enzyme này. Dương tính hỗ trợ cơ chế tự miễn, thường gặp ở Hashimoto và cũng có thể gặp trong Graves. Nó không tự cho biết đang suy hay cường giáp; chức năng hiện tại vẫn đọc bằng TSH/FT4.",
+      "sourceIds": [
+        "N11",
+        "N08"
+      ],
+      "aliases": [
+        "TPO",
+        "anti TPO",
+        "TPOAb",
+        "thyroid peroxidase",
+        "Hashimoto",
+        "kháng thể tuyến giáp"
+      ]
+    },
+    {
+      "id": "Q079",
+      "category": "Tuyến giáp",
+      "topic": "TRAb và TSI",
+      "question": "TRAb và TSI là gì, có hoàn toàn giống nhau không?",
+      "answer": "TRAb là nhóm kháng thể chống thụ thể TSH, có thể kích thích hoặc ức chế hoạt động thụ thể. TSI chỉ nhóm có tác dụng kích thích, thường liên quan Graves/Basedow. Phép đo TRAb kiểu gắn kết thường không phân biệt chức năng kích thích với ức chế; xét nghiệm TSI hướng tới thành phần kích thích, nhưng nguyên lý còn tuỳ bộ xét nghiệm. Cần đọc đúng phương pháp và ngưỡng của nơi thực hiện, không đổi kết quả hai xét nghiệm trực tiếp cho nhau.",
+      "sourceIds": [
+        "N12",
+        "N13",
+        "N10"
+      ],
+      "aliases": [
+        "TRAb",
+        "TSI",
+        "TSHR",
+        "TBII",
+        "TSAb",
+        "Graves",
+        "Basedow"
+      ]
+    },
+    {
+      "id": "Q080",
+      "category": "Dấu ấn tim",
+      "topic": "Troponin T và troponin I",
+      "question": "Troponin T và troponin I khác nhau như thế nào?",
+      "answer": "Đây là hai tiểu đơn vị khác nhau của phức hợp troponin: T gắn với tropomyosin, còn I có chức năng ức chế tương tác co cơ. Xét nghiệm tim đo dạng cTnT hoặc cTnI, đều hỗ trợ phát hiện tổn thương cơ tim. Chúng khác đích đo, hệ xét nghiệm và ngưỡng diễn giải; không quy đổi số đo T sang I. Một số bệnh cơ vân có thể làm cTnT tăng trong khi cTnI không tăng tương ứng.",
+      "sourceIds": [
+        "N15",
+        "N16"
+      ],
+      "aliases": [
+        "troponin T I",
+        "tropomin",
+        "tropomin T",
+        "tropomin I",
+        "tro ponin",
+        "cTnT",
+        "cTnI",
+        "tropomyosin"
+      ]
+    },
+    {
+      "id": "Q081",
+      "category": "Dấu ấn tim",
+      "topic": "Ngưỡng và đơn vị troponin",
+      "question": "Hai máy đo troponin cho hai con số khác nhau: có thể so trực tiếp hoặc dùng chung một ngưỡng không?",
+      "answer": "Không nên. Cần xác định cTnT hay cTnI, bộ xét nghiệm, đơn vị và giới hạn tham chiếu bách phân vị 99 của phép đo, có xét giới tính theo hướng dẫn áp dụng. Các phương pháp có hiệu chuẩn và ngưỡng riêng; không có hệ số đổi T thành I. Theo dõi diễn biến nên dùng cùng phương pháp; nếu đổi máy, phải thông báo và diễn giải phù hợp.",
+      "sourceIds": [
+        "N18",
+        "N17"
+      ],
+      "aliases": [
+        "99th percentile",
+        "ngưỡng troponin",
+        "ng/L",
+        "ng/mL",
+        "hs cTnT",
+        "hs cTnI",
+        "tropomin"
+      ]
+    },
+    {
+      "id": "Q082",
+      "category": "Dấu ấn tim",
+      "topic": "Tăng troponin và nhồi máu cơ tim",
+      "question": "Troponin tăng có đủ kết luận nhồi máu cơ tim không?",
+      "answer": "Chưa đủ. Diễn biến tăng/giảm với ít nhất một giá trị vượt bách phân vị 99 phù hợp gợi ý tổn thương cơ tim cấp. Chẩn đoán nhồi máu còn cần bằng chứng thiếu máu cơ tim theo tiêu chuẩn, như triệu chứng, ECG hoặc hình ảnh. Viêm cơ tim, suy tim, thuyên tắc phổi và nhiều bệnh khác cũng có thể làm troponin tăng.",
+      "sourceIds": [
+        "N17",
+        "N16"
+      ],
+      "aliases": [
+        "troponin tăng",
+        "tropomin tăng",
+        "nhồi máu cơ tim",
+        "myocardial injury",
+        "ECG",
+        "NSTEMI"
+      ]
+    },
+    {
+      "id": "Q083",
+      "category": "Dấu ấn tim",
+      "topic": "Troponin trong bệnh thận",
+      "question": "Vì sao bệnh thận mạn có thể tăng troponin, và có được xem luôn là “dương tính giả” không?",
+      "answer": "Giảm thanh thải và bệnh tim đi kèm đều có thể góp phần. Vì thế không tự quy mọi tăng troponin cho nhồi máu cấp, cũng không bỏ qua vì cho là “do thận”. Cần so kết quả trước, diễn biến nối tiếp, triệu chứng và ECG; khi không tương xứng bệnh cảnh, cân nhắc khảo sát nhiễu. Tăng kéo dài đơn thuần chưa đủ xác định cơ chế.",
+      "sourceIds": [
+        "N17",
+        "N15"
+      ],
+      "aliases": [
+        "troponin bệnh thận",
+        "suy thận",
+        "CKD",
+        "tropomin",
+        "tăng mạn tính"
+      ]
+    },
+    {
+      "id": "Q084",
+      "category": "Dấu ấn tim",
+      "topic": "Troponin độ nhạy cao",
+      "question": "“hs” trong hs-troponin nghĩa là gì? Một kết quả bình thường lấy rất sớm có loại trừ nhồi máu không?",
+      "answer": "“High-sensitivity” mô tả khả năng đo nồng độ rất thấp với độ chính xác phù hợp; không phải một loại protein mới. Kết quả lấy quá sớm có thể chưa tăng. Cần áp dụng thuật toán lấy mẫu nối tiếp đã được thẩm định cho đúng hệ xét nghiệm, kết hợp thời điểm khởi phát và ECG; không dùng một khoảng tăng tuyệt đối hoặc một ngưỡng chung cho mọi máy.",
+      "sourceIds": [
+        "N18"
+      ],
+      "aliases": [
+        "hs troponin",
+        "high sensitivity",
+        "độ nhạy cao",
+        "delta troponin",
+        "tropomin",
+        "lấy mẫu nối tiếp"
+      ]
+    }
+  ]
+}

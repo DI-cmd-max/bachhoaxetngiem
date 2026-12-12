@@ -1,0 +1,53 @@
+.sigma-westgard{margin:1.75rem 0 0;color:#254b5e;font-size:1rem;line-height:1.7}
+.sigma-westgard p{margin:0.75rem 0}
+.sigma-chart-section,.sigma-power-section{border-top:1px solid #dbe6eb;padding:1.75rem 0 0}
+.sigma-power-section{margin-top:2rem}
+.sigma-section-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1rem}
+.sigma-section-heading h3{font-size:1.5rem;line-height:1.4;color:#163d50;margin-top:0.35rem;font-weight:600}
+.sigma-live-label{font-size:0.875rem;background:#eaf7f3;color:#086d64;border:1px solid #cce8df;border-radius:8px;padding:0.4rem 0.7rem;white-space:nowrap}
+.sigma-westgard figure{margin:1.25rem 0}
+.sigma-chart-scroll{overflow-x:auto;border:1px solid #dce8ec;border-radius:12px;padding:0.5rem;background:#fff}
+.sigma-chart-scroll svg{display:block;width:100%;min-width:560px;height:auto}
+.sigma-svg-grid line{stroke:#b6c8d0;stroke-opacity:0.5;stroke-dasharray:3 5}
+.sigma-svg-grid text{fill:#486574;font-size:18px}
+.sigma-axis-label{fill:#254b5e;font-size:18px;font-weight:550}
+.sigma-line-label{font-size:18px;font-weight:650;paint-order:stroke;stroke:white;stroke-width:4px;stroke-linejoin:round}
+.sigma-westgard figcaption{font-size:0.875rem;color:#426272;margin-top:0.75rem;line-height:1.65}
+.sigma-point-readout{display:flex;align-items:flex-start;gap:0.6rem;background:#f2f7f9;border-radius:8px;padding:0.75rem 0.9rem;font-variant-numeric:tabular-nums}
+.sigma-point-key{flex:none;width:11px;height:11px;border-radius:50%;background:#152f3f;margin-top:0.35rem}
+.sigma-band-legend{display:flex;flex-wrap:wrap;gap:0.5rem 1rem;font-size:0.875rem}
+.sigma-band-legend>span{display:flex;align-items:center;gap:0.4rem}
+.sigma-band-legend i{display:inline-block;width:1.1rem;height:1.1rem;border:1px solid #a8bdc7;border-radius:3px}
+.sigma-reading-note{font-size:0.875rem;line-height:1.75;color:#426272}
+.sigma-source,.sigma-sources a{color:#076e71;text-decoration:underline;text-underline-offset:3px;font-size:0.875rem;overflow-wrap:anywhere}
+.sigma-chart-notice{background:#fff8e7;border-left:3px solid #d59632;padding:0.8rem 1rem;font-size:0.875rem;color:#70521b}
+.sigma-probability-cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.sigma-probability-cards article{padding:1.3rem;border:1px solid #d9e8eb;border-radius:12px;background:#f8fbfc}
+.sigma-probability-cards article>span{font-size:0.875rem;font-weight:600;color:#087e7b}
+.sigma-westgard h4{font-size:1.125rem;font-weight:600;color:#1c4658;margin:0.3rem 0 0.5rem}
+.sigma-probability-cards p{font-size:1rem;margin-bottom:0}
+.sigma-power-controls{display:grid;grid-template-columns:1fr 1fr;gap:1.75rem;padding:1.25rem;border:1px solid #dce8ec;border-radius:12px;margin-top:1.5rem}
+.sigma-power-controls span,.sigma-power-controls label{font-size:0.875rem;font-weight:550;display:block}
+.sigma-power-controls small{display:block;font-size:0.875rem;color:#526e7b;font-weight:400;margin-top:0.6rem}
+.sigma-n-options{display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:0.6rem}
+.sigma-n-options button{padding:0.6rem 1rem;min-height:44px;border:1px solid #b8cfd4;border-radius:7px;color:#315767;background:white;font-size:0.875rem;cursor:pointer}
+.sigma-n-options button[aria-pressed=true]{background:#087e7b;color:white;border-color:#087e7b}
+.sigma-power-controls input[type=range]{width:100%;margin:0.6rem 0 0;height:44px;accent-color:#087e7b;cursor:pointer}
+.sigma-westgard :is(button,a,input,summary,[tabindex]):focus-visible{outline:3px solid #0b9796;outline-offset:3px}
+.sigma-table-scroll{overflow-x:auto}
+.sigma-probability-table{width:100%;border-collapse:collapse;font-size:1rem;font-variant-numeric:tabular-nums}
+.sigma-probability-table caption{text-align:left;font-size:0.875rem;color:#526e7b;margin-bottom:0.6rem}
+.sigma-probability-table th,.sigma-probability-table td{border-bottom:1px solid #dce8ec;padding:0.8rem 1rem;text-align:right}
+.sigma-probability-table th:first-child{text-align:left}
+.sigma-probability-table thead{background:#f2f7f9}
+.sigma-probability-table small{font-size:0.875rem;font-weight:400}
+.sigma-probability-table tbody td{font-size:1.2rem;font-weight:600;color:#0b7371}
+.sigma-model-note{border:1px solid #dce8ec;border-radius:10px;margin:1.25rem 0;padding:0 1rem}
+.sigma-model-note summary{cursor:pointer;min-height:48px;padding:0.75rem 0;font-size:0.875rem;font-weight:600}
+.sigma-model-note p{font-size:0.875rem}
+.sigma-equation{overflow-wrap:anywhere;background:#f1f7f7;padding:0.8rem;border-radius:7px;color:#075f61}
+.sigma-planning-note{border-left:3px solid #0e8e8a;padding:0.2rem 1rem;background:#f3faf8}
+.sigma-planning-note p{font-size:0.875rem}
+.sigma-sources{display:flex;flex-direction:column;align-items:flex-start;gap:0.55rem;margin-top:1.25rem}
+.sigma-sources>span{font-size:0.8125rem;color:#5c7785}
+@media(max-width:640px){.sigma-section-heading{align-items:flex-start;flex-direction:column}.sigma-section-heading h3{font-size:1.3rem}.sigma-probability-cards,.sigma-power-controls{grid-template-columns:1fr}.sigma-power-controls{gap:1.1rem;padding:1rem}.sigma-probability-cards article{padding:1rem}.sigma-probability-table th,.sigma-probability-table td{padding:0.75rem 0.4rem}.sigma-chart-section,.sigma-power-section{padding-top:1.3rem}}

@@ -1,0 +1,786 @@
+{
+  "cards": [
+    {
+      "id": "tieu-ban-ascaris",
+      "title": "Giun đũa",
+      "scientific": "Ascaris lumbricoides",
+      "group": "worm",
+      "imageId": "study-ascaris-egg",
+      "observation": "Trứng bầu dục, vỏ dày; lớp áo ngoài có thể còn hoặc mất. Ảnh minh hoạ trứng đã thụ tinh.",
+      "caveat": "Trứng chưa thụ tinh không phát triển thành giai đoạn gây nhiễm.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Ascariasis",
+          "url": "https://www.cdc.gov/dpdx/ascariasis/index.html"
+        }
+      ],
+      "lifecycleId": "ascaris"
+    },
+    {
+      "id": "tieu-ban-trichuris",
+      "title": "Giun tóc",
+      "scientific": "Trichuris trichiura",
+      "group": "worm",
+      "imageId": "study-trichuris-egg",
+      "observation": "Trứng hình thùng hoặc quả chanh, vỏ dày và hai nút cực rõ.",
+      "caveat": "Trứng mới thải theo phân chưa có khả năng gây nhiễm ngay.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Trichuriasis",
+          "url": "https://www.cdc.gov/dpdx/trichuriasis/index.html"
+        }
+      ],
+      "lifecycleId": "trichuris"
+    },
+    {
+      "id": "tieu-ban-hookworm",
+      "title": "Giun móc / giun mỏ",
+      "scientific": "Ancylostoma spp. / Necator americanus",
+      "group": "worm",
+      "imageId": "study-hookworm-egg",
+      "observation": "Trứng bầu dục, vỏ mỏng, chứa phôi phân chia; có khoảng sáng giữa phôi và vỏ.",
+      "caveat": "Không phân biệt Ancylostoma với Necator chỉ bằng hình thái trứng.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Hookworm",
+          "url": "https://www.cdc.gov/dpdx/hookworm/index.html"
+        }
+      ],
+      "lifecycleId": "hookworm"
+    },
+    {
+      "id": "tieu-ban-enterobius",
+      "title": "Giun kim",
+      "scientific": "Enterobius vermicularis",
+      "group": "worm",
+      "imageId": "study-enterobius-egg",
+      "observation": "Trứng trong, bầu dục dài, một mặt hơi dẹt.",
+      "caveat": "Tìm trứng bằng băng dính vùng quanh hậu môn vào sáng sớm, trước đi tiêu và vệ sinh.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Enterobiasis",
+          "url": "https://www.cdc.gov/dpdx/enterobiasis/index.html"
+        }
+      ],
+      "lifecycleId": "enterobius"
+    },
+    {
+      "id": "tieu-ban-strongyloides",
+      "title": "Giun lươn",
+      "scientific": "Strongyloides stercoralis",
+      "group": "worm",
+      "imageId": "study-strongyloides-larva",
+      "observation": "Ấu trùng rhabditiform có khoang miệng ngắn, mầm sinh dục nổi bật; mũi tên của ảnh nguồn chỉ mầm sinh dục.",
+      "caveat": "Có vòng sống tự do và tự nhiễm trong cơ thể; giảm miễn dịch có thể làm tăng nhiễm nặng.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Strongyloidiasis",
+          "url": "https://www.cdc.gov/dpdx/strongyloidiasis/index.html"
+        }
+      ],
+      "lifecycleId": "strongyloides"
+    },
+    {
+      "id": "tieu-ban-wuchereria",
+      "title": "Giun chỉ bạch huyết",
+      "scientific": "Wuchereria bancrofti",
+      "group": "worm",
+      "imageId": "study-wuchereria-microfilaria",
+      "observation": "Vi ấu trùng có bao; đánh giá cột nhân và đoạn đuôi để phân biệt với các giun chỉ khác.",
+      "caveat": "Nhiều vùng có vi ấu trùng xuất hiện về đêm; thời điểm lấy máu cần phù hợp dịch tễ.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Lymphaticfilariasis",
+          "url": "https://www.cdc.gov/dpdx/lymphaticfilariasis/index.html"
+        }
+      ],
+      "lifecycleId": "wuchereria"
+    },
+    {
+      "id": "tieu-ban-taenia",
+      "title": "Sán dây Taenia",
+      "scientific": "Taenia spp.",
+      "group": "worm",
+      "imageId": "study-taenia-egg",
+      "observation": "Trứng có vỏ phôi dày, vân xuyên tâm và phôi sáu móc bên trong.",
+      "caveat": "Trứng không phân biệt được các loài Taenia. Nuốt trứng T. solium có thể gây ấu trùng sán lợn ở mô; ăn thịt có nang ấu trùng gây sán trưởng thành ở ruột.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Taeniasis",
+          "url": "https://www.cdc.gov/dpdx/taeniasis/index.html"
+        },
+        {
+          "title": "CDC DPDx · Cysticercosis",
+          "url": "https://www.cdc.gov/dpdx/cysticercosis/index.html"
+        }
+      ],
+      "lifecycleId": "taenia"
+    },
+    {
+      "id": "tieu-ban-fasciola",
+      "title": "Sán lá gan lớn",
+      "scientific": "Fasciola spp.",
+      "group": "worm",
+      "imageId": "study-fasciola-egg",
+      "observation": "Trứng lớn, bầu dục, có nắp; ảnh nguồn là F. hepatica.",
+      "caveat": "Trứng F. hepatica và F. gigantica rất giống nhau, cũng có thể nhầm với Fasciolopsis buski.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Fascioliasis",
+          "url": "https://www.cdc.gov/dpdx/fascioliasis/index.html"
+        }
+      ],
+      "lifecycleId": "fasciola"
+    },
+    {
+      "id": "tieu-ban-clonorchis",
+      "title": "Sán lá gan nhỏ",
+      "scientific": "Clonorchis sinensis",
+      "group": "worm",
+      "imageId": "study-clonorchis-egg",
+      "observation": "Trứng nhỏ, có nắp và vai ở quanh nắp; đầu đối diện có thể thấy núm nhỏ.",
+      "caveat": "Trứng Clonorchis và Opisthorchis gần như không thể phân biệt chỉ bằng hình thái.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Clonorchiasis",
+          "url": "https://www.cdc.gov/dpdx/clonorchiasis/index.html"
+        }
+      ],
+      "lifecycleId": "clonorchis"
+    },
+    {
+      "id": "tieu-ban-paragonimus",
+      "title": "Sán lá phổi",
+      "scientific": "Paragonimus westermani",
+      "group": "worm",
+      "imageId": "study-paragonimus-egg",
+      "observation": "Trứng vàng nâu, vỏ dày, có nắp; cực đối diện thường dày hơn.",
+      "caveat": "Trứng có thể được nuốt theo đờm rồi xuất hiện trong phân; giai đoạn sớm có thể chưa tìm thấy trứng.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Paragonimiasis",
+          "url": "https://www.cdc.gov/dpdx/paragonimiasis/index.html"
+        }
+      ],
+      "lifecycleId": "paragonimus"
+    },
+    {
+      "id": "tieu-ban-pf-rings",
+      "title": "P. falciparum · thể nhẫn",
+      "scientific": "Plasmodium falciparum",
+      "group": "malaria",
+      "imageId": "study-pf-rings",
+      "observation": "Thể nhẫn mảnh trong hồng cầu; có thể thấy nhiều thể trong một hồng cầu.",
+      "caveat": "Cần khảo sát nhiều vi trường và toàn bộ tiêu bản trước khi kết luận loài.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Malaria",
+          "url": "https://www.cdc.gov/dpdx/malaria/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tieu-ban-pf-gametocyte",
+      "title": "P. falciparum · giao bào",
+      "scientific": "Plasmodium falciparum",
+      "group": "malaria",
+      "imageId": "study-pf-gametocyte",
+      "observation": "Giao bào kéo dài dạng liềm hoặc quả chuối.",
+      "caveat": "Đánh giá đồng thời các thể vô tính; giao bào đơn lẻ không phản ánh đầy đủ mật độ ký sinh trùng.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Malaria",
+          "url": "https://www.cdc.gov/dpdx/malaria/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tieu-ban-pv-troph",
+      "title": "P. vivax · thể tư dưỡng",
+      "scientific": "Plasmodium vivax",
+      "group": "malaria",
+      "imageId": "study-pv-troph",
+      "observation": "Thể tư dưỡng dạng amíp; hồng cầu nhiễm thường lớn hơn, có thể thấy hạt Schüffner.",
+      "caveat": "Đặc điểm phụ thuộc chất lượng nhuộm; cần phân biệt với P. ovale.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Malaria",
+          "url": "https://www.cdc.gov/dpdx/malaria/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tieu-ban-po-troph",
+      "title": "P. ovale · thể tư dưỡng",
+      "scientific": "Plasmodium ovale spp.",
+      "group": "malaria",
+      "imageId": "study-po-troph",
+      "observation": "Hồng cầu nhiễm có thể bầu dục, bờ tua và hạt Schüffner.",
+      "caveat": "Hình thái không phân biệt được P. ovale curtisi với P. ovale wallikeri.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Malaria",
+          "url": "https://www.cdc.gov/dpdx/malaria/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tieu-ban-pm-band",
+      "title": "P. malariae · thể dải",
+      "scientific": "Plasmodium malariae",
+      "group": "malaria",
+      "imageId": "study-pm-band",
+      "observation": "Thể tư dưỡng trải ngang hồng cầu tạo hình dải.",
+      "caveat": "P. knowlesi giai đoạn muộn có thể giống P. malariae; cần phương pháp xác nhận khi nghi ngờ.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Malaria",
+          "url": "https://www.cdc.gov/dpdx/malaria/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tieu-ban-pk-stages",
+      "title": "P. knowlesi · các giai đoạn",
+      "scientific": "Plasmodium knowlesi",
+      "group": "malaria",
+      "imageId": "study-pk-stages",
+      "observation": "Đối chiếu nhiều giai đoạn trên bốn ô ảnh của nghiên cứu gốc.",
+      "caveat": "Thể sớm có thể giống P. falciparum, thể muộn giống P. malariae; xét nghiệm phân tử giúp xác nhận.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Malaria",
+          "url": "https://www.cdc.gov/dpdx/malaria/index.html"
+        },
+        {
+          "title": "Lee và cộng sự · Malaria Journal (2009)",
+          "url": "https://doi.org/10.1186/1475-2875-8-73"
+        }
+      ]
+    },
+    {
+      "id": "tieu-ban-candida-gram",
+      "title": "Candida trên tiêu bản Gram",
+      "scientific": "Candida albicans",
+      "group": "fungus",
+      "imageId": "study-candida-gram",
+      "observation": "Các tế bào nấm men bắt màu tím, có thể quan sát nảy chồi và giả sợi.",
+      "caveat": "Ảnh nguồn là C. albicans; hình thái Gram không đủ định danh mọi loài Candida.",
+      "sources": [
+        {
+          "title": "CDC PHIL · ảnh 2933",
+          "url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=2933"
+        }
+      ]
+    },
+    {
+      "id": "tieu-ban-malassezia-koh",
+      "title": "Lang ben · tiêu bản KOH",
+      "scientific": "Malassezia spp. (nhóm liên quan lang ben)",
+      "group": "fungus",
+      "imageId": "study-malassezia-koh",
+      "observation": "Các cấu trúc nấm men tròn kèm sợi ngắn trên tiêu bản vảy da.",
+      "caveat": "Nguồn không xác định loài gây bệnh; cần đọc cùng vị trí lấy mẫu và biểu hiện da.",
+      "sources": [
+        {
+          "title": "CDC PHIL · ảnh 23414",
+          "url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=23414"
+        }
+      ]
+    },
+    {
+      "id": "tieu-ban-aspergillus-conidia",
+      "title": "Aspergillus · đầu sinh bào tử",
+      "scientific": "Aspergillus fumigatus",
+      "group": "fungus",
+      "imageId": "study-aspergillus-conidia",
+      "observation": "Cuống mang túi đỉnh, thể bình và chuỗi bào tử đính dạng cột.",
+      "caveat": "Đây là cấu trúc sinh bào tử; không dùng ảnh này như bằng chứng xâm lấn mô ở người bệnh.",
+      "sources": [
+        {
+          "title": "CDC PHIL · ảnh 24963",
+          "url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=24963"
+        }
+      ]
+    },
+    {
+      "id": "tieu-ban-fungal-skin-koh",
+      "title": "Sợi nấm trong vảy da",
+      "scientific": "Nấm sợi · chưa xác định loài",
+      "group": "fungus",
+      "imageId": "study-fungal-skin-koh",
+      "observation": "Quan sát các sợi phân nhánh có vách ngăn giữa chất nền bệnh phẩm.",
+      "caveat": "Hình sợi trên KOH không đủ khẳng định một loài dermatophyte; đối chiếu thêm phương pháp định danh.",
+      "sources": [
+        {
+          "title": "Ảnh gốc · Ajay Kumar Chaurasiya",
+          "url": "https://commons.wikimedia.org/wiki/File:Fungal_hyphae_in_KOH_mount_of_Skin_scrapping.jpg"
+        }
+      ]
+    }
+  ],
+  "cycles": [
+    {
+      "id": "ascaris",
+      "title": "Giun đũa",
+      "scientific": "Ascaris lumbricoides",
+      "infective": "Trứng đã phát triển chứa ấu trùng trong đất.",
+      "diagnostic": "Trứng trong phân.",
+      "transmission": "Nuốt trứng đã phát triển trong môi trường.",
+      "steps": [
+        {
+          "title": "Giai đoạn 1",
+          "text": "Giun trưởng thành ở ruột non; trứng theo phân ra ngoài."
+        },
+        {
+          "title": "Giai đoạn 2",
+          "text": "Trứng đã thụ tinh phát triển trong đất ẩm, ấm."
+        },
+        {
+          "title": "Giai đoạn 3",
+          "text": "Người nuốt trứng gây nhiễm qua tay, thức ăn hoặc nước bẩn."
+        },
+        {
+          "title": "Giai đoạn 4",
+          "text": "Ấu trùng nở, xuyên thành ruột và theo tuần hoàn tới phổi."
+        },
+        {
+          "title": "Giai đoạn 5",
+          "text": "Ấu trùng lên khí quản, được nuốt xuống ruột non và trưởng thành."
+        }
+      ],
+      "note": "Trứng chưa thụ tinh không phát triển thành giai đoạn gây nhiễm.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Ascariasis",
+          "url": "https://www.cdc.gov/dpdx/ascariasis/index.html"
+        }
+      ]
+    },
+    {
+      "id": "trichuris",
+      "title": "Giun tóc",
+      "scientific": "Trichuris trichiura",
+      "infective": "Trứng có phôi sau phát triển trong đất.",
+      "diagnostic": "Trứng trong phân.",
+      "transmission": "Nuốt trứng có phôi từ đất, tay hoặc thực phẩm nhiễm bẩn.",
+      "steps": [
+        {
+          "title": "Giai đoạn 1",
+          "text": "Giun trưởng thành sống chủ yếu ở manh tràng và đại tràng lên."
+        },
+        {
+          "title": "Giai đoạn 2",
+          "text": "Trứng chưa có phôi theo phân ra đất."
+        },
+        {
+          "title": "Giai đoạn 3",
+          "text": "Trứng phát triển thành giai đoạn gây nhiễm trong khoảng 15–30 ngày."
+        },
+        {
+          "title": "Giai đoạn 4",
+          "text": "Người nuốt trứng; ấu trùng nở ở ruột non."
+        },
+        {
+          "title": "Giai đoạn 5",
+          "text": "Giun trưởng thành ở đại tràng, đẻ trứng và tiếp tục chu trình."
+        }
+      ],
+      "note": "Trứng mới thải theo phân chưa có khả năng gây nhiễm ngay.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Trichuriasis",
+          "url": "https://www.cdc.gov/dpdx/trichuriasis/index.html"
+        }
+      ]
+    },
+    {
+      "id": "hookworm",
+      "title": "Giun móc / giun mỏ",
+      "scientific": "Ancylostoma spp. / Necator americanus",
+      "infective": "Ấu trùng dạng chỉ L3 trong đất.",
+      "diagnostic": "Trứng trong phân.",
+      "transmission": "Ấu trùng L3 chủ yếu xuyên qua da tiếp xúc đất nhiễm; một số loài còn có đường lây qua miệng.",
+      "steps": [
+        {
+          "title": "Giai đoạn 1",
+          "text": "Trứng theo phân ra đất, nở thành ấu trùng dạng rhabditiform."
+        },
+        {
+          "title": "Giai đoạn 2",
+          "text": "Ấu trùng phát triển thành dạng chỉ L3 gây nhiễm."
+        },
+        {
+          "title": "Giai đoạn 3",
+          "text": "Ấu trùng L3 xâm nhập qua da khi người tiếp xúc đất nhiễm."
+        },
+        {
+          "title": "Giai đoạn 4",
+          "text": "Ấu trùng theo tuần hoàn đến phổi, lên họng rồi được nuốt."
+        },
+        {
+          "title": "Giai đoạn 5",
+          "text": "Giun trưởng thành bám niêm mạc ruột non, hút máu và đẻ trứng."
+        }
+      ],
+      "note": "Không phân biệt Ancylostoma với Necator chỉ bằng hình thái trứng.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Hookworm",
+          "url": "https://www.cdc.gov/dpdx/hookworm/index.html"
+        }
+      ]
+    },
+    {
+      "id": "enterobius",
+      "title": "Giun kim",
+      "scientific": "Enterobius vermicularis",
+      "infective": "Trứng có ấu trùng; có thể gây nhiễm sau 4–6 giờ trong điều kiện thuận lợi.",
+      "diagnostic": "Trứng trên tiêu bản băng dính quanh hậu môn.",
+      "transmission": "Nuốt trứng từ tay, đồ dùng hoặc bụi nhiễm; có thể tự nhiễm tay–miệng.",
+      "steps": [
+        {
+          "title": "Giai đoạn 1",
+          "text": "Người nuốt trứng gây nhiễm từ tay hoặc đồ vật nhiễm bẩn."
+        },
+        {
+          "title": "Giai đoạn 2",
+          "text": "Ấu trùng nở ở ruột non, trưởng thành chủ yếu ở manh tràng."
+        },
+        {
+          "title": "Giai đoạn 3",
+          "text": "Giun cái ra quanh hậu môn ban đêm để đẻ trứng."
+        },
+        {
+          "title": "Giai đoạn 4",
+          "text": "Trứng phát triển nhanh; gãi rồi đưa tay lên miệng có thể gây tự nhiễm."
+        }
+      ],
+      "note": "Tìm trứng bằng băng dính vùng quanh hậu môn vào sáng sớm, trước đi tiêu và vệ sinh.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Enterobiasis",
+          "url": "https://www.cdc.gov/dpdx/enterobiasis/index.html"
+        }
+      ]
+    },
+    {
+      "id": "strongyloides",
+      "title": "Giun lươn",
+      "scientific": "Strongyloides stercoralis",
+      "infective": "Ấu trùng dạng chỉ L3.",
+      "diagnostic": "Thường là ấu trùng rhabditiform trong phân, không phải trứng.",
+      "transmission": "L3 xuyên da; tự nhiễm có thể duy trì nhiễm trong cơ thể.",
+      "steps": [
+        {
+          "title": "Giai đoạn 1",
+          "text": "L3 từ đất xuyên da và di chuyển đến ruột non, thường qua đường phổi."
+        },
+        {
+          "title": "Giai đoạn 2",
+          "text": "Giun cái ký sinh đẻ trứng; trứng nở thành ấu trùng trong niêm mạc ruột."
+        },
+        {
+          "title": "Giai đoạn 3",
+          "text": "Ấu trùng theo phân ra đất, phát triển trực tiếp thành L3 hoặc qua thế hệ giun sống tự do."
+        },
+        {
+          "title": "Giai đoạn 4",
+          "text": "L3 trong đất có thể xâm nhập người, khởi đầu một vòng ký sinh mới."
+        }
+      ],
+      "note": "Nhánh tự nhiễm: một số ấu trùng trở thành L3 ngay trong ruột, xuyên niêm mạc hoặc da quanh hậu môn rồi tiếp tục vòng ký sinh. Ngoài môi trường còn có thế hệ giun sống tự do; giảm miễn dịch có thể làm tăng nhiễm nặng.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Strongyloidiasis",
+          "url": "https://www.cdc.gov/dpdx/strongyloidiasis/index.html"
+        }
+      ]
+    },
+    {
+      "id": "wuchereria",
+      "title": "Giun chỉ bạch huyết",
+      "scientific": "Wuchereria bancrofti",
+      "infective": "Ấu trùng L3 do muỗi truyền.",
+      "diagnostic": "Vi ấu trùng trong máu ngoại vi.",
+      "transmission": "Muỗi truyền ấu trùng L3 qua vết đốt.",
+      "steps": [
+        {
+          "title": "Giai đoạn 1",
+          "text": "Muỗi nhiễm thả L3 lên da; ấu trùng vào cơ thể qua vết đốt."
+        },
+        {
+          "title": "Giai đoạn 2",
+          "text": "Giun trưởng thành sống trong hệ bạch huyết."
+        },
+        {
+          "title": "Giai đoạn 3",
+          "text": "Giun cái sinh vi ấu trùng, đi vào máu ngoại vi."
+        },
+        {
+          "title": "Giai đoạn 4",
+          "text": "Muỗi hút vi ấu trùng khi lấy máu."
+        },
+        {
+          "title": "Giai đoạn 5",
+          "text": "Trong muỗi, ấu trùng phát triển đến L3 rồi chuyển tới vòi, sẵn sàng lây sang người khác."
+        }
+      ],
+      "note": "Nhiều vùng có vi ấu trùng xuất hiện về đêm; thời điểm lấy máu cần phù hợp dịch tễ.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Lymphaticfilariasis",
+          "url": "https://www.cdc.gov/dpdx/lymphaticfilariasis/index.html"
+        }
+      ]
+    },
+    {
+      "id": "taenia",
+      "title": "Sán dây Taenia",
+      "scientific": "Taenia spp.",
+      "infective": "Nang ấu trùng trong thịt nhiễm chưa nấu chín (bệnh sán ruột).",
+      "diagnostic": "Trứng hoặc đốt sán trong phân.",
+      "transmission": "Ăn thịt nhiễm nang ấu trùng chưa được nấu chín, gây sán ruột.",
+      "steps": [
+        {
+          "title": "Giai đoạn 1",
+          "text": "Sán trưởng thành ở ruột người thải trứng hoặc đốt theo phân."
+        },
+        {
+          "title": "Giai đoạn 2",
+          "text": "Bò hoặc lợn nuốt trứng; ấu trùng đi đến mô và tạo nang."
+        },
+        {
+          "title": "Giai đoạn 3",
+          "text": "Người ăn thịt nhiễm chưa chín, nang giải phóng đầu sán."
+        },
+        {
+          "title": "Giai đoạn 4",
+          "text": "Sán bám ruột non, trưởng thành và tiếp tục thải trứng."
+        }
+      ],
+      "note": "Trứng không phân biệt được các loài Taenia. Nuốt trứng T. solium có thể gây ấu trùng sán lợn ở mô; ăn thịt có nang ấu trùng gây sán trưởng thành ở ruột.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Taeniasis",
+          "url": "https://www.cdc.gov/dpdx/taeniasis/index.html"
+        },
+        {
+          "title": "CDC DPDx · Cysticercosis",
+          "url": "https://www.cdc.gov/dpdx/cysticercosis/index.html"
+        }
+      ]
+    },
+    {
+      "id": "fasciola",
+      "title": "Sán lá gan lớn",
+      "scientific": "Fasciola spp.",
+      "infective": "Nang trùng metacercaria bám rau thuỷ sinh hoặc giá thể.",
+      "diagnostic": "Trứng trong phân hoặc dịch mật khi sán đã trưởng thành.",
+      "transmission": "Nuốt nang trùng trên thực vật thuỷ sinh hoặc trong nước nhiễm.",
+      "steps": [
+        {
+          "title": "Giai đoạn 1",
+          "text": "Trứng theo mật xuống ruột, ra phân rồi phát triển trong nước."
+        },
+        {
+          "title": "Giai đoạn 2",
+          "text": "Ấu trùng lông nở và xâm nhập ốc trung gian."
+        },
+        {
+          "title": "Giai đoạn 3",
+          "text": "Ấu trùng đuôi rời ốc, tạo nang trên rau thuỷ sinh."
+        },
+        {
+          "title": "Giai đoạn 4",
+          "text": "Người nuốt nang; ấu trùng xuyên ruột và di chuyển qua nhu mô gan."
+        },
+        {
+          "title": "Giai đoạn 5",
+          "text": "Sán trưởng thành ở đường mật và đẻ trứng."
+        }
+      ],
+      "note": "Trứng F. hepatica và F. gigantica rất giống nhau, cũng có thể nhầm với Fasciolopsis buski.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Fascioliasis",
+          "url": "https://www.cdc.gov/dpdx/fascioliasis/index.html"
+        }
+      ]
+    },
+    {
+      "id": "clonorchis",
+      "title": "Sán lá gan nhỏ",
+      "scientific": "Clonorchis sinensis",
+      "infective": "Nang trùng metacercaria trong cá nước ngọt.",
+      "diagnostic": "Trứng có phôi trong phân.",
+      "transmission": "Ăn cá nước ngọt mang nang trùng chưa được nấu chín.",
+      "steps": [
+        {
+          "title": "Giai đoạn 1",
+          "text": "Trứng từ đường mật ra phân được ốc thích hợp ăn vào."
+        },
+        {
+          "title": "Giai đoạn 2",
+          "text": "Ấu trùng phát triển trong ốc rồi ấu trùng đuôi rời ốc."
+        },
+        {
+          "title": "Giai đoạn 3",
+          "text": "Ấu trùng xâm nhập cá nước ngọt và tạo nang."
+        },
+        {
+          "title": "Giai đoạn 4",
+          "text": "Người ăn cá nhiễm chưa chín; nang mở ở tá tràng."
+        },
+        {
+          "title": "Giai đoạn 5",
+          "text": "Sán đi lên đường mật, trưởng thành và thải trứng."
+        }
+      ],
+      "note": "Trứng Clonorchis và Opisthorchis gần như không thể phân biệt chỉ bằng hình thái.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Clonorchiasis",
+          "url": "https://www.cdc.gov/dpdx/clonorchiasis/index.html"
+        }
+      ]
+    },
+    {
+      "id": "paragonimus",
+      "title": "Sán lá phổi",
+      "scientific": "Paragonimus westermani",
+      "infective": "Nang trùng metacercaria trong cua hoặc tôm càng nước ngọt.",
+      "diagnostic": "Trứng trong đờm hoặc phân.",
+      "transmission": "Ăn cua hoặc tôm càng nước ngọt mang nang trùng chưa được nấu chín.",
+      "steps": [
+        {
+          "title": "Giai đoạn 1",
+          "text": "Trứng theo đờm hoặc phân ra môi trường, phát triển trong nước."
+        },
+        {
+          "title": "Giai đoạn 2",
+          "text": "Ấu trùng lông xâm nhập ốc; ấu trùng đuôi rời ốc."
+        },
+        {
+          "title": "Giai đoạn 3",
+          "text": "Ấu trùng xâm nhập giáp xác và tạo nang."
+        },
+        {
+          "title": "Giai đoạn 4",
+          "text": "Người ăn giáp xác nhiễm chưa chín; ấu trùng xuyên ruột và cơ hoành."
+        },
+        {
+          "title": "Giai đoạn 5",
+          "text": "Sán đến phổi, trưởng thành trong nang và đẻ trứng."
+        }
+      ],
+      "note": "Trứng có thể được nuốt theo đờm rồi xuất hiện trong phân; giai đoạn sớm có thể chưa tìm thấy trứng.",
+      "sources": [
+        {
+          "title": "CDC DPDx · Paragonimiasis",
+          "url": "https://www.cdc.gov/dpdx/paragonimiasis/index.html"
+        }
+      ]
+    }
+  ],
+  "protocols": [
+    {
+      "id": "nhuom-gram",
+      "title": "Gram dương & Gram âm",
+      "subtitle": "Đối chiếu cầu khuẩn tím và trực khuẩn hồng trên hai tiêu bản có nguồn xác định.",
+      "imageIds": [
+        "micro-gram-positive",
+        "micro-gram-negative"
+      ],
+      "principle": "Nhuộm Gram phân biệt khả năng giữ phức hợp màu tím–iod sau bước tẩy màu. Hình dạng và cách sắp xếp vi khuẩn giúp định hướng nhóm.",
+      "steps": [
+        {
+          "title": "Chuẩn bị và cố định",
+          "text": "Ghi mã lam, dàn tiêu bản đạt yêu cầu, để khô và cố định theo SOP; chuẩn bị tiêu bản chứng Gram dương và Gram âm."
+        },
+        {
+          "title": "Nhuộm tím gentian / crystal violet",
+          "time": "1 phút theo hướng dẫn BYT",
+          "text": "Phủ vùng dàn, sau đó rửa nhẹ bằng nước."
+        },
+        {
+          "title": "Lugol / iod",
+          "time": "1 phút",
+          "text": "Phủ dung dịch iod để tạo phức hợp màu, rồi rửa nước."
+        },
+        {
+          "title": "Tẩy màu",
+          "text": "Dùng cồn 95% theo hướng dẫn được viện dẫn; khi màu tím vừa phai khỏi lam, rửa nước ngay. Không áp dụng thời gian cố định cho mọi độ dày tiêu bản."
+        },
+        {
+          "title": "Nhuộm đối màu",
+          "time": "1 phút",
+          "text": "Phủ fuchsin hoặc safranin, rửa kỹ, để khô."
+        },
+        {
+          "title": "Soi và nhận định",
+          "text": "Đọc khi chứng đạt. Quan sát bằng vật kính dầu 100×, mô tả phản ứng Gram, hình dạng và cách sắp xếp."
+        }
+      ],
+      "result": "Gram dương: tím; Gram âm: hồng hoặc đỏ. Tên loài trên ảnh lấy từ hồ sơ nguồn; một ảnh Gram không đủ định danh loài hoặc kết luận kháng thuốc.",
+      "quality": "Kiểm tra chứng dương, chứng âm, nền lam và hạn thuốc nhuộm. Chỉ trả kết quả khi tiêu chí QC đạt.",
+      "pitfalls": "Tẩy quá lâu dễ làm mất màu Gram dương; tẩy thiếu hoặc lam quá dày có thể giữ màu giả. Thuốc nhuộm kết tủa, tiêu bản già hoặc cố định quá mức làm khó đọc.",
+      "sources": [
+        {
+          "title": "Bộ Y tế · Vi sinh, Tập 1 (2025)",
+          "url": "https://kcb.vn/tin-tuc/huong-dan-quy-trinh-ky-thuat-ve-vi-sinh-tap-1.html"
+        },
+        {
+          "title": "Đọc hướng dẫn kỹ thuật (PDF)",
+          "url": "/documents/bo-y-te/vi-sinh-tap-1-2025.pdf"
+        }
+      ]
+    },
+    {
+      "id": "nhuom-khang-acid",
+      "title": "Kháng acid · Ziehl–Neelsen",
+      "subtitle": "Quan sát AFB màu đỏ trên nền xanh và theo dõi trình tự nhuộm tham khảo.",
+      "imageIds": [
+        "micro-acid-fast"
+      ],
+      "principle": "Vi khuẩn kháng acid giữ carbolfuchsin sau xử lý bằng cồn acid; xanh methylen tạo màu nền đối chiếu.",
+      "steps": [
+        {
+          "title": "Chuẩn bị tiêu bản",
+          "text": "Chuẩn bị lam đạt tiêu chuẩn Chương trình chống lao và cố định theo SOP. Thực hiện tại khu vực và điều kiện an toàn sinh học phù hợp; cố định không đồng nghĩa đã tiệt khuẩn."
+        },
+        {
+          "title": "Phủ fuchsin và gia nhiệt",
+          "time": "5 phút theo hướng dẫn BYT",
+          "text": "Phủ thuốc nhuộm, gia nhiệt nhẹ đến có hơi; tránh sôi và tránh lam khô. Nếu cần bổ sung màu khi khô, thực hiện theo SOP, không hơ nóng lại theo biến thể hướng dẫn được viện dẫn."
+        },
+        {
+          "title": "Rửa và tẩy màu",
+          "text": "Rửa nước, tẩy bằng cồn acid tới khi màu đỏ phai theo SOP, sau đó rửa nước."
+        },
+        {
+          "title": "Nhuộm nền xanh methylen",
+          "time": "1–2 phút",
+          "text": "Phủ vùng dàn tiêu bản, hoàn tất rửa và làm khô theo SOP trước khi soi."
+        },
+        {
+          "title": "Soi và ghi kết quả",
+          "text": "Soi vật kính dầu 100×, tìm trực khuẩn đỏ mảnh trên nền xanh; đếm và phân loại theo bảng của chương trình đang áp dụng, khi chứng đạt."
+        }
+      ],
+      "result": "AFB có thể đứng riêng, thành đôi hoặc đám. AFB dương không tự xác định M. tuberculosis, độ sống hay tình trạng kháng thuốc; cần xét nghiệm bổ sung phù hợp.",
+      "quality": "Dùng lam chứng AFB dương và âm, kiểm tra nền sạch và thuốc nhuộm. Đánh giá đủ vi trường theo hướng dẫn, ghi kết quả đúng mẫu báo cáo.",
+      "pitfalls": "Cặn màu có thể giống AFB; lam dày, tẩy màu không phù hợp và làm quá nóng ảnh hưởng chất lượng. Âm tính khi soi không loại trừ hoàn toàn bệnh lao.",
+      "sources": [
+        {
+          "title": "Bộ Y tế · Vi sinh, Tập 1 (2025)",
+          "url": "https://kcb.vn/tin-tuc/huong-dan-quy-trinh-ky-thuat-ve-vi-sinh-tap-1.html"
+        },
+        {
+          "title": "Đọc hướng dẫn kỹ thuật (PDF)",
+          "url": "/documents/bo-y-te/vi-sinh-tap-1-2025.pdf"
+        }
+      ]
+    }
+  ]
+}
