@@ -1,0 +1,74 @@
+/* Live: 1 ngày làm nhân viên xét nghiệm. Khung dọc 9:16 cho TikTok LIVE Studio. */
+.lv-root{min-height:100vh;background:#06121c;display:grid;place-items:center;color:#e8f3f8;overflow:hidden}
+.lv-stage{position:relative;width:min(100vw,56.25vh);height:min(100vh,177.78vw);container-type:size;display:flex;flex-direction:column;gap:2.2cqw;padding:4cqw 4cqw 3cqw;background:radial-gradient(ellipse at 50% 0,#12405a 0,#0a2233 45%,#06121c 100%);overflow:hidden}
+.lv-top{display:flex;align-items:center;gap:3cqw}
+.lv-top>div:nth-child(2){display:flex;flex-direction:column;flex:1;min-width:0}
+.lv-top b{font-size:5cqw;letter-spacing:-.02em;color:#fff}.lv-top span{font-size:3.3cqw;color:#9fd3e6}
+.lv-live{background:#fe2c55;color:#fff!important;font-weight:800;font-size:3cqw!important;padding:.8cqw 2cqw;border-radius:1.4cqw;animation:lv-pulse 1.6s ease-in-out infinite}
+@keyframes lv-pulse{50%{opacity:.6}}
+.lv-clock{text-align:right;display:flex;flex-direction:column}.lv-clock b{font-size:7cqw;font-variant-numeric:tabular-nums;color:#ffd479}
+.lv-steps{display:flex;gap:1.2cqw;list-style:none;margin:0;padding:0}
+.lv-steps li{flex:1;height:1.4cqw;border-radius:1cqw;background:#ffffff1f}.lv-steps li.done{background:#3fbf8f}.lv-steps li.now{background:#ffd479;box-shadow:0 0 2cqw #ffd47999}
+
+.lv-card{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;gap:2cqw;padding:4cqw;border-radius:4cqw;background:#0e2a3dcc;border:.4cqw solid #ffffff1a;transition:border-color .4s,box-shadow .4s}
+.lv-card.is-good{border-color:#3fbf8f;box-shadow:0 0 6cqw #3fbf8f44}.lv-card.is-warn{border-color:#ffb547;box-shadow:0 0 6cqw #ffb54744}.lv-card.is-bad{border-color:#ff5a6e;box-shadow:0 0 6cqw #ff5a6e66;animation:lv-alarm .5s 4}
+@keyframes lv-alarm{50%{background:#4a1520cc}}
+.lv-card-head{display:flex;gap:3cqw;align-items:center}
+.lv-icon{display:grid;place-items:center;width:14cqw;height:14cqw;border-radius:3.5cqw;background:#ffd4791f;color:#ffd479;flex:none}.lv-icon svg{width:8cqw;height:8cqw}
+.lv-card small{font-size:3.2cqw;color:#9fd3e6}.lv-card h1{font-size:7cqw;margin:0;color:#fff;letter-spacing:-.02em;line-height:1.1}
+.lv-doing{font-size:3.8cqw;line-height:1.5;margin:0;color:#cfe6ef}
+.lv-visual{flex:1;min-height:0;display:grid;place-items:center}
+.lv-result{margin:0;font-size:4.3cqw;font-weight:700;line-height:1.4;min-height:12cqw;color:#fff}
+.is-good .lv-result{color:#7ff0c2}.is-warn .lv-result{color:#ffd08a}.is-bad .lv-result{color:#ff9aa6}
+.lv-bar{width:100%;height:4cqw;border-radius:3cqw;background:#ffffff14;overflow:hidden}.lv-bar i{display:block;height:100%;background:linear-gradient(90deg,#39b6e6,#7ff0c2);transition:width 1s linear}
+.lv-spin{animation:lv-rot .5s linear infinite}@keyframes lv-rot{to{transform:rotate(360deg)}}
+.lv-shake{animation:lv-shake .15s linear infinite}@keyframes lv-shake{25%{transform:rotate(-14deg)}75%{transform:rotate(14deg)}}
+
+.lv-lj{width:100%;max-height:100%}
+.lv-lj line{stroke-width:1}.lv-lj .mean{stroke:#7ff0c2}.lv-lj .sd1{stroke:#ffffff26}.lv-lj .sd2{stroke:#ffb547;stroke-dasharray:4 3}.lv-lj .sd3{stroke:#ff5a6e;stroke-dasharray:4 3}
+.lv-lj text{fill:#9fd3e6;font-size:10px}.lv-lj polyline{fill:none;stroke:#39b6e6;stroke-width:2}
+.lv-lj circle{fill:#39b6e6;stroke:#06121c;stroke-width:2}.lv-lj circle.warn{fill:#ffb547}.lv-lj circle.bad{fill:#ff5a6e}.lv-lj circle[data-last]{animation:lv-blink .4s infinite}
+@keyframes lv-blink{50%{opacity:.2}}
+.lv-tubes,.lv-wbc,.lv-calls{display:flex;flex-direction:column;align-items:center;gap:1cqw;width:100%}
+.lv-tubes strong,.lv-wbc strong,.lv-calls strong{font-size:16cqw;line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.lv-tubes>span,.lv-wbc span,.lv-calls span{font-size:3.6cqw;color:#9fd3e6}
+.lv-calls strong{color:#ffb547}
+.lv-tubes ul,.lv-summary{list-style:none;margin:2cqw 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1.6cqw;width:100%}
+.lv-tubes li,.lv-summary li{display:flex;justify-content:space-between;font-size:3.4cqw;background:#ffffff0d;border-radius:2cqw;padding:1.6cqw 2.4cqw}
+.lv-tubes li b,.lv-summary li b{color:#ffd479}
+.lv-summary li{font-size:3.6cqw}
+.lv-rotor{position:relative;width:30cqw;height:30cqw;border-radius:50%;border:1cqw solid #39b6e6;display:grid;place-items:center;animation:lv-rot .35s linear infinite}
+.lv-rotor[data-stop]{animation:none}
+.lv-rotor i{position:absolute;width:3.4cqw;height:8cqw;border-radius:1cqw 1cqw 2cqw 2cqw;background:linear-gradient(#f4d9a8 45%,#9b1c2a 45%)}
+
+.lv-luck{display:flex;flex-direction:column;gap:1.4cqw}
+.lv-luck>div:first-child{display:flex;justify-content:space-between;align-items:baseline;font-size:3.4cqw;color:#9fd3e6}.lv-luck b{color:#ffd479;font-size:3.6cqw}
+.lv-meter{height:3cqw;border-radius:3cqw;background:#ffffff14;overflow:hidden}.lv-meter i{display:block;height:100%;background:linear-gradient(90deg,#ff5a6e,#ffb547 45%,#7ff0c2);transition:width 1s}
+
+.lv-altar{position:relative;flex:none;height:46cqw;border-radius:4cqw;background:radial-gradient(ellipse at 50% 100%,#5a3410 0,#2a170a 60%,#170d06 100%);overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:2.4cqw}
+.lv-bowl{position:relative;display:flex;flex-direction:column;align-items:center}
+.lv-sticks{display:flex;gap:2.2cqw;align-items:flex-end;height:20cqw;margin-bottom:-1cqw}
+.lv-sticks span{position:relative;width:.9cqw;height:calc(20cqw * var(--h));background:#7a4a22;border-radius:.4cqw;transition:height 1s linear}
+.lv-sticks span.is-lit{background:linear-gradient(#ff6b2b 0 1.4cqw,#b8743a 1.4cqw)}
+.lv-sticks span i{position:absolute;left:50%;top:-.6cqw;width:1.6cqw;height:1.6cqw;margin-left:-.8cqw;border-radius:50%;background:#ff8a3d;box-shadow:0 0 2cqw #ff8a3d;opacity:0}
+.lv-sticks span.is-lit i{opacity:1;animation:lv-ember 1.2s ease-in-out infinite alternate}
+.lv-sticks span b{position:absolute;left:50%;bottom:100%;width:3cqw;height:14cqw;margin-left:-1.5cqw;border-radius:50%;background:radial-gradient(ellipse at 50% 90%,#ffffff40,transparent 70%);opacity:0;filter:blur(.6cqw)}
+.lv-sticks span.is-lit b{animation:lv-smoke 3.6s ease-out infinite;animation-delay:calc(var(--h) * -3s)}
+@keyframes lv-ember{to{box-shadow:0 0 3.6cqw #ffb547;transform:scale(1.2)}}
+@keyframes lv-smoke{0%{opacity:0;transform:translateY(0) scaleX(.6)}30%{opacity:.8}100%{opacity:0;transform:translateY(-10cqw) translateX(2cqw) scaleX(1.6)}}
+.lv-pot{width:44cqw;height:10cqw;border-radius:1cqw 1cqw 8cqw 8cqw;background:linear-gradient(#d9a441,#8a5a17);display:grid;place-items:center;box-shadow:0 1cqw 3cqw #0008}
+.lv-pot span{font-size:2.6cqw;font-weight:700;color:#3b2306;letter-spacing:.06em;text-transform:uppercase}
+.lv-hint{display:flex;align-items:center;gap:1.4cqw;margin:2cqw 0 0;font-size:3.2cqw;color:#ffe2a8}.lv-hint svg{width:3.4cqw;height:3.4cqw;fill:#fe2c55;color:#fe2c55}
+.lv-url{margin:.6cqw 0 0;font-size:2.6cqw;color:#ffe2a8a0}
+.lv-toasts{position:absolute;top:2cqw;left:3cqw;right:3cqw;display:flex;flex-direction:column;gap:1.2cqw;z-index:2}
+.lv-toasts p{margin:0;font-size:3.3cqw;line-height:1.35;padding:1.4cqw 2.6cqw;border-radius:2.4cqw;background:#000a;color:#ffe2a8;animation:lv-in .35s ease-out}
+.lv-toasts p b{color:#fff}.lv-toasts p.big{background:linear-gradient(90deg,#fe2c55dd,#ff8a3ddd);color:#fff;font-size:3.7cqw;font-weight:600}
+@keyframes lv-in{from{opacity:0;transform:translateY(-1.5cqw)}}
+.lv-hearts{position:absolute;inset:0;pointer-events:none}
+.lv-hearts svg{position:absolute;bottom:6cqw;width:6cqw;height:6cqw;color:#fe2c55;fill:#fe2c55;animation:lv-heart 2.4s ease-out forwards}
+@keyframes lv-heart{0%{opacity:0;transform:translateY(0) scale(.6)}15%{opacity:1}100%{opacity:0;transform:translateY(-38cqw) scale(1.2) rotate(12deg)}}
+
+.lv-panel{position:fixed;right:16px;bottom:16px;display:flex;flex-direction:column;gap:8px;padding:14px;border-radius:14px;background:#fff;color:#14202b;box-shadow:0 10px 30px #0006;font-size:14px;z-index:10}
+.lv-panel button{display:flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:9px;border:1px solid #c9d6df;background:#f4f8fa;font-weight:600;cursor:pointer}
+.lv-panel button:hover{background:#e3eef4}.lv-panel svg{width:16px;height:16px}
+@media (prefers-reduced-motion:reduce){.lv-root *{animation-duration:.01ms!important;animation-iteration-count:1!important}}
