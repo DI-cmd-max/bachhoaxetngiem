@@ -1,0 +1,16 @@
+# Bí mật — KHÔNG BAO GIỜ đưa lên GitHub
+.env
+.env.*
+!.env.example
+
+# Thư viện và file build (tự tạo lại được)
+node_modules/
+.next/
+out/
+.vercel/
+.pnpm-store/
+
+# Rác hệ điều hành
+.DS_Store
+Thumbs.db
+*.log
