@@ -16,6 +16,7 @@ import "./specimen-learning.css";
 import "./chemistry-protocol.css";
 import "./coagulation-learning.css";
 import "./immunology-learning.css";
+import "./prayer.css";
 import {CommunityPhotos} from "@/components/community-photos";
 export const metadata: Metadata = {title:"Bách Hoá Xét Nghiệm — Khám phá thế giới xét nghiệm y học",description:"Atlas xét nghiệm y học: ảnh hiển vi có nguồn, tế bào máu, vi sinh vật, thiết bị và công cụ quản lý chất lượng.",icons:{icon:"/favicon.svg",shortcut:"/favicon.svg"}};
 export default function RootLayout({children}:Readonly<{children:React.ReactNode}>){

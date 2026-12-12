@@ -1,0 +1,115 @@
+/* Phòng cầu nguyện */
+.pr-page,.pr-lobby{--pr-bg1:#20160d;--pr-bg2:#4a2c12;--pr-accent:#f2c46d;--pr-soft:#f8e7c4;padding-bottom:56px}
+.pr-cong-giao{--pr-bg1:#0e1a33;--pr-bg2:#1f3460;--pr-accent:#f3e6c2;--pr-soft:#e9eefb}
+.pr-tinh-lang{--pr-bg1:#0b1326;--pr-bg2:#1d2c55;--pr-accent:#ffcf7d;--pr-soft:#e6ecff}
+.pr-greeting{font-size:.875rem;letter-spacing:.12em;text-transform:uppercase;color:var(--pr-accent);font-weight:600;margin:0}
+@keyframes pr-spin{to{transform:rotate(360deg)}}.spin{animation:pr-spin 1s linear infinite}
+
+/* Sảnh */
+.pr-lobby{background:linear-gradient(180deg,#fbf7ef 0,#fff 360px)}
+.pr-lobby-head{padding-top:56px;padding-bottom:30px;max-width:860px;text-align:center}
+.pr-lobby-head .pr-greeting{color:#9a6a1c}
+.pr-lobby-head h1{font-size:clamp(2.2rem,5vw,3.4rem);margin:12px 0 16px;letter-spacing:-.03em}
+.pr-lobby-head>p:last-child{font-size:1.05rem;line-height:1.8;color:#526779}
+.pr-rooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.pr-room-card{display:flex;flex-direction:column;gap:10px;padding:30px 26px;border-radius:22px;color:var(--pr-soft);background:radial-gradient(circle at 50% 0,var(--pr-bg2),var(--pr-bg1) 75%);min-height:360px;text-decoration:none;transition:transform .25s,box-shadow .25s;box-shadow:0 10px 30px #0b13261f}
+.pr-room-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px #0b132633}
+.pr-room-icon{display:grid;place-items:center;height:84px;color:var(--pr-accent);filter:drop-shadow(0 0 14px color-mix(in srgb,var(--pr-accent) 55%,transparent))}
+.pr-room-icon svg{height:72px;width:auto}
+.pr-room-card strong{font-size:1.45rem;color:#fff}
+.pr-room-card em{font-style:normal;color:var(--pr-accent);font-size:.95rem}
+.pr-room-card>span:not(.pr-room-icon){font-size:.95rem;line-height:1.7;opacity:.88}
+.pr-room-card b{margin-top:auto;color:var(--pr-accent);font-weight:600}
+.pr-disclaimer{font-size:.875rem;color:#6b7d8c;text-align:center;margin-top:28px;line-height:1.7}
+
+/* Phòng */
+.pr-sanctuary{background:radial-gradient(ellipse at 70% 30%,var(--pr-bg2),var(--pr-bg1) 70%);color:var(--pr-soft);overflow:hidden}
+.pr-sanctuary-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;min-height:500px;padding-top:40px;padding-bottom:40px}
+.pr-back{color:var(--pr-soft);opacity:.8;font-size:.9rem;text-decoration:none;display:inline-block;margin-bottom:22px}.pr-back:hover{opacity:1;text-decoration:underline}
+.pr-copy h1{color:#fff;font-size:clamp(2.2rem,4.5vw,3.3rem);margin:10px 0 14px;letter-spacing:-.03em}
+.pr-copy>p:not(.pr-greeting){font-size:1.05rem;line-height:1.8;max-width:520px;color:var(--pr-soft);opacity:.9}
+.pr-actions{display:flex;gap:12px;margin-top:26px;align-items:center}
+.pr-light{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;border:0;background:var(--pr-accent);color:#1d1408;font-weight:700;font-size:1.05rem;cursor:pointer;box-shadow:0 0 0 0 color-mix(in srgb,var(--pr-accent) 60%,transparent);animation:pr-breathe 3.2s ease-in-out infinite}
+.pr-light:disabled{opacity:.6;cursor:default;animation:none}
+@keyframes pr-breathe{50%{box-shadow:0 0 0 12px transparent,0 0 34px color-mix(in srgb,var(--pr-accent) 45%,transparent)}}
+.pr-sound{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;border:1px solid color-mix(in srgb,var(--pr-soft) 35%,transparent);background:transparent;color:var(--pr-soft);cursor:pointer}
+.pr-copy .pr-count{margin-top:18px;font-size:.95rem;color:var(--pr-accent);opacity:1;min-height:1.8em}
+.pr-light:focus-visible,.pr-sound:focus-visible,.pr-back:focus-visible{outline:3px solid #fff;outline-offset:4px}
+
+.pr-scene{position:relative;height:420px;border-radius:24px;overflow:hidden}
+/* Phật giáo */
+.pr-scene-buddhist{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:22px}
+.pr-halo{position:absolute;top:18px;left:50%;width:260px;height:260px;margin-left:-130px;border-radius:50%;background:radial-gradient(circle,#f6cf7a55 0,#f6cf7a1c 45%,transparent 70%);animation:pr-glow 6s ease-in-out infinite}
+@keyframes pr-glow{50%{transform:scale(1.07);opacity:.8}}
+.pr-lotus{position:absolute;top:70px;width:190px;color:var(--pr-accent);filter:drop-shadow(0 0 10px #f2c46d88)}
+.pr-bowl{position:relative;width:270px;height:86px;border-radius:0 0 140px 140px/0 0 80px 80px;background:linear-gradient(180deg,#b27b34,#6b4318);box-shadow:inset 0 6px 0 #d6a35a,0 14px 30px #0008}
+.pr-sticks{position:absolute;bottom:58px;left:0;right:0;display:flex;justify-content:center;gap:9px}
+.pr-stick{position:relative;width:4px;height:120px;background:linear-gradient(#7a4b25,#3d2513 70%,#b5413a 70%);border-radius:2px;transform:rotate(calc((var(--i) - 7) * 1.6deg));transform-origin:bottom;opacity:.35}
+.pr-stick.is-lit{opacity:1}
+.pr-stick i{position:absolute;top:-3px;left:-2px;width:8px;height:8px;border-radius:50%;background:transparent}
+.pr-stick.is-lit i{background:#ff7a2f;box-shadow:0 0 8px 3px #ff9d4daa;animation:pr-ember 1.8s ease-in-out infinite}
+@keyframes pr-ember{50%{box-shadow:0 0 12px 5px #ffb46acc}}
+.pr-stick b{position:absolute;bottom:118px;left:-8px;width:20px;height:110px;opacity:0;pointer-events:none}
+.pr-stick.is-lit b{opacity:1;background:radial-gradient(ellipse at 50% 100%,#ffffff33,transparent 70%);filter:blur(4px);animation:pr-smoke 5s ease-in infinite;animation-delay:calc(var(--i) * -.37s)}
+@keyframes pr-smoke{0%{transform:translateY(10px) scaleX(.6);opacity:0}25%{opacity:.75}100%{transform:translateY(-70px) translateX(14px) scaleX(1.8);opacity:0}}
+.pr-stick.is-fresh{animation:pr-rise .9s ease-out}
+@keyframes pr-rise{from{transform:translateY(30px) rotate(0);opacity:0}}
+/* Công giáo */
+.pr-scene-catholic{display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:26px 20px 28px}
+.pr-cross{height:150px;color:var(--pr-accent);filter:drop-shadow(0 0 16px #f3e6c299)}
+.pr-rack{display:grid;grid-template-columns:repeat(7,30px);gap:14px 16px;padding:18px 22px 12px;border-radius:12px;background:linear-gradient(#5b3b1e,#3b2412);box-shadow:inset 0 3px 0 #8b6236,0 12px 30px #0007}
+.pr-candle{position:relative;width:30px;height:34px;border-radius:4px 4px 3px 3px;background:linear-gradient(90deg,#d9cfbd,#fbf6ea 50%,#d9cfbd)}
+.pr-candle i{position:absolute;left:50%;bottom:100%;width:10px;height:18px;margin-left:-5px;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:transparent}
+.pr-candle.is-lit i{background:radial-gradient(ellipse at 50% 70%,#fff8d2,#ffcc4d 45%,#ff8a1f 80%);box-shadow:0 -4px 16px 4px #ffbf4d77;animation:pr-flicker 1.4s ease-in-out infinite;animation-delay:calc(var(--i) * -.23s)}
+@keyframes pr-flicker{25%{transform:scaleY(1.12) translateX(.5px)}50%{transform:scaleY(.92) translateX(-.5px)}75%{transform:scaleY(1.06)}}
+.pr-candle.is-fresh{animation:pr-pop .7s ease-out}
+@keyframes pr-pop{from{transform:scale(.6);opacity:.3}}
+/* Tĩnh lặng */
+.pr-scene-quiet{background:linear-gradient(#0b1326 0,#1d2c55 70%,#28407a)}
+.pr-stars{position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 30% 40%,#fffc,transparent),radial-gradient(1.5px 1.5px at 62% 12%,#fff,transparent),radial-gradient(1px 1px at 80% 34%,#fffa,transparent),radial-gradient(1px 1px at 46% 26%,#fff9,transparent),radial-gradient(1.5px 1.5px at 90% 10%,#fff,transparent),radial-gradient(1px 1px at 22% 62%,#fff8,transparent),radial-gradient(1px 1px at 70% 56%,#fff8,transparent);animation:pr-twinkle 5s ease-in-out infinite}
+@keyframes pr-twinkle{50%{opacity:.6}}
+.pr-water{position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(#28407a00,#0b1326)}
+.pr-lantern{position:absolute;width:26px;height:32px;border-radius:8px 8px 12px 12px;background:radial-gradient(ellipse at 50% 70%,#fff3c4,#ffcf7d 40%,#e2742f 95%);box-shadow:0 0 22px 6px #ffb45a66;animation:pr-float 7s ease-in-out infinite;animation-delay:calc(var(--i) * -.6s)}
+.pr-lantern:after{content:'';position:absolute;bottom:-6px;left:50%;width:2px;height:6px;margin-left:-1px;background:#ffcf7d}
+@keyframes pr-float{50%{transform:translateY(-14px) rotate(2deg)}}
+.pr-lantern.is-fresh{animation:pr-launch 2.4s ease-out,pr-float 7s ease-in-out 2.4s infinite}
+@keyframes pr-launch{from{transform:translateY(240px) scale(.7);opacity:.2}}
+
+/* Lời nguyện */
+.pr-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px;margin-top:36px;align-items:start}
+.pr-form-card,.pr-wall{border:1px solid #e3e8ee;border-radius:18px;padding:26px;background:#fff}
+.pr-form-card h2,.pr-wall h2{font-size:1.3rem;margin:0 0 18px}
+.pr-form-card label{display:block;font-weight:600;font-size:.95rem;margin:14px 0 8px}
+.pr-form-card label span{font-weight:400;color:#6b7d8c;font-size:.85rem}
+.pr-form-card textarea,.pr-form-card input{width:100%;border:1px solid #c9d6de;border-radius:10px;padding:11px 12px;font:inherit;font-size:1rem;color:#102a43;background:#fff;resize:vertical}
+.pr-form-card textarea:focus,.pr-form-card input:focus{outline:3px solid #0f9f9a55;border-color:#0f9f9a}
+.pr-honeypot{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0}
+.pr-privacy{font-size:.85rem;color:#6b7d8c;line-height:1.6;margin:12px 0 0}
+.pr-error{color:#b91c1c;font-size:.9rem;margin:12px 0 0}
+.pr-submit,.pr-sent button{display:inline-flex;align-items:center;gap:9px;margin-top:16px;padding:12px 22px;border:0;border-radius:10px;background:#102a43;color:#fff;font-weight:600;font-size:.95rem;cursor:pointer}
+.pr-submit:disabled{opacity:.6;cursor:default}
+.pr-sent{text-align:center;padding:10px 0;color:#0f7a5c}.pr-sent p{color:#33475b;line-height:1.7;margin:10px 0 0}
+.pr-wall ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;max-height:560px;overflow:auto}
+.pr-wall li{padding:14px 16px;border-radius:12px;background:#faf7f1;border-left:3px solid #d8b26a}
+.pr-cong-giao .pr-wall li{background:#f4f6fc;border-left-color:#8ea2d6}.pr-tinh-lang .pr-wall li{background:#f3f5fb;border-left-color:#ffb45a}
+.pr-wall li p{margin:0;line-height:1.7;color:#22384d;white-space:pre-line;overflow-wrap:anywhere}
+.pr-wall li span{display:block;margin-top:6px;font-size:.8rem;color:#6b7d8c}
+.pr-empty{color:#6b7d8c}
+.pr-others{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.pr-other{padding:18px 22px;border-radius:16px;background:linear-gradient(120deg,var(--pr-bg1),var(--pr-bg2));color:var(--pr-soft);text-decoration:none}
+.pr-other strong{display:block;color:#fff;font-size:1.05rem}.pr-other span{font-size:.875rem;color:var(--pr-accent)}
+
+/* Quản trị */
+.pr-admin{padding-top:36px;padding-bottom:60px;max-width:900px}
+.pr-admin-login{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.pr-admin-login label{width:100%;font-weight:600}
+.pr-admin-login input{flex:1;min-width:220px;border:1px solid #c9d6de;border-radius:10px;padding:10px 12px;font:inherit}
+.pr-admin-login button,.pr-admin-actions button{padding:9px 16px;border-radius:9px;border:0;background:#087e7b;color:#fff;font-weight:600;cursor:pointer}
+.pr-admin-actions button.is-muted{background:#e9eef2;color:#33475b}
+.pr-admin-tabs{display:flex;gap:8px;margin:10px 0 18px}.pr-admin-tabs button{padding:8px 14px;border-radius:999px;border:1px solid #c9d6de;background:#fff;cursor:pointer}.pr-admin-tabs button[aria-selected=true]{background:#102a43;color:#fff;border-color:#102a43}
+.pr-admin-list{list-style:none;padding:0;display:grid;gap:12px}.pr-admin-list li{border:1px solid #e3e8ee;border-radius:12px;padding:14px 16px}
+.pr-admin-list li>div:first-child{font-size:.85rem;color:#6b7d8c}.pr-admin-list p{margin:8px 0 10px;line-height:1.7;overflow-wrap:anywhere}
+.pr-admin-room{font-weight:700;color:#087e7b}.pr-admin-actions{display:flex;gap:8px}
+
+@media(max-width:900px){.pr-rooms{grid-template-columns:1fr}.pr-room-card{min-height:0}.pr-sanctuary-inner{grid-template-columns:1fr;gap:10px;min-height:0}.pr-scene{height:340px}.pr-body{grid-template-columns:1fr}}
+@media(max-width:580px){.wrap.pr-lobby-head{padding-top:36px}.pr-others{grid-template-columns:1fr}.pr-rack{grid-template-columns:repeat(7,24px);gap:12px 10px}.pr-candle{width:24px;height:28px}.pr-bowl{width:230px}.pr-sticks{gap:6px}.pr-light{padding:14px 22px;font-size:1rem}}
+@media(prefers-reduced-motion:reduce){.pr-page *,.pr-lobby *{animation:none!important;transition:none!important}}

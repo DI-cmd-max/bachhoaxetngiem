@@ -7,7 +7,7 @@ const groups = [
   {label:'Chuyên môn',links:[['Sinh hoá','/sinh-hoa'],['Huyết học','/huyet-hoc'],['Vi sinh','/vi-sinh'],['Ký sinh trùng','/ky-sinh-trung'],['Miễn dịch','/mien-dich'],['Đông máu','/dong-mau'],['Sinh học phân tử','/sinh-hoc-phan-tu'],['Giải phẫu bệnh','/giai-phau-benh']]},
   {label:'Quản lý chất lượng',links:[['Công cụ QC','/cong-cu'],['CLSI theo ứng dụng','/clsi'],['Văn bản Bộ Y tế & SOP','/van-ban-bo-y-te'],['Hãng QC · Randox, Bio-Rad…','/hang-qc']]},
   {label:'Khám phá',links:[['1000 câu hỏi xét nghiệm','/cau-hoi-xet-nghiem'],['Thiết bị xét nghiệm','/thiet-bi'],['Kính hiển vi','/kinh-hien-vi'],['Mạch máu','/mach-mau'],['Tự động hoá Roche','/tu-dong-hoa-roche'],['Hướng dẫn ống mẫu','/ong-mau']]},
-  {label:'Đóng góp',links:[['Cộng đồng chia sẻ','/dong-gop'],['Chia sẻ hình ảnh','/dong-gop?loai=anh#gui-noi-dung'],['Chia sẻ bài viết','/dong-gop?loai=bai-viet#gui-noi-dung'],['Góp ý website','/gop-y']]},
+  {label:'Đóng góp',links:[['Cộng đồng chia sẻ','/dong-gop'],['Chia sẻ hình ảnh','/dong-gop?loai=anh#gui-noi-dung'],['Chia sẻ bài viết','/dong-gop?loai=bai-viet#gui-noi-dung'],['Góp ý website','/gop-y'],['Phòng cầu nguyện','/cau-nguyen']]},
 ];
 export default function SiteHeader({onSearch}:{onSearch?:()=>void}){
   const path=usePathname(),[mobile,setMobile]=useState(false),root=useRef<HTMLElement>(null),toggle=useRef<HTMLButtonElement>(null);
