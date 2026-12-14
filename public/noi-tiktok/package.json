@@ -1,0 +1,9 @@
+{
+  "name": "noi-tiktok-bhxn",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "tiktok-live-connector": "2.6.0",
+    "ws": "8.18.3"
+  }
+}

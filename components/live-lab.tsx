@@ -64,7 +64,7 @@ export default function LiveLab() {
   const [view, setView] = useState<Engine & {now: number}>(() => ({...newEngine(), now: 0}));
   const render = useCallback(() => { const e = engine.current; setView({...e, qc: [...e.qc], rejects: {...e.rejects}, stats: {...e.stats}, sticks: [...e.sticks], now: Date.now()}); }, []);
   const [toasts, setToasts] = useState<Toast[]>([]), [hearts, setHearts] = useState<{id: number; x: number}[]>([]);
-  const [panel, setPanel] = useState(false), [sound, setSound] = useState(false), [roomToday, setRoomToday] = useState<number | null>(null);
+  const [link, setLink] = useState(''), [panel, setPanel] = useState(false), [sound, setSound] = useState(false), [roomToday, setRoomToday] = useState<number | null>(null);
   const audio = useRef<AudioContext | null>(null), soundOn = useRef(false), voiceOn = useRef(false), speaking = useRef(0), lastBell = useRef(0), pendingSync = useRef(0), nextId = useRef(1);
 
   const [voice, setVoice] = useState(false), [voiceNote, setVoiceNote] = useState(''), [voiceList, setVoiceList] = useState<string[]>([]), [voiceName, setVoiceName] = useState('');
@@ -198,8 +198,9 @@ export default function LiveLab() {
     const connect = () => {
       if (!url || stopped || !/^wss?:\/\/(localhost|127\.0\.0\.1)(:\d+)?(\/|$)/.test(url)) return;
       socket = new WebSocket(url);
-      socket.onmessage = message => { try { const data = JSON.parse(String(message.data)); if (isLiveEvent(data)) handle(data); } catch { /* bỏ qua tin lạ */ } };
-      socket.onclose = () => { if (!stopped) retry = setTimeout(connect, 3000); };
+      socket.onopen = () => setLink('Đã nối với bộ nối TikTok.');
+      socket.onmessage = message => { try { const data = JSON.parse(String(message.data)) as {status?: unknown}; if (isLiveEvent(data)) handle(data); else if (typeof data?.status === 'string') setLink(data.status.slice(0, 120)); } catch { /* bỏ qua tin lạ */ } };
+      socket.onclose = () => { setLink('Chưa thấy bộ nối TikTok. Hãy mở chương trình nối trên máy.'); if (!stopped) retry = setTimeout(connect, 3000); };
     };
     connect();
     const onKey = (event: KeyboardEvent) => { if (event.key.toLowerCase() === 't' && !event.ctrlKey && !event.metaKey) setPanel(open => !open); };
@@ -295,6 +296,7 @@ export default function LiveLab() {
 
     {panel && <aside className="lv-panel" aria-label="Bảng thử">
       <b>Bảng thử (phím T để ẩn)</b>
+      {link && <small>{link}</small>}
       <button type="button" onClick={() => handle({type: 'like', user: 'Bạn thử', count: 1})}>Thả tim</button>
       <button type="button" onClick={() => handle({type: 'like', user: 'Bạn thử', count: 15})}>Thả 15 tim</button>
       <button type="button" onClick={() => handle({type: 'gift', user: 'Bạn thử', gift: 'Hoa hồng', count: 1})}>Tặng quà</button>
