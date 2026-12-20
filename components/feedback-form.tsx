@@ -1,4 +1,5 @@
 'use client';
+import AnimatedHeading from './animated-heading';
 import SiteHeader from '@/components/site-header';
 import {useEffect,useRef,useState,type FormEvent} from 'react';
 import {CheckCircle2,FileText,LoaderCircle,MessageSquare,Microscope,Send,ShieldCheck} from 'lucide-react';
@@ -35,7 +36,7 @@ export default function FeedbackForm({enabled=true,canReview=false}:{enabled?:bo
   return <>
     <SiteHeader/>
     <main id="main" className="feedback-page wrap">
-      <div className="feedback-heading"><span className="eyebrow">CÙNG LÀM BÁCH HOÁ TỐT HƠN</span><h1>Góp ý từ bạn.</h1><p>Một lỗi nhỏ, một tài liệu cần cập nhật hay một ý tưởng mới — mình đều muốn lắng nghe.</p></div>
+      <div className="feedback-heading"><div><span className="eyebrow">CÙNG LÀM BÁCH HOÁ TỐT HƠN</span><h1>Góp ý từ bạn.</h1><p>Một lỗi nhỏ, một tài liệu cần cập nhật hay một ý tưởng mới — mình đều muốn lắng nghe.</p></div><AnimatedHeading section="gop-y"/></div>
       <div className="feedback-layout"><section className="feedback-card" aria-label="Biểu mẫu góp ý">
         {reference?<div className="feedback-success" ref={successRef} tabIndex={-1}><CheckCircle2 size={42}/><h2>Đã nhận góp ý của bạn!</h2><p>Cảm ơn bạn đã dành thời gian giúp Bách hoá xét nghiệm hoàn thiện hơn.</p><p className="feedback-receipt">Mã tiếp nhận: <strong>{reference}</strong></p><div><a className="button" href={safeFeedbackSource(source)||'/'}>Quay lại website</a><button className="button secondary" type="button" onClick={()=>{setReference('');setMessage('');setError('');}}>Gửi góp ý khác</button></div></div>:
         <form onSubmit={submit} aria-busy={busy}>

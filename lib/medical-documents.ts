@@ -1,5 +1,5 @@
-export const documentReviewDate = '29/09/2026';
-export const documentCategories = ['Tất cả', 'Quản lý chất lượng', 'An toàn sinh học', 'Sinh hoá', 'Huyết học', 'Vi sinh'] as const;
+export const documentUpdateDate = '20/12/2026';
+export const documentCategories = ['Tất cả', 'Hoạt động xét nghiệm', 'Quản lý chất lượng', 'An toàn sinh học', 'Sinh hoá', 'Huyết học', 'Vi sinh'] as const;
 export type DocumentCategory = typeof documentCategories[number];
 export type DocumentAttachment = { label: string; href: string; format: 'PDF' | 'DOC' | 'DOCX' | 'Xem tệp'; local?: boolean };
 export type MedicalDocument = {
@@ -26,6 +26,16 @@ export const medicalDocuments: MedicalDocument[] = [
     source: government, sourceUrl: 'https://vanban.chinhphu.vn/?classid=1&docid=218704&pageid=27160&typegroupid=6',
     attachments: [local('25-2026-sua-doi.pdf', 'Thông tư'), local('25-2026-phu-luc.pdf', 'Phụ lục')],
     status: 'updated', note: 'Ngày có hiệu lực ghi tại nguồn: 15/08/2026. Tên hiển thị được rút gọn; xem trích yếu đầy đủ ở bản gốc.', related: ['tt-01-2013'],
+  },
+  {
+    id: 'tt-49-2018', code: '49/2018/TT-BYT', issued: '28/12/2018', category: 'Hoạt động xét nghiệm',
+    title: 'Hướng dẫn hoạt động xét nghiệm trong khám bệnh, chữa bệnh',
+    summary: 'Quy định về tổ chức hoạt động xét nghiệm và trách nhiệm của những người tham gia tại cơ sở khám bệnh, chữa bệnh.',
+    use: 'Đối chiếu phân công trách nhiệm giữa khoa xét nghiệm và khoa lâm sàng trong việc chỉ định và trả kết quả.',
+    source: 'Sở Y tế Hà Tĩnh',
+    sourceUrl: 'https://soyte.hatinh.gov.vn/hoat-dong-dieu-hanh/trung-uong/thong-tu-huong-dan-hoat-dong-xet-nghiem-trong-kham-benh-chua.html',
+    attachments: [local('49-2018-hoat-dong-xet-nghiem.pdf', 'Thông tư 49/2018')],
+    keywords: 'tổ chức khoa xét nghiệm trách nhiệm quản lý kết quả',
   },
   {
     id: 'qd-5530-2015', code: '5530/QĐ-BYT', issued: '25/12/2015', category: 'Quản lý chất lượng',
@@ -57,9 +67,10 @@ export const medicalDocuments: MedicalDocument[] = [
     title: 'Thực hành bảo đảm an toàn sinh học trong phòng xét nghiệm',
     summary: 'Quy định thực hành an toàn sinh học đối với phòng xét nghiệm làm việc với vi sinh vật và bệnh phẩm có nguy cơ truyền nhiễm.',
     use: 'Tham khảo phần bảo hộ, thực hành làm việc, khử nhiễm và ứng phó sự cố trong quy trình an toàn.',
-    source: 'Viện Kiểm nghiệm an toàn vệ sinh thực phẩm quốc gia — Bộ Y tế',
-    sourceUrl: 'https://nifc.gov.vn/danh-muc-thong-tu/37-2017-tt-byt-post168.html', attachments: [],
-    note: 'Tra bản văn bản và tình trạng hiệu lực tại nguồn. Liên kết tệp của nguồn chưa tải được ở lần rà soát này.', keywords: 'ATSH phòng hộ PPE tràn đổ phơi nhiễm',
+    source: 'Sở Y tế Đồng Nai',
+    sourceUrl: 'https://syt.dongnai.gov.vn/vi/van-ban/detail/Thong-tu-quy-dinh-ve-thuc-hanh-dam-bao-an-toan-sinh-hoc-trong-phong-xet-nghiem-718/',
+    attachments: [local('37-2017-an-toan-sinh-hoc.pdf', 'Thông tư 37/2017')],
+    keywords: 'ATSH phòng hộ PPE tràn đổ phơi nhiễm',
   },
   {
     id: 'tt-20-2021', code: '20/2021/TT-BYT', issued: '26/11/2021', category: 'An toàn sinh học',
@@ -67,7 +78,7 @@ export const medicalDocuments: MedicalDocument[] = [
     summary: 'Quy định việc quản lý chất thải y tế trong khuôn viên cơ sở y tế.',
     use: 'Tham khảo khi soạn quy trình phân loại, thu gom, lưu giữ và bàn giao chất thải xét nghiệm.',
     source: government, sourceUrl: 'https://vanban.chinhphu.vn/default.aspx?docid=204797&pageid=27160',
-    attachments: [{label: 'Thông tư tại nguồn', format: 'PDF', href: 'https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/12/20-byt.pdf'}], keywords: 'chất thải sắc nhọn lây nhiễm rác thải',
+    attachments: [local('20-2021-chat-thai-y-te.pdf', 'Thông tư 20/2021')], keywords: 'chất thải sắc nhọn lây nhiễm rác thải',
   },
   {
     id: 'qd-320-2014', code: '320/QĐ-BYT', issued: '23/01/2014', category: 'Sinh hoá',

@@ -1,14 +1,16 @@
 # Bách Hoá Xét Nghiệm — bản Vercel
 
-**Mới nhất 17/10/2026:** bổ sung ảnh cho đủ 16 giai đoạn tế bào; nâng bộ câu hỏi lên 84, có 4 nút chọn nhanh đường niệu, đông máu, tuyến giáp và troponin. Xem `CAP-NHAT-17-10-2026.md`.
+**Bản ngày 20/12/2026:** tích hợp giao diện và hai thư viện từ bản xem thử 19/12. Tab **Văn bản Bộ Y tế** ngay trên thanh chính có 18 văn bản và 17 tệp tải trực tiếp. Xem [chi tiết và cách cập nhật](CAP-NHAT-20-12-2026.md).
+
+**Cập nhật 17/10/2026:** bổ sung ảnh cho đủ 16 giai đoạn tế bào; nâng bộ câu hỏi lên 84, có 4 nút chọn nhanh đường niệu, đông máu, tuyến giáp và troponin. Xem `CAP-NHAT-17-10-2026.md`.
 
 **Cập nhật 16/10/2026:** mở rộng huyết học với ảnh tiêu bản, tế bào đầu dòng và 9 ca CBC; thêm 60 câu hỏi có đáp án ẩn. Xem `CAP-NHAT-HUYET-HOC-16-10-2026.md`.
 
 **Bổ sung Sigma 01/10/2026:** biểu đồ Sigma theo Westgard, giải thích Pfr/Ped và đường cong xác suất tương tác. Xem `CAP-NHAT-SIGMA-01-10-2026.md`; chạy `pnpm test:sigma`.
 
-**Mới nhất 01/10/2026:** thêm Chuyên môn → Giải phẫu bệnh, 14 mục về phương pháp nhuộm và lưu ý chất lượng tiêu bản. Xem `CAP-NHAT-01-10-2026.md`.
+**Cập nhật 01/10/2026:** thêm Chuyên môn → Giải phẫu bệnh, 14 mục về phương pháp nhuộm và lưu ý chất lượng tiêu bản. Xem `CAP-NHAT-01-10-2026.md`.
 
-**Mới nhất 30/09/2026:** menu xổ xuống theo nhóm, chia sẻ ảnh/bài viết riêng, bộ lọc nội dung và góp ý website. Đọc `CAP-NHAT-30-09-2026.md` và chạy `pnpm db:migrate` để bổ sung migration 003 trước khi dùng bản mới.
+**Cập nhật 30/09/2026:** menu xổ xuống theo nhóm, chia sẻ ảnh/bài viết riêng, bộ lọc nội dung và góp ý website. Đọc `CAP-NHAT-30-09-2026.md` và chạy `pnpm db:migrate` để bổ sung migration 003 trước khi dùng bản mới.
 
 Bản cập nhật ngày 29/09/2026, chuyển từ mã nguồn Sites `2bc7566` sang Next.js chuẩn. Giữ nội dung chuyên ngành, công cụ QC, mục CLSI, Randox/Bio-Rad, mô phỏng mạch máu và tự động hoá Roche.
 
