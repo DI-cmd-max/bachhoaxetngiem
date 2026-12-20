@@ -52,6 +52,20 @@ function Salon(){
   </section>;
 }
 
+function FilmRoom(){
+  return <section className="film-room ex-wrap" id="phong-chieu" aria-labelledby="film-title">
+    <div className="ex-kicker"><span/>Phòng chiếu</div>
+    <h2 id="film-title">Tám thế giới dưới thấu kính</h2>
+    <p className="film-lede">Phim ngắn 87 giây, có nhạc nền. Tám chuyên ngành, tám bài thơ từ phòng xét nghiệm.</p>
+    <div className="film-screen">
+      <video controls playsInline preload="none" poster="/exhibits/tam-the-gioi-poster.webp" aria-describedby="film-desc">
+        <source src="/exhibits/tam-the-gioi.mp4" type="video/mp4"/>
+      </video>
+    </div>
+    <p className="art-note" id="film-desc">Hình ảnh được vẽ bằng code cho Bách Hoá Xét Nghiệm, nhạc nền tự tổng hợp. Lời phim trích từ tám câu chuyện của phòng tranh; hình ảnh mang tính nghệ thuật, không dùng để nhận diện mẫu bệnh phẩm.</p>
+  </section>;
+}
+
 export function ArtGallery(){
   const [selected,select]=useState(-1);
   const {playing,toggle}=useHeaderMotion();
@@ -70,7 +84,7 @@ export function ArtGallery(){
                 <a href={'/'+world.slug+'/'}>Khám phá {world.name}</a>
               </div>:<p>Một giọt máu có thể thành bầu trời sao. Một lát mô có thể nở thành vườn hoa. Chạm vào từng cánh hoa để đọc tám câu chuyện từ phòng xét nghiệm.</p>}
             </div>
-            <a className="ex-action" href="#phong-tranh">Vào phòng tranh</a>
+            <div className="ex-actions"><a className="ex-action" href="#phong-chieu">Xem phim ngắn</a><a className="ex-action ghost" href="#phong-tranh">Vào phòng tranh</a></div>
           </div>
           <div className="art-stage">
             <Flower selected={selected} onSelect={select}/>
@@ -82,6 +96,7 @@ export function ArtGallery(){
         </div>
       </div>
     </section>
+    <FilmRoom/>
     <Salon/>
     <a className="ex-cross" href={electronURL}><Microscope size={26}/>Kính hiển vi điện tử<span>Trở về thế giới vi mô</span></a>
   </main></>;
