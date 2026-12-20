@@ -1,4 +1,5 @@
 'use client';
+import AnimatedHeading from './animated-heading';
 import SiteHeader from '@/components/site-header';
 import { MAX_IMAGE_BYTES, MAX_IMAGE_LABEL } from '@/lib/contribution-limits';
 import { useEffect, useRef, useState, type ReactNode, type FormEvent } from 'react';
@@ -84,7 +85,7 @@ export default function ContributionHub({ viewer, initialInstrument = '', enable
   }
   return <>
     <SiteHeader/>
-    <main id="main" className="container contribution-page"><a className="text-link" href="/"><ArrowLeft size={16}/>Về Bách hoá</a><div className="contribution-heading"><div><span className="eyebrow">GÓC ĐÓNG GÓP</span><h1>Góc chia sẻ từ phòng lab.</h1><p>Ảnh do bạn chụp, kiến thức và kinh nghiệm bạn muốn chia sẻ.</p></div><span className="contribution-workflow"><Send size={18}/>Gửi<Clock3 size={18}/>Chờ duyệt<ShieldCheck size={18}/>Hiển thị</span></div>
+    <main id="main" className="container contribution-page"><a className="text-link" href="/"><ArrowLeft size={16}/>Về Bách hoá</a><div className="contribution-heading"><div><span className="eyebrow">GÓC ĐÓNG GÓP</span><h1>Góc chia sẻ từ phòng lab.</h1><p>Ảnh do bạn chụp, kiến thức và kinh nghiệm bạn muốn chia sẻ.</p><span className="contribution-workflow"><Send size={18}/>Gửi<Clock3 size={18}/>Chờ duyệt<ShieldCheck size={18}/>Hiển thị</span></div><AnimatedHeading section="dong-gop"/></div>
       <div className="contribution-quick-actions"><a href="#gui-noi-dung" onClick={()=>setContentType('image')}><ImagePlus size={20}/><span><strong>Chia sẻ hình ảnh</strong><small>Thiết bị, tiêu bản, góc làm việc</small></span></a><a href="#gui-noi-dung" onClick={()=>setContentType('article')}><FileText size={20}/><span><strong>Chia sẻ bài viết</strong><small>Kiến thức, kinh nghiệm, câu chuyện</small></span></a><a href="/gop-y"><Send size={20}/><span><strong>Góp ý website</strong><small>Báo lỗi và đề xuất cải thiện</small></span></a></div>
       <section className="contribution-feedback-link"><div><strong>Bạn muốn góp ý cho website?</strong><p>Báo lỗi, đề xuất tài liệu hoặc chia sẻ điều cần cải thiện.</p></div><a href="/gop-y">Gửi góp ý</a>{viewer?.canReview && <a href="/quan-tri/gop-y">Quản lý góp ý</a>}</section>
       <div className="contribution-layout"><section className="contribution-feed" aria-label="Nội dung đóng góp"><Tabs value={scope} onValueChange={setScope}><TabsList><TabsTrigger value="published">Đã đăng</TabsTrigger>{viewer && <TabsTrigger value="mine">Bài của tôi</TabsTrigger>}{viewer?.canReview && <TabsTrigger value="review">Chờ duyệt</TabsTrigger>}</TabsList></Tabs><div className="contribution-filter" role="group" aria-label="Lọc loại nội dung">{[['all','Tất cả'],['image','Hình ảnh'],['article','Bài viết']].map(([value,label])=><button key={value} type="button" aria-pressed={filter===value} onClick={()=>setFilter(value)}>{label}</button>)}</div>

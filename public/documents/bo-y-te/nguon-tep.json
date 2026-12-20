@@ -85,6 +85,28 @@
       "url": "https://bvdkbaclieu.gov.vn/upload/1000079/20260305/707_Quyet-dinh-375-QD-BYT_666827f45b.pdf",
       "bytes": 1309223,
       "sha256": "e1d854cd91fd88802636cd7135ac10d4125a654fa5b76b993bb18a2557acf9dd"
+    },
+    {
+      "name": "37-2017-an-toan-sinh-hoc.pdf",
+      "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/Thong-tu-quy-dinh-ve-thuc-hanh-dam-bao-an-toan-sinh-hoc-trong-phong-xet-nghiem-718/?download=1&id=0",
+      "bytes": 128720,
+      "sha256": "88c28571d44b0590bcb2067dbc505c4f81f58c30062b5453a113f133a0520138",
+      "reviewed_on": "2026-12-20"
+    },
+    {
+      "name": "20-2021-chat-thai-y-te.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/12/20-byt.pdf",
+      "bytes": 16916373,
+      "sha256": "e57533aefab3342b594a35aa0dce4fa97c78bc6dd4711950028f2fa0ae2b2616",
+      "reviewed_on": "2026-12-20"
+    },
+    {
+      "name": "49-2018-hoat-dong-xet-nghiem.pdf",
+      "url": "https://yhctphcnquynhon.vn/wp-content/uploads/2023/11/20190306074118_thong-tu-49-2018-tt-byt-bo-y-te.pdf",
+      "bytes": 1751898,
+      "sha256": "b8c10362a06c92fb538b540ce38e7890919179d9b1f90c655212bfaf40b6ce50",
+      "reviewed_on": "2026-12-20"
     }
-  ]
+  ],
+  "updated_on": "2026-12-20"
 }

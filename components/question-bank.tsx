@@ -23,7 +23,7 @@ export default function QuestionBank(){
  });
  const pages=Math.max(1,Math.ceil(filtered.length/pageSize));
  const visible=filtered.slice((page-1)*pageSize,page*pageSize);
- function changePage(value:number){setPage(value);document.getElementById('question-results')?.scrollIntoView({behavior:'smooth',block:'start'});}
+ function changePage(value:number){setPage(value);document.getElementById('question-results')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});}
  return <div className="question-bank">
   <div className="question-welcome"><BookOpen size={30}/><div><strong>{bank.questions.length} câu hỏi hiện có</strong><p>“1000 câu hỏi xét nghiệm” là chuyên mục được bổ sung dần: huyết học, sinh hoá, đông máu, tuyến giáp và chất lượng mẫu. Thử tự trả lời, rồi bấm “Xem câu trả lời” để mở giải thích và nguồn đọc thêm.</p></div></div>
   <div className="question-new-topics" aria-label="Chủ đề mới bổ sung"><strong>Mới bổ sung</strong>{newTopics.map(topic=><button type="button" key={topic.category} aria-pressed={category===topic.category} onClick={()=>{setCategory(topic.category);setQuery('');setPage(1);}}>{topic.label}<span>{bank.questions.filter(question=>question.category===topic.category).length}</span></button>)}<button type="button" aria-pressed={category==='Tất cả'} onClick={()=>{setCategory('Tất cả');setQuery('');setPage(1);}}>Tất cả</button></div>

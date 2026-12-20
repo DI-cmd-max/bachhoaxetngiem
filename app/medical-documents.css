@@ -12,6 +12,8 @@
 .medical-search input{width:100%;min-width:0;border:0;outline:none!important;background:transparent;padding:.55rem 0;color:#102a43}
 .medical-search button{display:grid;place-items:center;flex-shrink:0;width:40px;height:40px;border:0;background:#f2f7f8;border-radius:8px}
 .medical-search>svg{flex-shrink:0;color:#597a82}
+.medical-direct{display:inline-flex;align-items:center;gap:.55rem;justify-self:start;min-height:40px;font-size:.92rem;color:#20564e;cursor:pointer}
+.medical-direct input{width:18px;height:18px;accent-color:#087e7b;flex:none;cursor:pointer}
 .medical-filters{display:flex;gap:.5rem;flex-wrap:wrap}
 .medical-filters button{min-height:42px;border:1px solid #dce7e9;background:white;border-radius:999px;padding:.45rem .9rem;font-size:.875rem;color:#3f566b}
 .medical-filters button:hover{background:#eff8f7}
