@@ -82,3 +82,6 @@
 .nav-chapters a[aria-selected=true]{background:var(--discipline,#087e7b)!important;color:#fff!important;box-shadow:0 6px 16px #087e7b33!important}
 .nav-chapters a[aria-selected=true]:before{color:#ffffffb3}
 .nav-chapters a:focus-visible{outline:3px solid #0f9f9a;outline-offset:2px}
+.micro-links a.micro-film{background:linear-gradient(115deg,#72f5e3,#5ad9ed);color:#04121f;border-color:transparent;font-weight:600;justify-content:flex-start}
+.micro-links a.micro-film svg:last-child{margin-left:auto}
+.micro-links a.micro-film:hover{background:linear-gradient(115deg,#a0fff0,#72f5e3)}

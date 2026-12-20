@@ -1,7 +1,7 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
 import Link from 'next/link';
-import {ArrowUpRight,ZoomIn} from 'lucide-react';
+import {ArrowUpRight,Play,ZoomIn} from 'lucide-react';
 import {Photo} from '@/components/image-viewer';
 import {img,images,type MedicalImage,type RecordItem} from '@/lib/atlas-data';
 import {medicalDocuments} from '@/lib/medical-documents';
@@ -42,6 +42,7 @@ export function MicroWorld({items,onImage}:{items:RecordItem[];onImage:(i:Medica
       <div className="micro-head">
         <div><span className="micro-eyebrow">THẾ GIỚI VI MÔ</span><h2 id="micro-world-title">Một giọt máu.<br/><em>Cả một thế giới.</em></h2></div>
         <div className="micro-links">
+          <Link href="/lang-kinh-xet-nghiem/#phong-chieu" className="micro-film"><Play size={17}/>Xem phim ngắn · 87 giây <ArrowUpRight size={17}/></Link>
           <Link href="/kinh-hien-vi-dien-tu/">Kính hiển vi điện tử <ArrowUpRight size={17}/></Link>
           <Link href="/lang-kinh-xet-nghiem/">Lăng kính xét nghiệm <ArrowUpRight size={17}/></Link>
           <Link href="/thu-vien">Toàn bộ thư viện ảnh <ArrowUpRight size={17}/></Link>
