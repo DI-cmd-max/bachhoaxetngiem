@@ -113,3 +113,44 @@
 @media(max-width:900px){.pr-rooms{grid-template-columns:1fr}.pr-room-card{min-height:0}.pr-sanctuary-inner{grid-template-columns:1fr;gap:10px;min-height:0}.pr-scene{height:340px}.pr-body{grid-template-columns:1fr}}
 @media(max-width:580px){.wrap.pr-lobby-head{padding-top:36px}.pr-others{grid-template-columns:1fr}.pr-rack{grid-template-columns:repeat(7,24px);gap:12px 10px}.pr-candle{width:24px;height:28px}.pr-bowl{width:230px}.pr-sticks{gap:6px}.pr-light{padding:14px 22px;font-size:1rem}}
 @media(prefers-reduced-motion:reduce){.pr-page *,.pr-lobby *{animation:none!important;transition:none!important}}
+/* ===== Corners: wooden fish, confession; lab wish chips ===== */
+.pr-corner{margin-top:32px;border-radius:24px;padding:28px;color:var(--pr-soft);background:radial-gradient(ellipse at 50% 0,var(--pr-bg2),var(--pr-bg1) 75%);position:relative;overflow:hidden}
+.pr-corner h2{margin:0;font-size:1.05rem;letter-spacing:.14em;text-transform:uppercase;color:var(--pr-accent);font-weight:600}
+.pr-mo{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.pr-mo-button{position:relative;border:0;background:none;padding:0;cursor:pointer;width:260px;max-width:80vw;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.pr-mo-button svg{display:block;width:100%;height:auto;filter:drop-shadow(0 14px 30px #0008)}
+.pr-mo-button:focus-visible{outline:3px solid var(--pr-accent);outline-offset:6px;border-radius:24px}
+.pr-mo-body{transform-origin:110px 130px;animation:mo-bounce .28s ease-out}
+.pr-mo-mallet{transform-origin:204px 10px;animation:mo-strike .28s ease-out}
+@keyframes mo-bounce{0%{transform:scale(1)}30%{transform:scale(1.04,.95)}100%{transform:scale(1)}}
+@keyframes mo-strike{0%{transform:rotate(0)}30%{transform:rotate(-16deg)}100%{transform:rotate(0)}}
+.pr-mo-plus{position:absolute;left:50%;top:18%;transform:translateX(-50%);white-space:nowrap;font-weight:700;color:var(--pr-accent);text-shadow:0 2px 10px #000a;pointer-events:none;animation:mo-plus 1.1s ease-out forwards}
+@keyframes mo-plus{from{opacity:1;transform:translate(-50%,0)}to{opacity:0;transform:translate(-50%,-70px)}}
+.pr-mo-count{margin:0;font-size:.95rem;color:var(--pr-soft)}
+.pr-mo-count strong{font-size:2rem;color:var(--pr-accent);margin-right:6px;font-variant-numeric:tabular-nums}
+.pr-confess{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:stretch}
+.pr-lattice{border-radius:16px;min-height:220px;background:repeating-linear-gradient(45deg,transparent 0 16px,#6b4a2a 16px 21px),repeating-linear-gradient(-45deg,transparent 0 16px,#6b4a2a 16px 21px),radial-gradient(circle at 50% 40%,#f3e6c255,#1b1206 70%);box-shadow:inset 0 0 0 8px #5b3b1e,inset 0 0 40px #000a}
+.pr-confess form{display:flex;flex-direction:column;gap:14px}
+.pr-confess textarea{width:100%;border-radius:14px;border:1px solid #f3e6c244;background:#ffffff0f;color:var(--pr-soft);padding:14px 16px;font:inherit;line-height:1.6;resize:vertical;transition:opacity 1.5s,filter 1.5s,transform 1.5s,letter-spacing 1.5s}
+.pr-confess textarea::placeholder{color:#e9eefb88}
+.pr-confess textarea.is-burning{opacity:0;filter:blur(8px);transform:translateY(-14px);letter-spacing:.3em}
+.pr-confess-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.pr-confess-row p{margin:0;font-size:.9rem;color:var(--pr-soft)}
+.pr-confess small{opacity:.55;font-size:.78rem}
+.pr-chips{display:flex;flex-wrap:wrap;gap:8px}
+.pr-chips button{border-radius:999px;padding:8px 14px;font:inherit;font-size:.86rem;cursor:pointer;min-height:36px;transition:background .2s,color .2s,border-color .2s}
+.pr-confess .pr-chips button{border:1px solid #f3e6c255;background:#ffffff0d;color:var(--pr-soft)}
+.pr-confess .pr-chips button:hover{background:#f3e6c22a}
+.pr-wishes{margin:0 0 16px}
+.pr-wishes button{border:1px solid #e3d6bf;background:#fbf7ef;color:#5b4320}
+.pr-wishes button:hover{border-color:#c9a25a}
+.pr-wishes button[aria-pressed=true]{background:#f2c46d;border-color:#f2c46d;color:#2a1c06}
+.pr-wishes .pr-all{background:#2a1c06;color:#f8e7c4;border-color:#2a1c06;font-weight:600}
+.pr-cong-giao .pr-wishes button{border-color:#d7def0;background:#f4f6fc;color:#233a6b}
+.pr-cong-giao .pr-wishes button[aria-pressed=true]{background:#1f3460;color:#fff;border-color:#1f3460}
+.pr-tinh-lang .pr-wishes button[aria-pressed=true]{background:#ffcf7d;border-color:#ffcf7d}
+@media (max-width:760px){.pr-confess{grid-template-columns:1fr}.pr-lattice{min-height:90px}}
+@media (prefers-reduced-motion:reduce){.pr-mo-body,.pr-mo-mallet,.pr-mo-plus{animation:none}.pr-mo-plus{display:none}}
+.pr-confess-go{align-self:flex-start;border:0;border-radius:999px;padding:12px 26px;min-height:44px;font:inherit;font-weight:700;background:var(--pr-accent);color:#0e1a33;cursor:pointer}
+.pr-confess-go:disabled{opacity:.45;cursor:default}
+.pr-confess-go:focus-visible{outline:3px solid #fff;outline-offset:3px}

@@ -60,3 +60,29 @@ export function prayerProblem(message: string, name: string): string {
 
 /** Day number in Vietnam time, used to group offerings by calendar day. */
 export const vietnamDay = (now: number) => Math.floor((now + 7 * 3600_000) / 86_400_000);
+
+/** Quick wishes from lab life: short chip label and the words added to the prayer. */
+export const labWishes: {label: string; text: string}[] = [
+  {label: 'QC đạt', text: 'QC đạt hết'},
+  {label: 'Calib vô', text: 'calib vô ngay lần đầu'},
+  {label: 'Hoá chất đủ', text: 'hoá chất đủ tới cuối tháng'},
+  {label: 'Máy không hư', text: 'máy không báo lỗi'},
+  {label: 'Mẫu không đông', text: 'mẫu không đông, không tán huyết'},
+  {label: 'Cấp cứu không hối', text: 'cấp cứu không hối'},
+  {label: 'Không trực với bác sĩ vía đông', text: 'bác sĩ vía đông bệnh nay không trực tua'},
+];
+
+export const wishOpening: Record<PrayerRoom, {start: string; me: string}> = {
+  'phat-giao': {start: 'Con xin nguyện', me: 'con'},
+  'cong-giao': {start: 'Xin Chúa cho', me: 'con'},
+  'tinh-lang': {start: 'Mong ca trực nay', me: 'mình'},
+};
+
+/** Light-hearted "confessions" for the Catholic room's confession corner. Never stored or sent. */
+export const labConfessions = [
+  'Con lỡ quên chạy QC sáng',
+  'Con cho qua một lần 1-2s',
+  'Con than máy cả ca trực',
+  'Con dán nhãn mẫu hơi vội',
+  'Con cáu với đồng nghiệp ca đêm',
+];

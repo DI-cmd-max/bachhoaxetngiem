@@ -3,6 +3,7 @@ import SiteHeader from '@/components/site-header';
 import Link from 'next/link';
 import {useCallback, useEffect, useRef, useState, useSyncExternalStore, type FormEvent} from 'react';
 import {CheckCircle2, LoaderCircle, Send, Volume2, VolumeX} from 'lucide-react';
+import {Confession, WishChips, WoodenFish} from '@/components/prayer-corners';
 import {PRAYER_MAX, PRAYER_NAME_MAX, prayerProblem, prayerRoomIds, prayerRooms, type PrayerRoom, type RoomSnapshot} from '@/lib/prayers';
 
 const SCENE_MAX: Record<PrayerRoom, number> = {'phat-giao': 15, 'cong-giao': 28, 'tinh-lang': 14};
@@ -117,11 +118,14 @@ export default function PrayerRoomView({room, enabled}: {room: PrayerRoom; enabl
         </div>
       </section>
 
+      {room !== 'tinh-lang' && <div className="wrap">{room === 'phat-giao' ? <WoodenFish sound={sound}/> : <Confession/>}</div>}
+
       <div className="wrap pr-body">
         <section className="pr-form-card" aria-labelledby="pr-form-title">
           <h2 id="pr-form-title">Gửi một lời nguyện</h2>
           {sent ? <div className="pr-sent" role="status"><CheckCircle2 size={36}/><p><strong>Lời nguyện của bạn đã được gửi.</strong> Lời nguyện sẽ hiện trên bức tường sau khi được xem qua, thường trong ngày.</p><button type="button" onClick={() => setSent(false)}>Viết thêm một lời nguyện</button></div> :
           <form onSubmit={submit} noValidate>
+            <WishChips room={room} message={message} setMessage={setMessage}/>
             <label htmlFor="pr-message">Lời nguyện <span>({message.length}/{PRAYER_MAX})</span></label>
             <textarea id="pr-message" value={message} maxLength={PRAYER_MAX} rows={4} placeholder={info.placeholder} onChange={event => setMessage(event.target.value)} disabled={!enabled}/>
             <label htmlFor="pr-name">Tên hiển thị <span>(không bắt buộc)</span></label>
